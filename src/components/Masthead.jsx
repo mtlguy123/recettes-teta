@@ -9,6 +9,21 @@ const FAN = [
   { page: 'h1_p23', recipe: 'fraises-romanoff' },
 ].filter((f) => byId[f.recipe])
 
+// bord dentelé des tirages des années 60 (clipPath en unités 0–1)
+const DECKLE = (() => {
+  const n = 14, a = 0.012, pts = []
+  const side = (x0, y0, x1, y1, nx, ny, k) => {
+    for (let i = 0; i < k; i++) {
+      const t = (i + 0.5) / k
+      pts.push(`${x0 + (x1 - x0) * (i / k)},${y0 + (y1 - y0) * (i / k)}`)
+      pts.push(`${x0 + (x1 - x0) * t + nx * a},${y0 + (y1 - y0) * t + ny * a}`)
+    }
+  }
+  side(0, 0, 1, 0, 0, 1, n); side(1, 0, 1, 1, -1, 0, Math.round(n * 1.25))
+  side(1, 1, 0, 1, 0, -1, n); side(0, 1, 0, 0, 1, 0, Math.round(n * 1.25))
+  return `M${pts.join(' L')} Z`
+})()
+
 export default function Masthead() {
   const [on, setOn] = useState(false)
   useEffect(() => {
@@ -76,6 +91,15 @@ export default function Masthead() {
             </a>
           ))}
           <span className="fan-tag">Cahier 1</span>
+          <figure className="mast-photo">
+            <div className="tirage">
+              <img src="teta/soiree.jpg" alt="Teta Hend, souriante, un verre à la main" />
+              <figcaption>Teta Hend</figcaption>
+            </div>
+          </figure>
+          <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: 'absolute' }}>
+            <clipPath id="deckle" clipPathUnits="objectBoundingBox"><path d={DECKLE} /></clipPath>
+          </svg>
         </div>
       </div>
     </header>

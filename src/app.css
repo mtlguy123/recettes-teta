@@ -106,6 +106,17 @@ main:focus { outline: none; }
   transform: rotate(-4deg) scale(1.8); opacity: 0; transition: transform .5s var(--ease-ressort) 1.3s, opacity .2s 1.3s;
 }
 .on .fan-tag { transform: rotate(-4deg); opacity: 1; }
+/* sa photo : un tirage à bord dentelé posé devant les pages */
+.mast-photo {
+  position: absolute; z-index: 5; right: -4%; bottom: -10%; width: 42%; margin: 0;
+  filter: drop-shadow(0 18px 22px rgba(0, 0, 0, .45));
+  transform: translateY(30px) rotate(6deg); opacity: 0;
+  transition: transform 1s var(--ease-ressort) 1.05s, opacity .5s ease 1.05s;
+}
+.on .mast-photo { transform: rotate(4deg); opacity: 1; }
+.mast-photo .tirage { clip-path: url(#deckle); background: #f7f1e4; padding: 7% 7% 0; }
+.mast-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 62% 30%; }
+.mast-photo figcaption { font: 400 1.25rem/1 var(--f-main); color: var(--encre); text-align: center; padding: 6% 0 8%; }
 
 /* ───────── barre d'outils (collante) ───────── */
 .toolbar {
@@ -402,6 +413,8 @@ main:focus { outline: none; }
   .mast-stats { gap: var(--e4) var(--e5); }
   .mast-stats dd { font-size: 2rem; }
   .mast-fan { height: 240px; }
+  .mast-photo { width: 38%; right: 0; bottom: -6%; }
+  .mast-photo figcaption { font-size: 1rem; }
   .toolbar { padding-top: var(--e3); }
   .toolbar-actions { display: none; }
   .chip-hasard { display: inline-block; }
