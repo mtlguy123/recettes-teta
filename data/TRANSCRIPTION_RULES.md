@@ -59,6 +59,8 @@ keyed by recipe id: {"steps": [{"text": "...", "sub": ["...", ...]}], "correctio
 - Only punctuation, capitals and grouping may change: one main step per phase, the smaller actions inside it in "sub".
 - Obvious slips (spelling, accents, a doubled word, a missing article, agreement) may be fixed, but only if
   listed in "corrections" as [her exact text, corrected text]. The site shows that list under the steps.
+  Make the corrected text fully right: articles contract after à / de (« à le » → « au », « de les » → « des »),
+  so list the whole phrase: ["à la gruyère", "au gruyère"], not ["la gruyère", "le gruyère"].
   Never "correct" a word you can't read or a quantity: those go in transcriber_comments for the family.
 - Keep [?] and {braces} exactly where they are.
 tools/build_data.py applies the listed corrections to her text, then checks word by word and stops if anything

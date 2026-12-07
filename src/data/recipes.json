@@ -1314,7 +1314,7 @@
   "photo": null,
   "steps": [
    {
-    "text": "Battez les blancs en neige et mélangez-les à le gruyère râpé."
+    "text": "Battez les blancs en neige et mélangez-les au gruyère râpé."
    },
    {
     "text": "Modelez à la main de petites boules de la grosseur d'une noix.",
@@ -1334,8 +1334,8 @@
   ],
   "corrections": [
    [
-    "la gruyère",
-    "le gruyère"
+    "à la gruyère",
+    "au gruyère"
    ]
   ]
  },
