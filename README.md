@@ -15,6 +15,7 @@ python tools/build_data.py "<dossier contenant les PDF Recettes Hend-1..4.pdf>"
 ```
 
 Le script régénère `src/data/recipes.json` et les titres manuscrits (`public/titres/`).
+La version en étapes (ponctuation et regroupement seulement, mêmes mots) est dans `data/steps.json` ; le script vérifie mot à mot.
 Les photos d'illustration (Wikimedia Commons, avec crédit et licence) sont listées dans `data/photos.json`.
 
 ## Lancer le site en local

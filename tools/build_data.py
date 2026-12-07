@@ -15,6 +15,8 @@ import fitz
 import numpy as np
 from PIL import Image
 
+for _s in (sys.stdout, sys.stderr):  # accents lisibles aussi dans la console Windows
+    _s.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF_DIR = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "pdfs")  # dossier des PDF (non versionnés)
 INK = (35, 52, 122)  # couleur de son stylo bleu
@@ -38,6 +40,26 @@ def pdf_page(p):
     if n not in _docs:
         _docs[n] = fitz.open(os.path.join(PDF_DIR, f"Recettes Hend-{n}.pdf"))
     return _docs[n][pp - 1]
+
+
+def words(text):
+    """Les mots seuls, sans ponctuation ni majuscules : pour comparer à son texte."""
+    return re.findall(r"[\w¼½¾⅓⅔⅛°]+", unicodedata.normalize("NFC", text).lower())
+
+
+def check_steps(rid, method, steps):
+    """Vérifie que la version en étapes garde exactement ses mots, dans le même ordre."""
+    flat = []
+    for s in steps:
+        flat += [s.get("n", ""), s["text"], *s.get("sub", [])]
+    edited, original = " ".join(flat), " ".join(method)
+    a, b = words(original), words(edited)
+    if a != b:
+        i = next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+        raise SystemExit(f"[{rid}] les étapes changent ses mots près de : « {' '.join(a[max(0, i-3):i+3])} » "
+                         f"≠ « {' '.join(b[max(0, i-3):i+3])} »")
+    if original.count("[?]") != edited.count("[?]"):
+        raise SystemExit(f"[{rid}] les marques [?] ne correspondent pas")
 
 
 def main_run(profile, gap):
@@ -122,6 +144,8 @@ def main():
 
     photos_path = os.path.join(ROOT, "data", "photos.json")
     photos = json.load(open(photos_path, encoding="utf-8")) if os.path.exists(photos_path) else {}
+    steps_path = os.path.join(ROOT, "data", "steps.json")
+    all_steps = json.load(open(steps_path, encoding="utf-8")) if os.path.exists(steps_path) else {}
     os.makedirs(os.path.join(ROOT, "public", "titres"), exist_ok=True)
 
     seen, out = {}, []
@@ -154,7 +178,13 @@ def main():
             "titleImg": f"titres/{rid}.png" if ratio else None,
             "titleRatio": ratio,
             "photo": photos.get(rid),
+            "steps": all_steps.get(rid),
         })
+        if out[-1]["steps"]:
+            check_steps(rid, out[-1]["method"], out[-1]["steps"])
+    missing = [r["id"] for r in out if r["method"] and not r["steps"]]
+    if missing:
+        print("Sans version en étapes (découpage automatique sur le site) :", ", ".join(missing))
     dest = os.path.join(ROOT, "src", "data", "recipes.json")
     json.dump(out, open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(out)} recettes -> {dest}")

@@ -50,3 +50,11 @@ Write ONE JSON file (UTF-8) with an array of recipe objects to the path you are 
   "confidence": "high|medium|low",                // your overall reading confidence
   "transcriber_comments": ""                      // anything the family should double-check
 }
+
+## Readable steps (data/steps.json) — a second, separate pass
+The verbatim "method" above never changes. For the site's "En étapes" view, add an entry in data/steps.json,
+keyed by recipe id: a list of {"text": "...", "sub": ["...", ...]} (and "n": "I" when she numbered the step herself).
+- Same words, same order, nothing added or removed (her repetitions and spellings included).
+- Only punctuation, capitals and grouping may change: one main step per phase, the smaller actions inside it in "sub".
+- Keep [?] and {braces} exactly where they are.
+tools/build_data.py checks this word by word and stops if anything differs.

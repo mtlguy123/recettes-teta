@@ -13,7 +13,11 @@ export default function RecipePage({ r }) {
   const [coches, setCoches] = useState(() => new Set())
   const [vue, setVue] = useState(() => localStorage.getItem('teta:vue') || 'etapes')
   useEffect(() => { localStorage.setItem('teta:vue', vue) }, [vue])
-  const steps = useMemo(() => splitSteps(r.method), [r])
+  // version relue (data/steps.json) ; sinon découpage automatique aux fins de phrases
+  const steps = useMemo(() => r.steps || splitSteps(r.method).map((s) => {
+    const roman = ROMAN.exec(s)
+    return roman ? { n: roman[1], text: s.slice(roman[0].length) } : { text: s }
+  }), [r])
   const ref = useReveal()
   useWakeLock(cuisine)
 
@@ -109,21 +113,39 @@ export default function RecipePage({ r }) {
                 </div>
               </div>
               {vue === 'etapes' ? (
-                <ol className="etapes">
-                  {steps.map((s, i) => {
-                    const k = `m-${i}`
-                    const roman = ROMAN.exec(s)
-                    return (
-                      <li key={k}>
-                        <label className={coches.has(k) ? 'fait' : ''}>
-                          <input type="checkbox" checked={coches.has(k)} onChange={() => coche(k)} />
-                          <span className="etape-n" aria-hidden="true">{roman ? roman[1] : i + 1}</span>
-                          <span><Transcript text={roman ? s.slice(roman[0].length) : s} /></span>
-                        </label>
-                      </li>
-                    )
-                  })}
-                </ol>
+                <>
+                  <ol className="etapes">
+                    {steps.map((s, i) => {
+                      const k = `m-${i}`
+                      return (
+                        <li key={k}>
+                          <label className={coches.has(k) ? 'fait' : ''}>
+                            <input type="checkbox" checked={coches.has(k)} onChange={() => coche(k)} />
+                            <span className="etape-n" aria-hidden="true">{s.n || i + 1}</span>
+                            <span><Transcript text={s.text} /></span>
+                          </label>
+                          {s.sub?.length > 0 && (
+                            <ul className="sous-etapes">
+                              {s.sub.map((t, j) => {
+                                const kk = `${k}-${j}`
+                                return (
+                                  <li key={kk}>
+                                    <label className={coches.has(kk) ? 'fait' : ''}>
+                                      <input type="checkbox" checked={coches.has(kk)} onChange={() => coche(kk)} />
+                                      <span className="puce" aria-hidden="true" />
+                                      <span><Transcript text={t} /></span>
+                                    </label>
+                                  </li>
+                                )
+                              })}
+                            </ul>
+                          )}
+                        </li>
+                      )
+                    })}
+                  </ol>
+                  {r.steps && <p className="note-etapes">Ponctuation ajoutée pour la lecture. Ses mots exacts : « Son texte ».</p>}
+                </>
               ) : (
                 r.method.map((p, i) => <p key={i}><Transcript text={p} /></p>)
               )}
