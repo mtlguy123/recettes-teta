@@ -22,7 +22,7 @@ export default function RecipePage({ r }) {
   useWakeLock(cuisine)
 
   useEffect(() => {
-    document.title = `${r.title} — Les recettes de Teta`
+    document.title = `${r.title.replace(/\s*\[\?\]/g, "")} — Les recettes de Teta`
     window.scrollTo({ top: 0 })
     setCoches(new Set())
     return () => { document.title = 'Les recettes de Teta' }
@@ -53,6 +53,9 @@ export default function RecipePage({ r }) {
           <button type="button" className="btn-ligne" aria-pressed={cuisine} onClick={() => setCuisine((c) => !c)}>
             {cuisine ? 'Quitter le mode cuisine' : 'Mode cuisine'}
           </button>
+          {cuisine && (
+            <button type="button" className="btn-ligne btn-sa-page" onClick={() => setZoom(0)}>Voir sa page</button>
+          )}
           <button type="button" className="btn-ligne" onClick={() => window.print()}>Imprimer</button>
         </div>
       </nav>
@@ -68,7 +71,7 @@ export default function RecipePage({ r }) {
             style={{ viewTransitionName: `t-${r.id}` }}
           />
         )}
-        <h1 className="recette-titre">{r.title}</h1>
+        <h1 className="recette-titre"><Transcript text={r.title} /></h1>
         <p className="recette-sous">
           {credit && <span className="recette-de">Recette de {credit}{r.credit.includes('[?]') ? ' (nom à confirmer)' : ''}</span>}
           <span>{r.pages.map(pageLabel).join(' · ').replace(/^c/, 'C')}</span>

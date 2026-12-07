@@ -171,6 +171,7 @@ main:focus { outline: none; }
 .chip[aria-pressed="true"] span { color: var(--sur-cedre-doux); }
 .chip-fav[aria-pressed="true"] { background: var(--grenade); border-color: var(--grenade); }
 .chip-hasard { display: none; background: var(--abricot); border-color: var(--abricot); }
+@media (min-width: 901px) { .chips { flex-wrap: wrap; overflow: visible; } }
 
 /* ───────── accueil ───────── */
 .home { max-width: var(--largeur); margin: 0 auto; padding: var(--e7) var(--gouttiere) var(--e9); }
@@ -185,6 +186,7 @@ main:focus { outline: none; }
   transition: transform .25s var(--ease-ressort), color .15s;
 }
 .tag-nom span { font: 600 .75rem var(--f-texte); color: var(--texte-doux); margin-left: var(--e1); vertical-align: super; }
+.people-toggle { display: none; }
 .tag-nom:hover { transform: rotate(-3deg) translateY(-2px); color: var(--grenade); border-color: var(--grenade); }
 
 .rayon { margin-bottom: var(--e8); }
@@ -227,9 +229,38 @@ main:focus { outline: none; }
 .carte-lien::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .carte-lien:focus-visible { outline: none; }
 .carte:has(.carte-lien:focus-visible) { outline: 2.5px solid var(--grenade); outline-offset: 4px; }
-.carte-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--e1) var(--e3); margin: var(--e2) 0 0; padding-right: 40px; font-size: .82rem; color: var(--texte-doux); }
+.carte-meta { min-height: 1.3rem; margin: var(--e2) 0 0; padding-right: 40px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.carte-flag-ligne { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--e1) var(--e3); height: 1.6rem; overflow: hidden; margin: var(--e1) 0 0; padding-right: 40px; font-size: .82rem; line-height: 1.6rem; color: var(--texte-doux); }
 .carte-de { font-family: var(--f-main); font-size: 1.05rem; color: var(--grenade); line-height: 1.1; }
-.carte-flag { padding: 0 6px; border: 1px dashed var(--texte-doux); border-radius: var(--r-petit); }
+.carte-flag { padding: 0 6px; border: 1px dashed var(--texte-doux); border-radius: var(--r-petit); font-size: .78rem; line-height: 1.3; }
+/* l'écriture des titres ne se joue qu'au chargement (classe « ecrire » posée 3 s par main.jsx) */
+.carte .write { clip-path: none; transition: none; }
+.ecrire .carte .write { clip-path: inset(-20% 100% -20% 0); transition: clip-path 1.3s cubic-bezier(.45, .05, .35, 1) var(--wd, 0ms); }
+.ecrire .carte.in .write { clip-path: inset(-20% -2% -20% 0); }
+
+/* accueil : une rangée par catégorie */
+.grille-apercu > :nth-child(n+5) { display: none; }
+@media (min-width: 1100px) { .grille-apercu { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 901px) and (max-width: 1099px) { .grille-apercu { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grille-apercu > :nth-child(n+4) { display: none; } }
+.voir-tout { display: flex; align-items: center; gap: var(--e2); min-height: 44px; margin: var(--e4) 0 0 auto; padding: 0 var(--e2); border: 0; background: none; font: 400 1.35rem/1 var(--f-main); color: var(--encre); }
+.voir-tout span { transition: transform .25s var(--ease-ressort); }
+.voir-tout:hover { color: var(--grenade); }
+.voir-tout:hover span { transform: translateX(4px); }
+@media (min-width: 901px) { .voir-tout-mobile { display: none; } }
+
+/* accueil : affichage en liste */
+.affichage { display: flex; justify-content: flex-end; margin: calc(-1 * var(--e4)) 0 var(--e4); }
+.liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ligne-cahier); }
+.ligne-recette { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto 44px; align-items: center; gap: var(--e4); min-height: 56px; padding-left: var(--e2); border-bottom: 1px dashed var(--ligne-cahier); transition: background .15s; }
+.ligne-recette:hover { background: var(--papier-clair); }
+.ligne-lien { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--e3); padding: var(--e2) 0; color: inherit; text-decoration: none; }
+.ligne-lien::after { content: ""; position: absolute; inset: 0; }
+.ligne-lien:focus-visible { outline: none; }
+.ligne-recette:has(.ligne-lien:focus-visible) { outline: 2.5px solid var(--grenade); outline-offset: 2px; }
+.ligne-titre { font: 400 1.2rem/1.2 var(--f-titre); }
+.ligne-meta { display: flex; align-items: baseline; gap: var(--e3); font-size: .82rem; color: var(--texte-doux); white-space: nowrap; }
+.ligne-heart { position: relative; z-index: 1; }
+.rayon .liste { margin-top: calc(-1 * var(--e3)); }
 .carte-photo {
   position: absolute; top: -14px; right: -10px; z-index: 2; width: 86px; aspect-ratio: 1;
   padding: 5px 5px 14px; background: #fff; box-shadow: 0 6px 14px -6px rgba(0, 0, 0, .4);
@@ -400,6 +431,7 @@ main:focus { outline: none; }
 
 /* ───────── petits écrans ───────── */
 @media (max-width: 900px) {
+  .grille-apercu > :nth-child(n+3) { display: none; }
   .mast-in { grid-template-columns: 1fr; gap: var(--e5); }
   .mast-fan { height: 300px; max-width: 420px; width: 100%; margin: 0 auto; }
   .recette-corps { grid-template-columns: 1fr; }
@@ -422,6 +454,14 @@ main:focus { outline: none; }
   .search input { min-height: 48px; }
   .fiche { padding: var(--e5) var(--e4) var(--e5) calc(var(--e4) + 22px); }
   .grille { grid-template-columns: 1fr; gap: var(--e5); }
+  .people { padding: var(--e4); margin-bottom: var(--e6); }
+  .people-h { margin-bottom: var(--e2); }
+  .people-toggle { display: inline-flex; align-items: center; gap: var(--e2); min-height: 44px; padding: 0; border: 0; background: none; font-weight: 600; color: var(--encre); text-decoration: underline; text-underline-offset: 4px; }
+  .people:not(.ouvert) ul { display: none; }
+  .people.ouvert .people-toggle { margin-bottom: var(--e2); }
+  .ligne-recette { grid-template-columns: minmax(0, 1fr) 44px; gap: 0 var(--e2); padding: var(--e1) 0 var(--e1) var(--e1); }
+  .ligne-meta { grid-column: 1; grid-row: 2; padding-bottom: var(--e2); }
+  .ligne-heart { grid-column: 2; grid-row: 1 / span 2; }
   .rayon-h .hand-note { margin-left: 0; width: 100%; }
   .voisins { grid-template-columns: 1fr; }
   .voisin-next { text-align: left; }

@@ -1,6 +1,7 @@
 import Hand from './Hand'
 import Heart from './Heart'
-import { cleanCredit, tiltOf, pageLabel } from '../lib/data'
+import Transcript from './Transcript'
+import { cleanCredit, tiltOf, pageShort } from '../lib/data'
 
 // Le lien couvre toute la fiche (::after) ; le cœur est un bouton à côté, pas dedans.
 export default function RecipeCard({ r, index = 0 }) {
@@ -26,14 +27,33 @@ export default function RecipeCard({ r, index = 0 }) {
         )}
       </span>
       <h3 className="carte-titre">
-        <a href={`#/recette/${r.id}`} className="carte-lien">{r.title}</a>
+        <a href={`#/recette/${r.id}`} className="carte-lien"><Transcript text={r.title} /></a>
       </h3>
-      <p className="carte-meta">
-        {credit ? <span className="carte-de">de {credit}</span> : null}
-        <span>{pageLabel(r.pages[0]).replace('cahier ', 'c.').replace(', page ', ' · p.')}</span>
+      {/* deux lignes de hauteur fixe : les titres restent alignés d'une fiche à l'autre */}
+      <p className="carte-meta">{credit ? <span className="carte-de">de {credit}</span> : null}</p>
+      <p className="carte-flag-ligne">
+        <span>{pageShort(r.pages[0])}</span>
         {r.method.length === 0 && !r.fragment ? <span className="carte-flag">ingrédients seuls</span> : null}
       </p>
       <Heart id={r.id} className="carte-heart" />
     </article>
+  )
+}
+
+/** Version liste : une ligne par recette */
+export function RecipeRow({ r }) {
+  const credit = cleanCredit(r.credit)
+  return (
+    <li className="ligne-recette">
+      <a href={`#/recette/${r.id}`} className="ligne-lien">
+        <span className="ligne-titre"><Transcript text={r.title} /></span>
+        {credit && <span className="carte-de">de {credit}</span>}
+      </a>
+      <span className="ligne-meta">
+        {r.method.length === 0 && !r.fragment && <span className="carte-flag">ingrédients seuls</span>}
+        <span>{pageShort(r.pages[0])}</span>
+      </span>
+      <Heart id={r.id} className="ligne-heart" />
+    </li>
   )
 }

@@ -1,4 +1,7 @@
-import recipes from '../data/recipes.json'
+import raw from '../data/recipes.json'
+
+// titre affiché avec une majuscule ; l'orthographe reste la sienne
+const recipes = raw.map((r) => ({ ...r, title: r.title.charAt(0).toUpperCase() + r.title.slice(1) }))
 
 export const CATEGORIES = [
   { id: 'libanais', label: 'Douceurs libanaises', note: 'le goût de la maison' },
@@ -34,6 +37,11 @@ export const CAHIERS = new Set(recipes.map((r) => r.cahier)).size
 export const pageLabel = (p) => {
   const m = /h(\d+)_p(\d+)/.exec(p)
   return m ? `cahier ${m[1]}, page ${Number(m[2])}` : p
+}
+/** « cahier 1 · p. 7 », pour les fiches */
+export const pageShort = (p) => {
+  const m = /h(\d+)_p(\d+)/.exec(p)
+  return m ? `cahier ${m[1]} · p. ${Number(m[2])}` : p
 }
 export const pageSrc = (p) => `pages/${p}.jpg`
 
