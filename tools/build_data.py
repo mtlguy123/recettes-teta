@@ -47,13 +47,20 @@ def words(text):
     return re.findall(r"[\w¼½¾⅓⅔⅛°]+", unicodedata.normalize("NFC", text).lower())
 
 
-def check_steps(rid, method, steps):
-    """Vérifie que la version en étapes garde exactement ses mots, dans le même ordre."""
+def check_steps(rid, method, steps, corrections=()):
+    """Vérifie que la version en étapes garde exactement ses mots, dans le même ordre,
+    hormis les petites corrections listées ([son texte, corrigé])."""
     flat = []
     for s in steps:
         flat += [s.get("n", ""), s["text"], *s.get("sub", [])]
     edited, original = " ".join(flat), " ".join(method)
-    a, b = words(original), words(edited)
+    joined = " " + " ".join(words(original)) + " "
+    for frm, to in corrections:
+        f, t = " " + " ".join(words(frm)) + " ", " " + " ".join(words(to)) + " "
+        if f not in joined:
+            raise SystemExit(f"[{rid}] correction introuvable dans son texte : « {frm} »")
+        joined = joined.replace(f, t)
+    a, b = joined.split(), words(edited)
     if a != b:
         i = next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
         raise SystemExit(f"[{rid}] les étapes changent ses mots près de : « {' '.join(a[max(0, i-3):i+3])} » "
@@ -178,10 +185,14 @@ def main():
             "titleImg": f"titres/{rid}.png" if ratio else None,
             "titleRatio": ratio,
             "photo": photos.get(rid),
-            "steps": all_steps.get(rid),
+            "steps": None,
+            "corrections": [],
         })
-        if out[-1]["steps"]:
-            check_steps(rid, out[-1]["method"], out[-1]["steps"])
+        entry = all_steps.get(rid)
+        if entry:
+            entry = entry if isinstance(entry, dict) else {"steps": entry}
+            out[-1]["steps"], out[-1]["corrections"] = entry["steps"], entry.get("corrections", [])
+            check_steps(rid, out[-1]["method"], out[-1]["steps"], out[-1]["corrections"])
     missing = [r["id"] for r in out if r["method"] and not r["steps"]]
     if missing:
         print("Sans version en étapes (découpage automatique sur le site) :", ", ".join(missing))

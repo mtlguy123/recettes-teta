@@ -39,7 +39,8 @@
   "titleImg": "titres/gateau-aux-amandes.png",
   "titleRatio": 5.988,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "creme-au-beurre",
@@ -85,7 +86,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Buttercreme_in_einer_Glassch%C3%BCssel-8493.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "savoyard",
@@ -146,7 +148,8 @@
      "Les recouvrir de chocolat."
     ]
    }
-  ]
+  ],
+  "corrections": []
  },
  {
   "id": "gateau-aux-chocolat",
@@ -188,7 +191,8 @@
   "titleImg": "titres/gateau-aux-chocolat.png",
   "titleRatio": 4.367,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "biscuit-aux-amandes",
@@ -228,7 +232,8 @@
   "titleImg": "titres/biscuit-aux-amandes.png",
   "titleRatio": 9.27,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "gateau-a-l-orange",
@@ -290,7 +295,8 @@
    {
     "text": "Faire cuire dans un four moyen à 350°."
    }
-  ]
+  ],
+  "corrections": []
  },
  {
   "id": "creme-renversee",
@@ -336,7 +342,8 @@
    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Italian_Creme_Caramel.JPG"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "chocolat-chaud",
@@ -382,7 +389,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_in_Bengaluru_(2026)_32.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "barazek",
@@ -431,11 +439,21 @@
   },
   "steps": [
    {
-    "text": "Faire la pâte avec de lait et de l'eau, partie égale."
+    "text": "Faire la pâte avec du lait et de l'eau, parties égales."
    },
    {
     "text": "Enduire de miel et de simson [?]."
    }
+  ],
+  "corrections": [
+   [
+    "de lait",
+    "du lait"
+   ],
+   [
+    "partie égale",
+    "parties égales"
+   ]
   ]
  },
  {
@@ -487,7 +505,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Sfoufs_(8280943024)_(cropped).jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "gateau-au-chocolat",
@@ -530,7 +549,8 @@
   "titleImg": "titres/gateau-au-chocolat.png",
   "titleRatio": 3.915,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "ananas-a-la-creme",
@@ -562,7 +582,7 @@
   "photo": null,
   "steps": [
    {
-    "text": "Egoutez le contenu d'une boite d'ananas."
+    "text": "Égouttez le contenu d'une boîte d'ananas."
    },
    {
     "text": "Mélangez le jus de l'ananas avec un verre de bon vin blanc."
@@ -574,18 +594,40 @@
     ]
    },
    {
-    "text": "Faites chauffer doucement dans une casserole en travaillant la crême avec un petit fouet.",
+    "text": "Faites chauffer doucement dans une casserole en travaillant la crème avec un petit fouet.",
     "sub": [
-     "Arrêtez la cuisson dès que la crême est souple et épaisse.",
-     "Parfumez-la au Kirch."
+     "Arrêtez la cuisson dès que la crème est souple et épaisse.",
+     "Parfumez-la au kirsch."
     ]
    },
    {
-    "text": "Etalez cette crême dans un compotier.",
+    "text": "Étalez cette crème dans un compotier.",
     "sub": [
      "Disposez dessus les tranches d'ananas."
     ]
    }
+  ],
+  "corrections": [
+   [
+    "Egoutez",
+    "Égouttez"
+   ],
+   [
+    "boite",
+    "boîte"
+   ],
+   [
+    "crême",
+    "crème"
+   ],
+   [
+    "Kirch",
+    "kirsch"
+   ],
+   [
+    "Etalez",
+    "Étalez"
+   ]
   ]
  },
  {
@@ -633,7 +675,8 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Choux_pastry_buns,_2009.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "creme-patissiere",
@@ -678,7 +721,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Pastry_cream.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "kake-rayes",
@@ -718,7 +762,8 @@
   "titleImg": "titres/kake-rayes.png",
   "titleRatio": 2.796,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "glace-aux-biscuit",
@@ -758,7 +803,8 @@
   "titleImg": "titres/glace-aux-biscuit.png",
   "titleRatio": 4.104,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "pate-feuilletee",
@@ -803,7 +849,8 @@
    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "page": "https://commons.wikimedia.org/wiki/File:Pate_feuilletee.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "roulade",
@@ -859,7 +906,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_Swiss_roll.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "pate-brisee",
@@ -905,7 +953,8 @@
    "license_url": "",
    "page": "https://commons.wikimedia.org/wiki/File:Recette_pate_brisee_etape_6.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "tarte-aux-abricots",
@@ -951,7 +1000,8 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Apricot_custard_tart_(3622326839).jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "gateau-a-l-orange-2",
@@ -1001,18 +1051,28 @@
    {
     "text": "Battre les œufs entiers.",
     "sub": [
-     "Ajouter le sucre petit à petit et batt."
+     "Ajouter le sucre petit à petit et battre."
     ]
    },
    {
     "text": "Mélanger le B.P. avec la farine et les ajouter en tournant à la main."
    },
    {
-    "text": "Fondre le beurre au bain Marie et l'ajouter à la pâte sans trop mélanger."
+    "text": "Fondre le beurre au bain-marie et l'ajouter à la pâte sans trop mélanger."
    },
    {
     "text": "Couvrir le fond du moule avec papier beurré."
    }
+  ],
+  "corrections": [
+   [
+    "batt.",
+    "battre."
+   ],
+   [
+    "bain Marie",
+    "bain-marie"
+   ]
   ]
  },
  {
@@ -1061,7 +1121,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
    "page": "https://commons.wikimedia.org/wiki/File:Madeleines_de_Commercy.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "pate-a-financier",
@@ -1107,7 +1168,8 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Two_rectangular_financiers.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "biscuit-rose",
@@ -1147,7 +1209,8 @@
   "titleImg": "titres/biscuit-rose.png",
   "titleRatio": 4.228,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "pizza",
@@ -1209,7 +1272,8 @@
      "fromage."
     ]
    }
-  ]
+  ],
+  "corrections": []
  },
  {
   "id": "delicieuses-au-fromage",
@@ -1250,7 +1314,7 @@
   "photo": null,
   "steps": [
    {
-    "text": "Battez les blancs en neige et mélangez-les à la gruyère râpé."
+    "text": "Battez les blancs en neige et mélangez-les à le gruyère râpé."
    },
    {
     "text": "Modelez à la main de petites boules de la grosseur d'une noix.",
@@ -1267,6 +1331,12 @@
    {
     "text": "Salez et servez chaud."
    }
+  ],
+  "corrections": [
+   [
+    "la gruyère",
+    "le gruyère"
+   ]
   ]
  },
  {
@@ -1302,7 +1372,8 @@
    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "page": "https://commons.wikimedia.org/wiki/File:Palmier_and_Cheese_Straw_-_Real_P%C3%A2tisserie_2023-09-16.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "baba-rayes",
@@ -1344,7 +1415,8 @@
   "titleImg": "titres/baba-rayes.png",
   "titleRatio": 3.111,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "creme-au-choc-a-la-minute",
@@ -1390,7 +1462,8 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg"
   },
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "gateau-de-folkestone",
@@ -1442,7 +1515,7 @@
   "photo": null,
   "steps": [
    {
-    "text": "Travaillez les jaunes d'oeufs avec le sucre."
+    "text": "Travaillez les jaunes d'œufs avec le sucre."
    },
    {
     "text": "Faites tiédir le lait, incorporez-le ainsi que la vanille, les brioches émiettées et le Kirsch.",
@@ -1459,7 +1532,7 @@
    {
     "text": "Saupoudrez les fraises de sucre.",
     "sub": [
-     "Arrosez-les de Kirsch et laissez macerer quelques instants.",
+     "Arrosez-les de Kirsch et laissez macérer quelques instants.",
      "Recouvrez le gâteau des fruits."
     ]
    },
@@ -1472,6 +1545,16 @@
    {
     "text": "Servez tiède ou froid."
    }
+  ],
+  "corrections": [
+   [
+    "oeufs",
+    "œufs"
+   ],
+   [
+    "macerer",
+    "macérer"
+   ]
   ]
  },
  {
@@ -1514,7 +1597,8 @@
   "titleImg": "titres/petit-four.png",
   "titleRatio": 2.237,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "flan-aux-fraises",
@@ -1567,7 +1651,7 @@
   "steps": [
    {
     "n": "I",
-    "text": "Travaillez les oeufs entiers en ajoutant 150g de sucre."
+    "text": "Travaillez les œufs entiers en ajoutant 150g de sucre."
    },
    {
     "n": "II",
@@ -1575,13 +1659,13 @@
    },
    {
     "n": "III",
-    "text": "Ajoutez les ¾ de litres de lait froid, remuez bien.",
+    "text": "Ajoutez les ¾ de litre de lait froid, remuez bien.",
     "sub": [
      "Le mélange doit être lisse comme une crème."
     ]
    },
    {
-    "n": "IIII",
+    "n": "IV",
     "text": "Coupez les 4 brioches en tranches fines et régulières."
    },
    {
@@ -1590,7 +1674,7 @@
    },
    {
     "n": "VI",
-    "text": "Versez dessus le melange de crème."
+    "text": "Versez dessus le mélange de crème."
    },
    {
     "n": "VII",
@@ -1600,6 +1684,24 @@
      "Saupoudrez-le de sucre et laissez refroidir avant de servir."
     ]
    }
+  ],
+  "corrections": [
+   [
+    "oeufs",
+    "œufs"
+   ],
+   [
+    "de litres",
+    "de litre"
+   ],
+   [
+    "melange",
+    "mélange"
+   ],
+   [
+    "IIII",
+    "IV"
+   ]
   ]
  },
  {
@@ -1637,7 +1739,8 @@
   "titleImg": "titres/parfait-aux-fraises.png",
   "titleRatio": 4.638,
   "photo": null,
-  "steps": null
+  "steps": null,
+  "corrections": []
  },
  {
   "id": "cerises-meringuees",
@@ -1688,10 +1791,10 @@
     ]
    },
    {
-    "text": "Si le sirop est trop liquide, lorsque lorsque les cerises sont cuites, sortez-les avec l'écumoire et faites réduire le sirop."
+    "text": "Si le sirop est trop liquide, lorsque les cerises sont cuites, sortez-les avec l'écumoire et faites réduire le sirop."
    },
    {
-    "text": "Versez compote dans un plat allant au four."
+    "text": "Versez la compote dans un plat allant au four."
    },
    {
     "text": "Battez les blancs en neige.",
@@ -1703,6 +1806,16 @@
    {
     "text": "Passez à four pas très chaud."
    }
+  ],
+  "corrections": [
+   [
+    "lorsque lorsque",
+    "lorsque"
+   ],
+   [
+    "Versez compote",
+    "Versez la compote"
+   ]
   ]
  },
  {
@@ -1763,7 +1876,8 @@
    {
     "text": "Garnir de crème chantilly."
    }
-  ]
+  ],
+  "corrections": []
  },
  {
   "id": "suite-d-une-recette-debut-manquant",
@@ -1809,6 +1923,7 @@
    {
     "text": "Saupoudrez de sucre glace."
    }
-  ]
+  ],
+  "corrections": []
  }
 ]

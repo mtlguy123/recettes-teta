@@ -1,78 +1,368 @@
 {
- "_regle": "Version lisible de sa méthode : mêmes mots, même ordre. Seules la ponctuation, les majuscules et le regroupement en étapes / sous-étapes changent. tools/build_data.py le vérifie mot à mot. n = son propre numéro d'étape quand elle en a écrit un.",
- "savoyard": [
-  {"text": "Dissoudre le chocolat au feu avec le beurre."},
-  {"text": "Battre le blanc d'œuf seul et le jaune à part."},
-  {"text": "Ajouter le jaune avec un peu de vanille sur le chocolat.", "sub": ["Ajouter le blanc d'œuf."]},
-  {"text": "Trempez les savoyards dans le lait mélangé avec un peu de cognac.", "sub": ["Les recouvrir de chocolat."]}
- ],
- "gateau-a-l-orange": [
-  {"text": "Battre le beurre, ajouter :", "sub": ["les jaunes d'œufs,", "puis le sucre,", "le jus d'orange,", "les amandes,", "la farine,", "et en dernier lieu les blancs battus en neige, qu'on incorpore doucement."]},
-  {"text": "Mettre la pâte dans un moule beurré et fariné."},
-  {"text": "Faire cuire dans un four moyen à 350°."}
- ],
- "barazek": [
-  {"text": "Faire la pâte avec de lait et de l'eau, partie égale."},
-  {"text": "Enduire de miel et de simson [?]."}
- ],
- "ananas-a-la-creme": [
-  {"text": "Egoutez le contenu d'une boite d'ananas."},
-  {"text": "Mélangez le jus de l'ananas avec un verre de bon vin blanc."},
-  {"text": "Délayez 2 gr. cuil. de farine avec ce liquide.", "sub": ["Mélangez-y 3 œufs."]},
-  {"text": "Faites chauffer doucement dans une casserole en travaillant la crême avec un petit fouet.", "sub": ["Arrêtez la cuisson dès que la crême est souple et épaisse.", "Parfumez-la au Kirch."]},
-  {"text": "Etalez cette crême dans un compotier.", "sub": ["Disposez dessus les tranches d'ananas."]}
- ],
- "gateau-a-l-orange-2": [
-  {"text": "Battre les œufs entiers.", "sub": ["Ajouter le sucre petit à petit et batt."]},
-  {"text": "Mélanger le B.P. avec la farine et les ajouter en tournant à la main."},
-  {"text": "Fondre le beurre au bain Marie et l'ajouter à la pâte sans trop mélanger."},
-  {"text": "Couvrir le fond du moule avec papier beurré."}
- ],
- "pizza": [
-  {"text": "Laisser reposer la pâte."},
-  {"text": "Enduire la pâte d'huile :", "sub": ["thym,", "tomate,", "olives noires,", "anchois [?],", "fromage."]}
- ],
- "delicieuses-au-fromage": [
-  {"text": "Battez les blancs en neige et mélangez-les à la gruyère râpé."},
-  {"text": "Modelez à la main de petites boules de la grosseur d'une noix.", "sub": ["Roulez-les à la chapelure."]},
-  {"text": "Jetez-les dans la friture chaude.", "sub": ["Laissez-les gonfler et dorer sur toutes les faces."]},
-  {"text": "Salez et servez chaud."}
- ],
- "gateau-de-folkestone": [
-  {"text": "Travaillez les jaunes d'oeufs avec le sucre."},
-  {"text": "Faites tiédir le lait, incorporez-le ainsi que la vanille, les brioches émiettées et le Kirsch.", "sub": ["Battez le tout."]},
-  {"text": "Faites cuire au four dans un grand bol de verre ou de faïence.", "sub": ["Retirez le gâteau du four."]},
-  {"text": "Saupoudrez les fraises de sucre.", "sub": ["Arrosez-les de Kirsch et laissez macerer quelques instants.", "Recouvrez le gâteau des fruits."]},
-  {"text": "Battez les 2 blancs en neige avec un peu de sucre.", "sub": ["Recouvrez les fruits et faites dorer au four."]},
-  {"text": "Servez tiède ou froid."}
- ],
- "flan-aux-fraises": [
-  {"n": "I", "text": "Travaillez les oeufs entiers en ajoutant 150g de sucre."},
-  {"n": "II", "text": "Ajoutez peu à peu la farine et continuez de battre."},
-  {"n": "III", "text": "Ajoutez les ¾ de litres de lait froid, remuez bien.", "sub": ["Le mélange doit être lisse comme une crème."]},
-  {"n": "IIII", "text": "Coupez les 4 brioches en tranches fines et régulières."},
-  {"n": "V", "text": "Beurrez un plat, disposez les brioches dans le fond et ajoutez les fraises lavées."},
-  {"n": "VI", "text": "Versez dessus le melange de crème."},
-  {"n": "VII", "text": "Enfournez et faites cuire à four doux 1 heure.", "sub": ["Puis sortez le flan du four.", "Saupoudrez-le de sucre et laissez refroidir avant de servir."]}
- ],
- "cerises-meringuees": [
-  {"text": "Enlevez queues et noyaux des cerises."},
-  {"text": "Mettez les fruits dans une casserole avec 200 gr de sucre et un verre d'eau.", "sub": ["Faites cuire la compote.", "Il faut que les fruits ne s'écrasent pas et que le sirop soit épais."]},
-  {"text": "Si le sirop est trop liquide, lorsque lorsque les cerises sont cuites, sortez-les avec l'écumoire et faites réduire le sirop."},
-  {"text": "Versez compote dans un plat allant au four."},
-  {"text": "Battez les blancs en neige.", "sub": ["Ajoutez les 50 gr de sucre et couvrez [?] la compote d'une couche de blanc.", "Saupoudrez avec le reste du sucre."]},
-  {"text": "Passez à four pas très chaud."}
- ],
- "fraises-romanoff": [
-  {"text": "Frottez longuement les morceaux de sucre sur les écorces d'orange."},
-  {"text": "Mettez à macérer les fraises avec le curaçao et le sucre."},
-  {"text": "Placez le tout dans un plat que vous posez dans une terrine de glace pilée."},
-  {"text": "Garnir de crème chantilly."}
- ],
- "suite-d-une-recette-debut-manquant": [
-  {"text": "… beurré, puis recouvrez [?] la pâte à moitié de la hauteur."},
-  {"text": "Laissez lever jusqu'au bord."},
-  {"text": "Faites cuire une heure à four moyen.", "sub": ["Laissez refroidir avant de démouler."]},
-  {"text": "Saupoudrez de sucre glace."}
- ]
+ "_regle": "Version lisible de sa méthode : mêmes mots, même ordre. Seules la ponctuation, les majuscules et le regroupement en étapes / sous-étapes changent. tools/build_data.py le vérifie mot à mot. n = son propre numéro d'étape quand elle en a écrit un. Les petites fautes évidentes peuvent être corrigées, mais seulement si elles sont listées dans « corrections » ([son texte, corrigé]) : le script les applique à son texte avant de comparer.",
+ "savoyard": {
+  "steps": [
+   {
+    "text": "Dissoudre le chocolat au feu avec le beurre."
+   },
+   {
+    "text": "Battre le blanc d'œuf seul et le jaune à part."
+   },
+   {
+    "text": "Ajouter le jaune avec un peu de vanille sur le chocolat.",
+    "sub": [
+     "Ajouter le blanc d'œuf."
+    ]
+   },
+   {
+    "text": "Trempez les savoyards dans le lait mélangé avec un peu de cognac.",
+    "sub": [
+     "Les recouvrir de chocolat."
+    ]
+   }
+  ]
+ },
+ "gateau-a-l-orange": {
+  "steps": [
+   {
+    "text": "Battre le beurre, ajouter :",
+    "sub": [
+     "les jaunes d'œufs,",
+     "puis le sucre,",
+     "le jus d'orange,",
+     "les amandes,",
+     "la farine,",
+     "et en dernier lieu les blancs battus en neige, qu'on incorpore doucement."
+    ]
+   },
+   {
+    "text": "Mettre la pâte dans un moule beurré et fariné."
+   },
+   {
+    "text": "Faire cuire dans un four moyen à 350°."
+   }
+  ]
+ },
+ "barazek": {
+  "steps": [
+   {
+    "text": "Faire la pâte avec du lait et de l'eau, parties égales."
+   },
+   {
+    "text": "Enduire de miel et de simson [?]."
+   }
+  ],
+  "corrections": [
+   [
+    "de lait",
+    "du lait"
+   ],
+   [
+    "partie égale",
+    "parties égales"
+   ]
+  ]
+ },
+ "ananas-a-la-creme": {
+  "steps": [
+   {
+    "text": "Égouttez le contenu d'une boîte d'ananas."
+   },
+   {
+    "text": "Mélangez le jus de l'ananas avec un verre de bon vin blanc."
+   },
+   {
+    "text": "Délayez 2 gr. cuil. de farine avec ce liquide.",
+    "sub": [
+     "Mélangez-y 3 œufs."
+    ]
+   },
+   {
+    "text": "Faites chauffer doucement dans une casserole en travaillant la crème avec un petit fouet.",
+    "sub": [
+     "Arrêtez la cuisson dès que la crème est souple et épaisse.",
+     "Parfumez-la au kirsch."
+    ]
+   },
+   {
+    "text": "Étalez cette crème dans un compotier.",
+    "sub": [
+     "Disposez dessus les tranches d'ananas."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "Egoutez",
+    "Égouttez"
+   ],
+   [
+    "boite",
+    "boîte"
+   ],
+   [
+    "crême",
+    "crème"
+   ],
+   [
+    "Kirch",
+    "kirsch"
+   ],
+   [
+    "Etalez",
+    "Étalez"
+   ]
+  ]
+ },
+ "gateau-a-l-orange-2": {
+  "steps": [
+   {
+    "text": "Battre les œufs entiers.",
+    "sub": [
+     "Ajouter le sucre petit à petit et battre."
+    ]
+   },
+   {
+    "text": "Mélanger le B.P. avec la farine et les ajouter en tournant à la main."
+   },
+   {
+    "text": "Fondre le beurre au bain-marie et l'ajouter à la pâte sans trop mélanger."
+   },
+   {
+    "text": "Couvrir le fond du moule avec papier beurré."
+   }
+  ],
+  "corrections": [
+   [
+    "batt.",
+    "battre."
+   ],
+   [
+    "bain Marie",
+    "bain-marie"
+   ]
+  ]
+ },
+ "pizza": {
+  "steps": [
+   {
+    "text": "Laisser reposer la pâte."
+   },
+   {
+    "text": "Enduire la pâte d'huile :",
+    "sub": [
+     "thym,",
+     "tomate,",
+     "olives noires,",
+     "anchois [?],",
+     "fromage."
+    ]
+   }
+  ]
+ },
+ "delicieuses-au-fromage": {
+  "steps": [
+   {
+    "text": "Battez les blancs en neige et mélangez-les à le gruyère râpé."
+   },
+   {
+    "text": "Modelez à la main de petites boules de la grosseur d'une noix.",
+    "sub": [
+     "Roulez-les à la chapelure."
+    ]
+   },
+   {
+    "text": "Jetez-les dans la friture chaude.",
+    "sub": [
+     "Laissez-les gonfler et dorer sur toutes les faces."
+    ]
+   },
+   {
+    "text": "Salez et servez chaud."
+   }
+  ],
+  "corrections": [
+   [
+    "la gruyère",
+    "le gruyère"
+   ]
+  ]
+ },
+ "gateau-de-folkestone": {
+  "steps": [
+   {
+    "text": "Travaillez les jaunes d'œufs avec le sucre."
+   },
+   {
+    "text": "Faites tiédir le lait, incorporez-le ainsi que la vanille, les brioches émiettées et le Kirsch.",
+    "sub": [
+     "Battez le tout."
+    ]
+   },
+   {
+    "text": "Faites cuire au four dans un grand bol de verre ou de faïence.",
+    "sub": [
+     "Retirez le gâteau du four."
+    ]
+   },
+   {
+    "text": "Saupoudrez les fraises de sucre.",
+    "sub": [
+     "Arrosez-les de Kirsch et laissez macérer quelques instants.",
+     "Recouvrez le gâteau des fruits."
+    ]
+   },
+   {
+    "text": "Battez les 2 blancs en neige avec un peu de sucre.",
+    "sub": [
+     "Recouvrez les fruits et faites dorer au four."
+    ]
+   },
+   {
+    "text": "Servez tiède ou froid."
+   }
+  ],
+  "corrections": [
+   [
+    "oeufs",
+    "œufs"
+   ],
+   [
+    "macerer",
+    "macérer"
+   ]
+  ]
+ },
+ "flan-aux-fraises": {
+  "steps": [
+   {
+    "n": "I",
+    "text": "Travaillez les œufs entiers en ajoutant 150g de sucre."
+   },
+   {
+    "n": "II",
+    "text": "Ajoutez peu à peu la farine et continuez de battre."
+   },
+   {
+    "n": "III",
+    "text": "Ajoutez les ¾ de litre de lait froid, remuez bien.",
+    "sub": [
+     "Le mélange doit être lisse comme une crème."
+    ]
+   },
+   {
+    "n": "IV",
+    "text": "Coupez les 4 brioches en tranches fines et régulières."
+   },
+   {
+    "n": "V",
+    "text": "Beurrez un plat, disposez les brioches dans le fond et ajoutez les fraises lavées."
+   },
+   {
+    "n": "VI",
+    "text": "Versez dessus le mélange de crème."
+   },
+   {
+    "n": "VII",
+    "text": "Enfournez et faites cuire à four doux 1 heure.",
+    "sub": [
+     "Puis sortez le flan du four.",
+     "Saupoudrez-le de sucre et laissez refroidir avant de servir."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "oeufs",
+    "œufs"
+   ],
+   [
+    "de litres",
+    "de litre"
+   ],
+   [
+    "melange",
+    "mélange"
+   ],
+   [
+    "IIII",
+    "IV"
+   ]
+  ]
+ },
+ "cerises-meringuees": {
+  "steps": [
+   {
+    "text": "Enlevez queues et noyaux des cerises."
+   },
+   {
+    "text": "Mettez les fruits dans une casserole avec 200 gr de sucre et un verre d'eau.",
+    "sub": [
+     "Faites cuire la compote.",
+     "Il faut que les fruits ne s'écrasent pas et que le sirop soit épais."
+    ]
+   },
+   {
+    "text": "Si le sirop est trop liquide, lorsque les cerises sont cuites, sortez-les avec l'écumoire et faites réduire le sirop."
+   },
+   {
+    "text": "Versez la compote dans un plat allant au four."
+   },
+   {
+    "text": "Battez les blancs en neige.",
+    "sub": [
+     "Ajoutez les 50 gr de sucre et couvrez [?] la compote d'une couche de blanc.",
+     "Saupoudrez avec le reste du sucre."
+    ]
+   },
+   {
+    "text": "Passez à four pas très chaud."
+   }
+  ],
+  "corrections": [
+   [
+    "lorsque lorsque",
+    "lorsque"
+   ],
+   [
+    "Versez compote",
+    "Versez la compote"
+   ]
+  ]
+ },
+ "fraises-romanoff": {
+  "steps": [
+   {
+    "text": "Frottez longuement les morceaux de sucre sur les écorces d'orange."
+   },
+   {
+    "text": "Mettez à macérer les fraises avec le curaçao et le sucre."
+   },
+   {
+    "text": "Placez le tout dans un plat que vous posez dans une terrine de glace pilée."
+   },
+   {
+    "text": "Garnir de crème chantilly."
+   }
+  ]
+ },
+ "suite-d-une-recette-debut-manquant": {
+  "steps": [
+   {
+    "text": "… beurré, puis recouvrez [?] la pâte à moitié de la hauteur."
+   },
+   {
+    "text": "Laissez lever jusqu'au bord."
+   },
+   {
+    "text": "Faites cuire une heure à four moyen.",
+    "sub": [
+     "Laissez refroidir avant de démouler."
+    ]
+   },
+   {
+    "text": "Saupoudrez de sucre glace."
+   }
+  ]
+ }
 }

@@ -144,7 +144,22 @@ export default function RecipePage({ r }) {
                       )
                     })}
                   </ol>
-                  {r.steps && <p className="note-etapes">Ponctuation ajoutée pour la lecture. Ses mots exacts : « Son texte ».</p>}
+                  {r.steps && (
+                    <p className="note-etapes">
+                      {r.corrections?.length ? 'Ponctuation et petites fautes corrigées pour la lecture.' : 'Ponctuation ajoutée pour la lecture.'}
+                      {' '}Ses mots exacts : <span className="nowrap">« Son texte »</span>.
+                    </p>
+                  )}
+                  {r.corrections?.length > 0 && (
+                    <details className="corrections">
+                      <summary>Petites corrections ({r.corrections.length})</summary>
+                      <ul>
+                        {r.corrections.map(([avant, apres], i) => (
+                          <li key={i}><s>{avant}</s> <span aria-hidden="true">→</span><span className="sr-only">corrigé en</span> {apres}</li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
                 </>
               ) : (
                 r.method.map((p, i) => <p key={i}><Transcript text={p} /></p>)

@@ -297,6 +297,10 @@ main:focus { outline: none; }
 .sous-etapes label.fait .puce { background: var(--encre); transform: scale(.85); }
 .sous-etapes label.fait > span:last-child { text-decoration: line-through; text-decoration-color: var(--grenade); text-decoration-thickness: 2px; color: var(--texte-doux); }
 .note-etapes { margin: 0; font-size: .8rem; line-height: 32px; color: var(--texte-doux); }
+.corrections { font-size: .85rem; color: var(--texte-doux); }
+.corrections summary { min-height: 32px; display: inline-flex; align-items: center; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.corrections ul { margin: 0 0 var(--e2); padding-left: var(--e5); line-height: 32px; }
+.corrections s { text-decoration-color: var(--grenade); }
 .mode-cuisine .sous-etapes label { font-size: 1.3rem; line-height: 1.6; }
 .mode-cuisine .etapes li label { font-size: 1.45rem; line-height: 1.6; }
 .mode-cuisine .etapes li + li { margin-top: var(--e3); }
@@ -429,3 +433,4 @@ main:focus { outline: none; }
   .write { clip-path: none !important; }
   .reveal { opacity: 1 !important; transform: none !important; }
 }
+.nowrap { white-space: nowrap; }

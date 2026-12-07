@@ -53,8 +53,13 @@ Write ONE JSON file (UTF-8) with an array of recipe objects to the path you are 
 
 ## Readable steps (data/steps.json) — a second, separate pass
 The verbatim "method" above never changes. For the site's "En étapes" view, add an entry in data/steps.json,
-keyed by recipe id: a list of {"text": "...", "sub": ["...", ...]} (and "n": "I" when she numbered the step herself).
-- Same words, same order, nothing added or removed (her repetitions and spellings included).
+keyed by recipe id: {"steps": [{"text": "...", "sub": ["...", ...]}], "corrections": [["her text", "fixed"], ...]}
+("n": "I" on a step when she numbered it herself).
+- Same words, same order, nothing added or removed (her repetitions included).
 - Only punctuation, capitals and grouping may change: one main step per phase, the smaller actions inside it in "sub".
+- Obvious slips (spelling, accents, a doubled word, a missing article, agreement) may be fixed, but only if
+  listed in "corrections" as [her exact text, corrected text]. The site shows that list under the steps.
+  Never "correct" a word you can't read or a quantity: those go in transcriber_comments for the family.
 - Keep [?] and {braces} exactly where they are.
-tools/build_data.py checks this word by word and stops if anything differs.
+tools/build_data.py applies the listed corrections to her text, then checks word by word and stops if anything
+else differs, or if a listed correction is not in her text.
