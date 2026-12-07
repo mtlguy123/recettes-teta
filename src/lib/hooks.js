@@ -18,8 +18,10 @@ export function useRoute() {
       current.current = next.path
       const apply = () => flushSync(() => setRoute(next))
       // transition de vue entre la fiche et la recette (pas à chaque lettre tapée dans la recherche)
-      if (pageChanges && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.startViewTransition(apply)
+      if (pageChanges && !document.hidden && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const t = document.startViewTransition(apply)
+        t.ready.catch(() => {}) // transition abandonnée (onglet caché…) : la page change quand même
+        t.finished.catch(() => {})
       } else apply()
     }
     window.addEventListener('hashchange', on)
