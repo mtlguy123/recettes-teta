@@ -6,7 +6,7 @@ import Lightbox from './Lightbox'
 import { RECIPES, catLabel, cleanCredit, deNom, pageLabel, pageSrc } from '../lib/data'
 import { useReveal, useWakeLock } from '../lib/hooks'
 import { splitSteps, ROMAN } from '../lib/steps'
-import { convertir } from '../lib/mesures'
+import { convertir, enToutesLettres } from '../lib/mesures'
 
 export default function RecipePage({ r }) {
   const [cuisine, setCuisine] = useState(false)
@@ -26,7 +26,11 @@ export default function RecipePage({ r }) {
     const t = [...r.groups.flatMap((g) => g.items), ...steps.flatMap((s) => [s.text, ...(s.sub || [])])]
     return t.some((x) => convertir(x, 'imperial', r.id) !== x || convertir(x, 'metrique', r.id) !== x)
   }, [r, steps])
-  const cv = (t) => (convertible ? convertir(t, mesures, r.id) : t)
+  // « gr. cuil. » écrit en toutes lettres, puis mesures converties si on l'a demandé
+  const cv = (t) => {
+    const lu = enToutesLettres(t)
+    return convertible ? convertir(lu, mesures, r.id) : lu
+  }
   const ref = useReveal()
   useWakeLock(cuisine)
 

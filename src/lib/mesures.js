@@ -202,3 +202,19 @@ export function convertir(texte, mode, id) {
     return v >= 250 ? `⟦${Math.round((((v - 32) * 5) / 9) / 10) * 10} °C|${m}⟧` : `${v} °C`
   })
 }
+
+// « gr. cuil. » → « grande cuillère », « p. cuil. » → « petite cuillère », « gr. verre » → « grand verre ».
+// Pour la lecture seulement : « Son texte » et la page gardent ses abréviations.
+const ABREV_RE = /(\d+(?:[.,]\d+)?\s*[½¼¾⅓⅔]?\s*)?(\{?)\b(grs?|p)\.?(\}?)\s*(\{?)(cuill?[ée]r[ée]es?|cuill?ères?|cuill?\.?|verres?|paquets?)(?![a-zà-ÿ])(\}?)/gi
+export function enToutesLettres(texte) {
+  if (!texte) return texte
+  return texte.replace(ABREV_RE, (m, n = '', a1, taille, f1, a2, objet, f2) => {
+    const pluriel = n && nombre(n) >= 2
+    const o = objet.toLowerCase()
+    const genre = o.startsWith('cuil') ? 'f' : 'm'
+    const grand = taille.toLowerCase() === 'p' ? (genre === 'f' ? 'petite' : 'petit') : genre === 'f' ? 'grande' : 'grand'
+    const nom = /r[ée]e/.test(o) ? 'cuillerée' : o.startsWith('cuil') ? 'cuillère' : o.startsWith('verre') ? 'verre' : 'paquet'
+    const mots = pluriel ? `${grand}s ${nom}s` : `${grand} ${nom}`
+    return n + (a1 || a2 ? `{${mots}}` : mots)
+  })
+}
