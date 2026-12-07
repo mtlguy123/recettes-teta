@@ -1,0 +1,51 @@
+/* ─────────────────────────────────────────────────────────────
+   Thème — toutes les valeurs partagées du site, en un seul endroit.
+   Palette d'une cuisine libanaise : cèdre, grenade, pistache,
+   fleur d'oranger, et le bleu du stylo de Teta.
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* couleurs */
+  --cedre: #1f4d3a;          /* vert cèdre : en-tête */
+  --cedre-fonce: #163a2b;
+  --grenade: #b3262e;        /* rouge grenade : accents, annotations */
+  --grenade-pale: #f6d9d4;
+  --pistache: #b9c27a;
+  --abricot: #f2a65a;        /* fleur d'oranger / abricot */
+  --encre: #23347a;          /* son stylo bleu */
+  --encre-pale: #dfe4f3;
+  --papier: #f6efe2;         /* papier du cahier */
+  --papier-clair: #fbf7ef;
+  --papier-fonce: #ebe1cd;
+  --texte: #2a2320;
+  --texte-doux: #6b5f55;
+  --ligne-cahier: #c9d6e8;   /* lignes bleues du cahier */
+  --marge-cahier: #e3a0a0;   /* marge rouge */
+  --sur-cedre: #f6efe2;
+  --sur-cedre-doux: rgba(246, 239, 226, .72);
+
+  /* typographie */
+  --f-titre: "Gloock", Georgia, "Times New Roman", serif;
+  --f-texte: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --f-main: "Caveat Brush", "Segoe Print", cursive;
+  --f-arabe: "Noto Naskh Arabic", "Geeza Pro", serif;
+  --f-arabe-titre: "Reem Kufi", "Noto Naskh Arabic", sans-serif;
+
+  /* espacements (base 4) */
+  --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 24px; --e6: 32px; --e7: 48px; --e8: 64px; --e9: 96px;
+
+  /* formes */
+  --r-petit: 4px;
+  --r-carte: 6px;
+  --r-pilule: 999px;
+  --ombre-carte: 0 1px 0 rgba(42, 35, 32, .06), 0 10px 24px -14px rgba(42, 35, 32, .35);
+  --ombre-levee: 0 2px 0 rgba(42, 35, 32, .05), 0 22px 40px -18px rgba(42, 35, 32, .45);
+
+  /* mouvement */
+  --ease-sortie: cubic-bezier(.2, .75, .15, 1);
+  --ease-ressort: cubic-bezier(.3, 1.6, .5, 1);
+  --duree: .6s;
+
+  /* mise en page */
+  --largeur: 1240px;
+  --gouttiere: max(20px, env(safe-area-inset-left, 0px));
+}

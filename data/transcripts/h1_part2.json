@@ -1,0 +1,520 @@
+[
+  {
+    "title": "Ananas à la crême",
+    "pages": [
+      "h1_p09"
+    ],
+    "region": {
+      "page": "h1_p09",
+      "top": 0.07,
+      "bottom": 0.66
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.11
+    },
+    "credit": null,
+    "groups": [],
+    "method": [
+      "Egoutez le contenu d'une boite d'ananas. Mélangez le jus de l'ananas avec un verre de bon vin blanc. Délayez 2 gr. cuil. de farine avec ce liquide. mélangez-y 3 œufs. Faites chauffer doucement dans une casserole en travaillant la crême avec un petit fouet. Arrêtez la cuisson dès que la crême est souple et épaisse, parfumez-la au Kirch. Etalez cette crême dans un compotier. Disposez dessus les tranches d'ananas"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème à l'ananas (ananas à la crème)",
+    "confidence": "high",
+    "transcriber_comments": "Recette entièrement rédigée, sans liste d'ingrédients. Quantités dans le texte : 1 boîte d'ananas, 1 verre de vin blanc, 2 gr. cuil. de farine, 3 œufs, Kirch."
+  },
+  {
+    "title": "Pâtes à chouse",
+    "pages": [
+      "h1_p10"
+    ],
+    "region": {
+      "page": "h1_p10",
+      "top": 0.08,
+      "bottom": 0.39
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.12
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "125 grs farine",
+          "100 grs beurre",
+          "15 grs sucre",
+          "3 grs sel",
+          "¼ litre d'eau",
+          "4 œufs entiers"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "pates-de-base",
+    "dish_name_common": "Pâte à choux",
+    "confidence": "high",
+    "transcriber_comments": "Titre écrit tel quel « Pâtes à chouse » (= pâte à choux). Pas de méthode."
+  },
+  {
+    "title": "Crême pâtissière",
+    "pages": [
+      "h1_p10"
+    ],
+    "region": {
+      "page": "h1_p10",
+      "top": 0.43,
+      "bottom": 0.66
+    },
+    "title_band": {
+      "top": 0.43,
+      "bottom": 0.48
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "200 grs sucre (1 gr. verre)",
+          "75 grs farine (⅔ {gr. verre})",
+          "6 jaunes d'œufs",
+          "½ litre de lait vanillé"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "pates-de-base",
+    "dish_name_common": "Crème pâtissière",
+    "confidence": "high",
+    "transcriber_comments": "Équivalences en verres notées à droite ; la 2e utilise un signe de répétition sous « verre », développé en {gr. verre}. Pas de méthode."
+  },
+  {
+    "title": "Kake [?] Rayes [?]",
+    "pages": [
+      "h1_p11"
+    ],
+    "region": {
+      "page": "h1_p11",
+      "top": 0.08,
+      "bottom": 0.39
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.14
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "500 gr. beurre",
+          "500 grs sucre",
+          "9 œufs",
+          "500 grs farine",
+          "B.P. zeste citron.",
+          "fruits secs raisins secs Rhum."
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Cake aux fruits (fruit cake)",
+    "confidence": "medium",
+    "transcriber_comments": "Titre difficile : lu « Kake Rayes » (peut-être « Kabé » ; probablement « cake » écrit phonétiquement). Ingrédients sûrs. Pas de quantités pour B.P., zeste, fruits secs, raisins, rhum. Pas de méthode."
+  },
+  {
+    "title": "Glace aux biscuit",
+    "pages": [
+      "h1_p11"
+    ],
+    "region": {
+      "page": "h1_p11",
+      "top": 0.46,
+      "bottom": 0.76
+    },
+    "title_band": {
+      "top": 0.46,
+      "bottom": 0.52
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "¾ litre de lait",
+          "8 œufs",
+          "175 grs sucre",
+          "200 gr. pralines pilées",
+          "175 biscuit à la cuillère",
+          "1 verre à bordeau de Kirch"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Glace pralinée aux biscuits à la cuillère",
+    "confidence": "high",
+    "transcriber_comments": "« 175 biscuit à la cuillère » sans unité (probablement grammes). Le ¾ et le 8 sont serrés dans la marge mais se lisent ¾ litre de lait / 8 œufs. Pas de méthode."
+  },
+  {
+    "title": "Pâte feuilletée",
+    "pages": [
+      "h1_p12"
+    ],
+    "region": {
+      "page": "h1_p12",
+      "top": 0.08,
+      "bottom": 0.32
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.14
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "250 grs farine équivaut 1 verre ¾",
+          "250 grs beurre {équivaut} ½ paquet Danish",
+          "2 décilitre eau froide",
+          "5 grs sel"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "pates-de-base",
+    "dish_name_common": "Pâte feuilletée",
+    "confidence": "high",
+    "transcriber_comments": "« Danish » = sans doute une marque de beurre danois. « décilitre » est un peu tassé. Pas de méthode."
+  },
+  {
+    "title": "Roulade",
+    "pages": [
+      "h1_p12"
+    ],
+    "region": {
+      "page": "h1_p12",
+      "top": 0.42,
+      "bottom": 0.88
+    },
+    "title_band": {
+      "top": 0.42,
+      "bottom": 0.46
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "2 œufs",
+          "1 tasse de sucre",
+          "1½ farine",
+          "4 gr. cuil. de lait",
+          "Vanille 2 cuil B.P."
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          "6 œufs",
+          "2 tasse sucre",
+          "3 {tasse} farine",
+          "12 gr. cuil. lait",
+          "50 gr beurre"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Roulé / gâteau roulé (Swiss roll)",
+    "confidence": "medium",
+    "transcriber_comments": "Deux listes sans sous-titre (la 2e semble une version plus grande). « 1½ farine » sans unité (tasse sous-entendue). 2e liste, farine : un chiffre est surchargé/barré à côté (ressemble à « ¾ » ou « 4 ») et « 3 » est réécrit dans la marge ; lu « 3 » — à vérifier. Pas de méthode."
+  },
+  {
+    "title": "Pâte brisée",
+    "pages": [
+      "h1_p13"
+    ],
+    "region": {
+      "page": "h1_p13",
+      "top": 0.09,
+      "bottom": 0.38
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "250 grs farine",
+          "150 {grs} beurre",
+          "20 gr. sucre",
+          "¼ verre eau",
+          "1 jaune d'œufs"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "pates-de-base",
+    "dish_name_common": "Pâte brisée",
+    "confidence": "high",
+    "transcriber_comments": "Pas de méthode."
+  },
+  {
+    "title": "Tarte aux abricots",
+    "pages": [
+      "h1_p13"
+    ],
+    "region": {
+      "page": "h1_p13",
+      "top": 0.48,
+      "bottom": 0.78
+    },
+    "title_band": {
+      "top": 0.48,
+      "bottom": 0.54
+    },
+    "credit": "Hilda",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "¾ tasse beurre",
+          "¾ {tasse} sucre poudre",
+          "2 œufs entiers",
+          "3½ tasses farine",
+          "B. P. vanille zeste citron"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "tartes",
+    "dish_name_common": "Tarte aux abricots",
+    "confidence": "high",
+    "transcriber_comments": "Seulement la pâte ; pas de méthode ni d'indication pour les abricots."
+  },
+  {
+    "title": "Gâteau à l'orange",
+    "pages": [
+      "h1_p14"
+    ],
+    "region": {
+      "page": "h1_p14",
+      "top": 0.09,
+      "bottom": 0.73
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.16
+    },
+    "credit": "Mimi",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "250 grs de sucre",
+          "250 grs de farine",
+          "175 {grs} beurre",
+          "8 œufs",
+          "1 bouteille sirop d'orange",
+          "zeste de citron et d'orange",
+          "B.P. une cuil. à soupe"
+        ]
+      }
+    ],
+    "method": [
+      "Battre les œufs entiers",
+      "Ajouter le sucre petit à petit et batt.",
+      "Mélanger le B.P. avec la farine et les ajouter en tournant à la main. Fondre le beurre au bain Marie et l'ajouter à la pâte sans trop mélanger.",
+      "Couvrir le fond du moule avec papier beurré"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau à l'orange (imbibé au sirop)",
+    "confidence": "high",
+    "transcriber_comments": "Usage du sirop d'orange non précisé (probablement pour imbiber après cuisson). Pas de température/temps de cuisson."
+  },
+  {
+    "title": "Pâtes à Madeleine",
+    "pages": [
+      "h1_p15"
+    ],
+    "region": {
+      "page": "h1_p15",
+      "top": 0.09,
+      "bottom": 0.36
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "125 grs farine",
+          "125 grs sucre",
+          "125 grs beurre",
+          "3 œufs",
+          "1 cuil. à soupe Rhum"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [
+      "Calcul en haut à droite de la page : 125 × 3 = 375"
+    ],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Madeleines",
+    "confidence": "high",
+    "transcriber_comments": "Le calcul 125×3 suggère un triplement de la recette. Pas de méthode."
+  },
+  {
+    "title": "Pâte à financier [?]",
+    "pages": [
+      "h1_p15"
+    ],
+    "region": {
+      "page": "h1_p15",
+      "top": 0.47,
+      "bottom": 0.7
+    },
+    "title_band": {
+      "top": 0.47,
+      "bottom": 0.51
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "175 gr. sucre",
+          "35 grs d'amande",
+          "125 gr. beurre",
+          "5 blancs d'œufs",
+          "90 gr. farine"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Financiers",
+    "confidence": "medium",
+    "transcriber_comments": "Titre : la fin du mot est peu nette (« financee »/« financier ») ; les ingrédients confirment des financiers. Quantités sûres. Pas de méthode."
+  },
+  {
+    "title": "Biscuit Rose",
+    "pages": [
+      "h1_p16"
+    ],
+    "region": {
+      "page": "h1_p16",
+      "top": 0.09,
+      "bottom": 0.39
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "1 tasse corne flour [?]",
+          "1 {tasse} sucre",
+          "3 œufs",
+          "1 tasse de beurre",
+          "3 cuil. B.P. une pincée de sel vanille",
+          "3 tasses ½ farine"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Biscuit rose (gâteau à la fécule de maïs)",
+    "confidence": "medium",
+    "transcriber_comments": "« corne flour » = cornflour (fécule de maïs), orthographe incertaine (peut se lire « corne floor »). Pas de méthode."
+  },
+  {
+    "title": "Pizza",
+    "pages": [
+      "h1_p16"
+    ],
+    "region": {
+      "page": "h1_p16",
+      "top": 0.46,
+      "bottom": 0.8
+    },
+    "title_band": {
+      "top": 0.46,
+      "bottom": 0.51
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "100 g. de beurre",
+          "1 Kg. de farine",
+          "1 litre de lait",
+          "30 gr. levure 1 pincée de sucre eau un peu si la pâte en a besoin."
+        ]
+      }
+    ],
+    "method": [
+      "Laisser reposer la pâte.",
+      "Enduire la pâte d'huile thym tomate olives noires anchois [?] fromage"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Pizza",
+    "confidence": "medium",
+    "transcriber_comments": "« anchois » ressemble à « enchois ». La ligne de levure continue sans coupure vers la méthode ; découpée seulement à « Laisser reposer »."
+  }
+]

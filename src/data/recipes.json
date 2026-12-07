@@ -1,0 +1,1535 @@
+[
+ {
+  "id": "gateau-aux-amandes",
+  "title": "Gâteau aux amandes",
+  "cahier": 1,
+  "pages": [
+   "h1_p02"
+  ],
+  "region": {
+   "page": "h1_p02",
+   "top": 0.07,
+   "bottom": 0.45
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 verre de galette",
+     "2½ {verres} {de} sucre",
+     "1 {verre} d'amande grillée",
+     "2 cuillerée de farine",
+     "7 œufs",
+     "jus et zeste d'une orange",
+     "cognac",
+     "B. P.  vanille"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Gâteau aux amandes",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Ligne « 2½ » : deux guillemets de répétition sous « verre » et « de ». Ligne « 1 » : un seul guillemet sous « verre ». La « Crème au beurre » plus bas sur la même page est probablement le glaçage de ce gâteau (transcrite à part).",
+  "titleImg": "titres/gateau-aux-amandes.png",
+  "titleRatio": 5.988,
+  "photo": null
+ },
+ {
+  "id": "creme-au-beurre",
+  "title": "Crème au beurre",
+  "cahier": 1,
+  "pages": [
+   "h1_p02"
+  ],
+  "region": {
+   "page": "h1_p02",
+   "top": 0.58,
+   "bottom": 0.84
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "¾ paquet de beurre",
+     "1 blanc d'œuf",
+     "1 cuil. cognac",
+     "1 verre sucre en poudre",
+     "cacao à volonté"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Crème au beurre",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Probablement la garniture du Gâteau aux amandes au-dessus. « cognac » ressemble à « cagnac » dans l'écriture ; lu comme cognac.",
+  "titleImg": "titres/creme-au-beurre.png",
+  "titleRatio": 7.208,
+  "photo": {
+   "src": "photos/creme-au-beurre.jpg",
+   "title": "Buttercreme in einer Glasschüssel-8493.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buttercreme_in_einer_Glassch%C3%BCssel-8493.jpg"
+  }
+ },
+ {
+  "id": "savoyard",
+  "title": "Savoyard",
+  "cahier": 1,
+  "pages": [
+   "h1_p03"
+  ],
+  "region": {
+   "page": "h1_p03",
+   "top": 0.1,
+   "bottom": 0.75
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "8 œufs",
+     "½ paquet de beurre",
+     "2 tablettes de chocolat",
+     "2 onces savoyard",
+     "lait à volonté",
+     "cognac, vanille"
+    ]
+   }
+  ],
+  "method": [
+   "Dissoudre le chocolat au feu avec le beurre. Battre le blanc d'œuf seul et le jaune à part. ajouter le jaune avec un peu de vanille sur le chocolat. ajouter le blanc d'œuf. Trempez les savoyards dans le lait mélangé avec un peu de cognac les recouvrir de chocolat"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Savoyard / Charlotte au chocolat",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "« 2 onces savoyard » : quantité de biscuits à la cuillère (savoyards) en onces.",
+  "titleImg": "titres/savoyard.png",
+  "titleRatio": 2.495,
+  "photo": null
+ },
+ {
+  "id": "gateau-aux-chocolat",
+  "title": "gâteau aux chocolat",
+  "cahier": 1,
+  "pages": [
+   "h1_p04"
+  ],
+  "region": {
+   "page": "h1_p04",
+   "top": 0.1,
+   "bottom": 0.45
+  },
+  "credit": "Assia [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "8 œufs",
+     "1⅔ tasses de sucre",
+     "1 paquet de beurre",
+     "2 tasses de galettes",
+     "2 {tasses} {de} noise [?]",
+     "½ tasse de cacao",
+     "4 cuill. à thé B. P.",
+     "vanille zeste de citron"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Gâteau au chocolat aux noix",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "À vérifier : la quantité de sucre ressemble à 1⅔ (un « 2 » au-dessus de la barre, un petit « 3 » dessous), pourrait aussi être 1½. Le mot « noise » est écrit ainsi ; sens probable : noix (ou noisettes). Titre écrit « aux » chocolat. Nom en marge lu « Assia » (pourrait être « Asma »).",
+  "titleImg": "titres/gateau-aux-chocolat.png",
+  "titleRatio": 4.367,
+  "photo": null
+ },
+ {
+  "id": "biscuit-aux-amandes",
+  "title": "Biscuit aux amandes",
+  "cahier": 1,
+  "pages": [
+   "h1_p04"
+  ],
+  "region": {
+   "page": "h1_p04",
+   "top": 0.48,
+   "bottom": 0.77
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 verre de beurre de cuisine",
+     "1 {verre} {de} sucre",
+     "5 œufs",
+     "1 cuil. à soupe B. P.",
+     "farine suivant la pâte",
+     "1 tasse de raisin sec"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Cake aux raisins secs",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Aucune amande n'apparaît dans la liste malgré le titre ; rien n'a été ajouté.",
+  "titleImg": "titres/biscuit-aux-amandes.png",
+  "titleRatio": 9.27,
+  "photo": null
+ },
+ {
+  "id": "gateau-a-l-orange",
+  "title": "Gâteau à l'orange",
+  "cahier": 1,
+  "pages": [
+   "h1_p05"
+  ],
+  "region": {
+   "page": "h1_p05",
+   "top": 0.09,
+   "bottom": 0.85
+  },
+  "credit": "Mme Hanny",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "2 verres de farine (Gold-Médal)",
+     "2 {verres} {de} sucre en poudre",
+     "8 œufs les blancs battus en neige",
+     "200 grs de beurre frais",
+     "jus et zeste d'une orange",
+     "1 verre d'amande hachées",
+     "1 cuillère à soupe B. P.",
+     "1 {cuillère} {à} {soupe} de curaçao"
+    ]
+   }
+  ],
+  "method": [
+   "Battre le beurre ajouter les jaunes d'œufs puis le sucre le jus d'orange les amandes la farine et en dernier lieu les blancs battus en neige qu'on incorpore doucement. Mettre la pâte dans un moule beurré et fariné faire cuire dans un four moyen à 350°."
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Gâteau à l'orange",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "350° = degrés Fahrenheit (environ 175 °C). Nom en marge écrit « Mme Hanny » (abrégé « Mme » en exposant).",
+  "titleImg": "titres/gateau-a-l-orange.png",
+  "titleRatio": 4.619,
+  "photo": null
+ },
+ {
+  "id": "creme-renversee",
+  "title": "Crème renversée",
+  "cahier": 1,
+  "pages": [
+   "h1_p06"
+  ],
+  "region": {
+   "page": "h1_p06",
+   "top": 0.07,
+   "bottom": 0.33
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 Kg lait",
+     "7 œufs",
+     "10 cuillerées de sucre",
+     "vanille  zeste de citron",
+     "1 verre sucre brûlé"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Crème renversée / Crème caramel",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Un gribouillis (hachures) en marge à gauche du titre, sans texte.",
+  "titleImg": "titres/creme-renversee.png",
+  "titleRatio": 4.891,
+  "photo": {
+   "src": "photos/creme-renversee.jpg",
+   "title": "Italian Creme Caramel.JPG",
+   "author": "BokuAlec",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Italian_Creme_Caramel.JPG"
+  }
+ },
+ {
+  "id": "chocolat-chaud",
+  "title": "Chocolat chaud",
+  "cahier": 1,
+  "pages": [
+   "h1_p06"
+  ],
+  "region": {
+   "page": "h1_p06",
+   "top": 0.45,
+   "bottom": 0.65
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "175 grs chocolat",
+     "½ tasse à thé café",
+     "4 grandes tasses de lait chaud",
+     "6 morceaux de sucre",
+     "crème fouettée"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "boissons",
+  "dish": "Chocolat chaud",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "",
+  "titleImg": "titres/chocolat-chaud.png",
+  "titleRatio": 5.855,
+  "photo": {
+   "src": "photos/chocolat-chaud.jpg",
+   "title": "Hot chocolate in Bengaluru (2026) 32.jpg",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_in_Bengaluru_(2026)_32.jpg"
+  }
+ },
+ {
+  "id": "barazek",
+  "title": "Barazek",
+  "cahier": 1,
+  "pages": [
+   "h1_p07"
+  ],
+  "region": {
+   "page": "h1_p07",
+   "top": 0.1,
+   "bottom": 0.43
+  },
+  "credit": "Claire [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "5 verres de farine",
+     "1½ {verres} {de} sucre",
+     "1 {verre} {de} crisco",
+     "2½ cuil. B. P."
+    ]
+   }
+  ],
+  "method": [
+   "Faire la pâte avec de lait et de l'eau partie égale. Enduire de miel et de simson [?]"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "libanais",
+  "dish": "Barazek",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "« simson » [?] = sésame (simsom, mot arabe) ; dernier mot difficile à lire. « Enduire » pourrait être écrit « Enduira ». Nom en marge lu « Claire » (fin du mot peu lisible).",
+  "titleImg": "titres/barazek.png",
+  "titleRatio": 2.525,
+  "photo": {
+   "src": "photos/barazek.jpg",
+   "title": "برازق شامية.jpg",
+   "author": "Mohammed Qays Kazem",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B1%D8%A7%D8%B2%D9%82_%D8%B4%D8%A7%D9%85%D9%8A%D8%A9.jpg"
+  }
+ },
+ {
+  "id": "sfouf",
+  "title": "Sfouf",
+  "cahier": 1,
+  "pages": [
+   "h1_p07"
+  ],
+  "region": {
+   "page": "h1_p07",
+   "top": 0.47,
+   "bottom": 0.95
+  },
+  "credit": "Minerve [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "8 verres farines",
+     "4 {verres} sucre",
+     "1 verre crisco",
+     "1 verre huile d'olive",
+     "1 gr. cuillère عقدة صفرة [?]",
+     "1 petite {cuillère} Bicarbonate de soude",
+     "2 grandes {cuillères} anis يانسون [?]",
+     "1 {grande} {cuillère} B. P.",
+     "1 verre d'eau ou l'on dissout le sucre sur le feu",
+     "1 once d'amande"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": "Mots arabes dans la liste : « عقدة صفرة » = curcuma ; « يانسون » = anis.",
+  "category": "libanais",
+  "dish": "Sfouf",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Recette en français avec deux mots arabes (language laissé à « fr », traductions dans translation_fr). Lecture de l'arabe incertaine mais cohérente avec le sfouf (curcuma, anis). « sur le feu » est écrit en deux morceaux au bout de la ligne (« sur » au-dessus, « le feu » en dessous). Nom en marge lu « Minerve » (pourrait être « Mirena » / « Minena »).",
+  "titleImg": "titres/sfouf.png",
+  "titleRatio": 2.323,
+  "photo": {
+   "src": "photos/sfouf.jpg",
+   "title": "Sfoufs (8280943024) (cropped).jpg",
+   "author": "celinecelines",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sfoufs_(8280943024)_(cropped).jpg"
+  }
+ },
+ {
+  "id": "gateau-au-chocolat",
+  "title": "Gâteau au chocolat",
+  "cahier": 1,
+  "pages": [
+   "h1_p08"
+  ],
+  "region": {
+   "page": "h1_p08",
+   "top": 0.1,
+   "bottom": 0.5
+  },
+  "credit": "Maria [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "2 tasses de farine",
+     "1½ {tasses} {de} sucre",
+     "1 {tasse} {de} lait",
+     "1 paquet de beurre",
+     "3 œufs",
+     "2 cuill. à café de B. P.",
+     "1 {cuill.} {à} {café} vanille",
+     "1 tablette de chocolat",
+     "2 zestes de citron"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Gâteau au chocolat",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Nom en marge lu « Maria » (pourrait être « Marie »).",
+  "titleImg": "titres/gateau-au-chocolat.png",
+  "titleRatio": 3.915,
+  "photo": null
+ },
+ {
+  "id": "ananas-a-la-creme",
+  "title": "Ananas à la crême",
+  "cahier": 1,
+  "pages": [
+   "h1_p09"
+  ],
+  "region": {
+   "page": "h1_p09",
+   "top": 0.07,
+   "bottom": 0.66
+  },
+  "credit": null,
+  "groups": [],
+  "method": [
+   "Egoutez le contenu d'une boite d'ananas. Mélangez le jus de l'ananas avec un verre de bon vin blanc. Délayez 2 gr. cuil. de farine avec ce liquide. mélangez-y 3 œufs. Faites chauffer doucement dans une casserole en travaillant la crême avec un petit fouet. Arrêtez la cuisson dès que la crême est souple et épaisse, parfumez-la au Kirch. Etalez cette crême dans un compotier. Disposez dessus les tranches d'ananas"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Crème à l'ananas (ananas à la crème)",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Recette entièrement rédigée, sans liste d'ingrédients. Quantités dans le texte : 1 boîte d'ananas, 1 verre de vin blanc, 2 gr. cuil. de farine, 3 œufs, Kirch.",
+  "titleImg": "titres/ananas-a-la-creme.png",
+  "titleRatio": 6.714,
+  "photo": null
+ },
+ {
+  "id": "pates-a-chouse",
+  "title": "Pâtes à chouse",
+  "cahier": 1,
+  "pages": [
+   "h1_p10"
+  ],
+  "region": {
+   "page": "h1_p10",
+   "top": 0.08,
+   "bottom": 0.39
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "125 grs farine",
+     "100 grs beurre",
+     "15 grs sucre",
+     "3 grs sel",
+     "¼ litre d'eau",
+     "4 œufs entiers"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "pates-de-base",
+  "dish": "Pâte à choux",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Titre écrit tel quel « Pâtes à chouse » (= pâte à choux). Pas de méthode.",
+  "titleImg": "titres/pates-a-chouse.png",
+  "titleRatio": 4.294,
+  "photo": {
+   "src": "photos/pates-a-chouse.jpg",
+   "title": "Choux pastry buns, 2009.jpg",
+   "author": "Two Helmets Cooking",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Choux_pastry_buns,_2009.jpg"
+  }
+ },
+ {
+  "id": "creme-patissiere",
+  "title": "Crême pâtissière",
+  "cahier": 1,
+  "pages": [
+   "h1_p10"
+  ],
+  "region": {
+   "page": "h1_p10",
+   "top": 0.43,
+   "bottom": 0.66
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "200 grs sucre (1 gr. verre)",
+     "75 grs farine (⅔ {gr. verre})",
+     "6 jaunes d'œufs",
+     "½ litre de lait vanillé"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "pates-de-base",
+  "dish": "Crème pâtissière",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Équivalences en verres notées à droite ; la 2e utilise un signe de répétition sous « verre », développé en {gr. verre}. Pas de méthode.",
+  "titleImg": "titres/creme-patissiere.png",
+  "titleRatio": 4.453,
+  "photo": {
+   "src": "photos/creme-patissiere.jpg",
+   "title": "Pastry cream.jpg",
+   "author": "SKopp",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pastry_cream.jpg"
+  }
+ },
+ {
+  "id": "kake-rayes",
+  "title": "Kake [?] Rayes [?]",
+  "cahier": 1,
+  "pages": [
+   "h1_p11"
+  ],
+  "region": {
+   "page": "h1_p11",
+   "top": 0.08,
+   "bottom": 0.39
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "500 gr. beurre",
+     "500 grs sucre",
+     "9 œufs",
+     "500 grs farine",
+     "B.P. zeste citron.",
+     "fruits secs raisins secs Rhum."
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Cake aux fruits (fruit cake)",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Titre difficile : lu « Kake Rayes » (peut-être « Kabé » ; probablement « cake » écrit phonétiquement). Ingrédients sûrs. Pas de quantités pour B.P., zeste, fruits secs, raisins, rhum. Pas de méthode.",
+  "titleImg": "titres/kake-rayes.png",
+  "titleRatio": 2.796,
+  "photo": null
+ },
+ {
+  "id": "glace-aux-biscuit",
+  "title": "Glace aux biscuit",
+  "cahier": 1,
+  "pages": [
+   "h1_p11"
+  ],
+  "region": {
+   "page": "h1_p11",
+   "top": 0.46,
+   "bottom": 0.76
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "¾ litre de lait",
+     "8 œufs",
+     "175 grs sucre",
+     "200 gr. pralines pilées",
+     "175 biscuit à la cuillère",
+     "1 verre à bordeau de Kirch"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Glace pralinée aux biscuits à la cuillère",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "« 175 biscuit à la cuillère » sans unité (probablement grammes). Le ¾ et le 8 sont serrés dans la marge mais se lisent ¾ litre de lait / 8 œufs. Pas de méthode.",
+  "titleImg": "titres/glace-aux-biscuit.png",
+  "titleRatio": 4.104,
+  "photo": null
+ },
+ {
+  "id": "pate-feuilletee",
+  "title": "Pâte feuilletée",
+  "cahier": 1,
+  "pages": [
+   "h1_p12"
+  ],
+  "region": {
+   "page": "h1_p12",
+   "top": 0.08,
+   "bottom": 0.32
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "250 grs farine équivaut 1 verre ¾",
+     "250 grs beurre {équivaut} ½ paquet Danish",
+     "2 décilitre eau froide",
+     "5 grs sel"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "pates-de-base",
+  "dish": "Pâte feuilletée",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "« Danish » = sans doute une marque de beurre danois. « décilitre » est un peu tassé. Pas de méthode.",
+  "titleImg": "titres/pate-feuilletee.png",
+  "titleRatio": 3.381,
+  "photo": {
+   "src": "photos/pate-feuilletee.jpg",
+   "title": "Pate feuilletee.jpg",
+   "author": "Popo le Chien",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Pate_feuilletee.jpg"
+  }
+ },
+ {
+  "id": "roulade",
+  "title": "Roulade",
+  "cahier": 1,
+  "pages": [
+   "h1_p12"
+  ],
+  "region": {
+   "page": "h1_p12",
+   "top": 0.42,
+   "bottom": 0.88
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "2 œufs",
+     "1 tasse de sucre",
+     "1½ farine",
+     "4 gr. cuil. de lait",
+     "Vanille 2 cuil B.P."
+    ]
+   },
+   {
+    "name": null,
+    "items": [
+     "6 œufs",
+     "2 tasse sucre",
+     "3 {tasse} farine",
+     "12 gr. cuil. lait",
+     "50 gr beurre"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Roulé / gâteau roulé (Swiss roll)",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Deux listes sans sous-titre (la 2e semble une version plus grande). « 1½ farine » sans unité (tasse sous-entendue). 2e liste, farine : un chiffre est surchargé/barré à côté (ressemble à « ¾ » ou « 4 ») et « 3 » est réécrit dans la marge ; lu « 3 » — à vérifier. Pas de méthode.",
+  "titleImg": "titres/roulade.png",
+  "titleRatio": 2.613,
+  "photo": {
+   "src": "photos/roulade.jpg",
+   "title": "Sri Lankan Swiss roll.jpg",
+   "author": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_Swiss_roll.jpg"
+  }
+ },
+ {
+  "id": "pate-brisee",
+  "title": "Pâte brisée",
+  "cahier": 1,
+  "pages": [
+   "h1_p13"
+  ],
+  "region": {
+   "page": "h1_p13",
+   "top": 0.09,
+   "bottom": 0.38
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "250 grs farine",
+     "150 {grs} beurre",
+     "20 gr. sucre",
+     "¼ verre eau",
+     "1 jaune d'œufs"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "pates-de-base",
+  "dish": "Pâte brisée",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Pas de méthode.",
+  "titleImg": "titres/pate-brisee.png",
+  "titleRatio": 4.297,
+  "photo": {
+   "src": "photos/pate-brisee.jpg",
+   "title": "Recette pate brisee etape 6.jpg",
+   "author": "Romain Behar",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Recette_pate_brisee_etape_6.jpg"
+  }
+ },
+ {
+  "id": "tarte-aux-abricots",
+  "title": "Tarte aux abricots",
+  "cahier": 1,
+  "pages": [
+   "h1_p13"
+  ],
+  "region": {
+   "page": "h1_p13",
+   "top": 0.48,
+   "bottom": 0.78
+  },
+  "credit": "Hilda",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "¾ tasse beurre",
+     "¾ {tasse} sucre poudre",
+     "2 œufs entiers",
+     "3½ tasses farine",
+     "B. P. vanille zeste citron"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "tartes",
+  "dish": "Tarte aux abricots",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Seulement la pâte ; pas de méthode ni d'indication pour les abricots.",
+  "titleImg": "titres/tarte-aux-abricots.png",
+  "titleRatio": 5.676,
+  "photo": {
+   "src": "photos/tarte-aux-abricots.jpg",
+   "title": "Apricot custard tart (3622326839).jpg",
+   "author": "Karen and Brad Emerson",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Apricot_custard_tart_(3622326839).jpg"
+  }
+ },
+ {
+  "id": "gateau-a-l-orange-2",
+  "title": "Gâteau à l'orange",
+  "cahier": 1,
+  "pages": [
+   "h1_p14"
+  ],
+  "region": {
+   "page": "h1_p14",
+   "top": 0.09,
+   "bottom": 0.73
+  },
+  "credit": "Mimi",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "250 grs de sucre",
+     "250 grs de farine",
+     "175 {grs} beurre",
+     "8 œufs",
+     "1 bouteille sirop d'orange",
+     "zeste de citron et d'orange",
+     "B.P. une cuil. à soupe"
+    ]
+   }
+  ],
+  "method": [
+   "Battre les œufs entiers",
+   "Ajouter le sucre petit à petit et batt.",
+   "Mélanger le B.P. avec la farine et les ajouter en tournant à la main. Fondre le beurre au bain Marie et l'ajouter à la pâte sans trop mélanger.",
+   "Couvrir le fond du moule avec papier beurré"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Gâteau à l'orange (imbibé au sirop)",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Usage du sirop d'orange non précisé (probablement pour imbiber après cuisson). Pas de température/temps de cuisson.",
+  "titleImg": "titres/gateau-a-l-orange-2.png",
+  "titleRatio": 3.731,
+  "photo": null
+ },
+ {
+  "id": "pates-a-madeleine",
+  "title": "Pâtes à Madeleine",
+  "cahier": 1,
+  "pages": [
+   "h1_p15"
+  ],
+  "region": {
+   "page": "h1_p15",
+   "top": 0.09,
+   "bottom": 0.36
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "125 grs farine",
+     "125 grs sucre",
+     "125 grs beurre",
+     "3 œufs",
+     "1 cuil. à soupe Rhum"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [
+   "Calcul en haut à droite de la page : 125 × 3 = 375"
+  ],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish": "Madeleines",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Le calcul 125×3 suggère un triplement de la recette. Pas de méthode.",
+  "titleImg": "titres/pates-a-madeleine.png",
+  "titleRatio": 5.645,
+  "photo": {
+   "src": "photos/pates-a-madeleine.jpg",
+   "title": "Madeleines de Commercy.jpg",
+   "author": "myself (Bernard Leprêtre)",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Madeleines_de_Commercy.jpg"
+  }
+ },
+ {
+  "id": "pate-a-financier",
+  "title": "Pâte à financier [?]",
+  "cahier": 1,
+  "pages": [
+   "h1_p15"
+  ],
+  "region": {
+   "page": "h1_p15",
+   "top": 0.47,
+   "bottom": 0.7
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "175 gr. sucre",
+     "35 grs d'amande",
+     "125 gr. beurre",
+     "5 blancs d'œufs",
+     "90 gr. farine"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish": "Financiers",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Titre : la fin du mot est peu nette (« financee »/« financier ») ; les ingrédients confirment des financiers. Quantités sûres. Pas de méthode.",
+  "titleImg": "titres/pate-a-financier.png",
+  "titleRatio": 4.624,
+  "photo": {
+   "src": "photos/pate-a-financier.jpg",
+   "title": "Two rectangular financiers.jpg",
+   "author": "Kikaineko",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_rectangular_financiers.jpg"
+  }
+ },
+ {
+  "id": "biscuit-rose",
+  "title": "Biscuit Rose",
+  "cahier": 1,
+  "pages": [
+   "h1_p16"
+  ],
+  "region": {
+   "page": "h1_p16",
+   "top": 0.09,
+   "bottom": 0.39
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 tasse corne flour [?]",
+     "1 {tasse} sucre",
+     "3 œufs",
+     "1 tasse de beurre",
+     "3 cuil. B.P. une pincée de sel vanille",
+     "3 tasses ½ farine"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Biscuit rose (gâteau à la fécule de maïs)",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "« corne flour » = cornflour (fécule de maïs), orthographe incertaine (peut se lire « corne floor »). Pas de méthode.",
+  "titleImg": "titres/biscuit-rose.png",
+  "titleRatio": 4.228,
+  "photo": null
+ },
+ {
+  "id": "pizza",
+  "title": "Pizza",
+  "cahier": 1,
+  "pages": [
+   "h1_p16"
+  ],
+  "region": {
+   "page": "h1_p16",
+   "top": 0.46,
+   "bottom": 0.8
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "100 g. de beurre",
+     "1 Kg. de farine",
+     "1 litre de lait",
+     "30 gr. levure 1 pincée de sucre eau un peu si la pâte en a besoin."
+    ]
+   }
+  ],
+  "method": [
+   "Laisser reposer la pâte.",
+   "Enduire la pâte d'huile thym tomate olives noires anchois [?] fromage"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "sales",
+  "dish": "Pizza",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "« anchois » ressemble à « enchois ». La ligne de levure continue sans coupure vers la méthode ; découpée seulement à « Laisser reposer ».",
+  "titleImg": "titres/pizza.png",
+  "titleRatio": 1.731,
+  "photo": {
+   "src": "photos/pizza.jpg",
+   "title": "Homemade Pizza in Bangladesh.jpg",
+   "author": "Al Mahmud Khan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Homemade_Pizza_in_Bangladesh.jpg"
+  }
+ },
+ {
+  "id": "delicieuses-au-fromage",
+  "title": "Délicieuses au fromage",
+  "cahier": 1,
+  "pages": [
+   "h1_p17"
+  ],
+  "region": {
+   "page": "h1_p17",
+   "top": 0.1,
+   "bottom": 0.56
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "4 blancs d'oeufs",
+     "250 grs de gruyère",
+     "1 bol de chapelure"
+    ]
+   }
+  ],
+  "method": [
+   "Battez les blancs en neige et mélangez-les à la gruyère râpé Modelez à la main de petites boules de la grosseur d'une noix. Roulez-les à la chapelure. jetez-les dans la friture chaude, laissez-les gonfler et dorer sur toutes les faces. salez et servez chaud."
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "sales",
+  "dish": "Beignets de fromage / boulettes de gruyère frites",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Elle a bien écrit « à la gruyère râpé » (sic).",
+  "titleImg": "titres/delicieuses-au-fromage.png",
+  "titleRatio": 5.933,
+  "photo": null
+ },
+ {
+  "id": "sacristains-au-fromage",
+  "title": "Sacristains au fromage",
+  "cahier": 1,
+  "pages": [
+   "h1_p17"
+  ],
+  "region": {
+   "page": "h1_p17",
+   "top": 0.61,
+   "bottom": 0.65
+  },
+  "credit": null,
+  "groups": [],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "sales",
+  "dish": "Sacristains au fromage (torsades feuilletées au fromage)",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Titre seul : rien n'a été écrit sous ce titre (le texte pâle visible plus bas est la transparence du verso). La page 24 ne semble pas en être la suite (elle parle d'une pâte levée démoulée).",
+  "titleImg": "titres/sacristains-au-fromage.png",
+  "titleRatio": 5.757,
+  "photo": {
+   "src": "photos/sacristains-au-fromage.jpg",
+   "title": "Palmier and Cheese Straw - Real Pâtisserie 2023-09-16.jpg",
+   "author": "Andy Li",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Palmier_and_Cheese_Straw_-_Real_P%C3%A2tisserie_2023-09-16.jpg"
+  }
+ },
+ {
+  "id": "baba-rayes",
+  "title": "Baba Rayes",
+  "cahier": 1,
+  "pages": [
+   "h1_p18"
+  ],
+  "region": {
+   "page": "h1_p18",
+   "top": 0.08,
+   "bottom": 0.43
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "550 grs de farine",
+     "330 grs {de} beurre",
+     "22 grs levures",
+     "17 {grs} {de} sel",
+     "22 {grs} {de} sucre",
+     "1 dcl. lait tiède",
+     "100 grs raisins secs",
+     "8 oeufs"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Baba aux raisins",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Ingrédients seulement, aucune méthode sur cette page. « Rayes » est probablement un nom de famille (la personne qui a donné la recette) — à vérifier. Le 17 (sel) est bien lisible mais paraît beaucoup pour 550 g de farine : à vérifier. « dcl. » (décilitre) : lecture un peu incertaine. Les guillemets de répétition sous « de » et « grs » ont été développés entre accolades. La page 24 (fin de méthode d'une pâte levée : « laissez lever jusqu'au bord… démouler… sucre glace ») pourrait être la méthode de ce baba, mais son début manque ; je ne l'ai pas fusionnée.",
+  "titleImg": "titres/baba-rayes.png",
+  "titleRatio": 3.111,
+  "photo": null
+ },
+ {
+  "id": "creme-au-choc-a-la-minute",
+  "title": "Crème au choc. à la minute",
+  "cahier": 1,
+  "pages": [
+   "h1_p18"
+  ],
+  "region": {
+   "page": "h1_p18",
+   "top": 0.49,
+   "bottom": 0.73
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "250 grs chocolat",
+     "125 {grs} sucre",
+     "150 gr crème fraîche",
+     "8 oeufs blancs",
+     "½ litres de lait"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Crème au chocolat / mousse au chocolat rapide",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Ingrédients seulement, aucune méthode écrite.",
+  "titleImg": "titres/creme-au-choc-a-la-minute.png",
+  "titleRatio": 7.961,
+  "photo": {
+   "src": "photos/creme-au-choc-a-la-minute.jpg",
+   "title": "Chocolate coffee mousse.jpg",
+   "author": "Lu from Seattle, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg"
+  }
+ },
+ {
+  "id": "gateau-de-folkestone",
+  "title": "Gâteau de Folkestone",
+  "cahier": 1,
+  "pages": [
+   "h1_p19"
+  ],
+  "region": {
+   "page": "h1_p19",
+   "top": 0.06,
+   "bottom": 0.95
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "2 oeufs",
+     "5 cuillerées de sucre en poudre",
+     "2 tasses de lait",
+     "1 pincée de vanille en poudre",
+     "2 brioches au beurre",
+     "2 petits verres de Kirsch"
+    ]
+   },
+   {
+    "name": "Décoration",
+    "items": [
+     "150 grs de sucre.",
+     "250 grs de fraises.",
+     "1 petit verre de Kirsch"
+    ]
+   }
+  ],
+  "method": [
+   "Travaillez les jaunes d'oeufs avec le sucre. faites tiédir le lait incorporez-le ainsi que la vanille les brioches émiettées et le Kirsch. Battez le tout. Faites cuire au four dans un grand bol de verre ou de faïence. Retirez le gâteau du four. Saupoudrez les fraises de sucre. Arrosez-les de Kirsch et laissez macerer quelques instants. Recouvrez le gâteau des fruits. Battez les 2 blancs en neige avec un peu de sucre. Recouvrez les fruits et faites dorer au four. Servez tiède ou froid."
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Pudding de brioche aux fraises meringué",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Titre : lu « Folkestone » (ville anglaise), mais l'écriture ressemble aussi à « Folbestone » — à vérifier. Sur la page, « Décoration 150 grs de sucre. 250 grs de fraises. 1 petit verre de Kirsch » est écrit d'un trait sur deux lignes ; je l'ai mis en groupe « Décoration ».",
+  "titleImg": "titres/gateau-de-folkestone.png",
+  "titleRatio": 5.196,
+  "photo": null
+ },
+ {
+  "id": "petit-four",
+  "title": "Petit four",
+  "cahier": 1,
+  "pages": [
+   "h1_p20"
+  ],
+  "region": {
+   "page": "h1_p20",
+   "top": 0.04,
+   "bottom": 0.43
+  },
+  "credit": "Daad",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 gr paquet Danish",
+     "4 tasses sucre",
+     "6 {tasses} farine",
+     "8 oeufs",
+     "1 once raisin sec",
+     "2 gr. cuil. cognac",
+     "Vanille, zeste de citron",
+     "B. P."
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish": "Petits fours secs au beurre",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Ingrédients seulement. « 1 gr paquet Danish » = sans doute 1 grand paquet de beurre Danish (beurre danois) — à confirmer par la famille. « gr. cuil. » = grandes cuillerées.",
+  "titleImg": "titres/petit-four.png",
+  "titleRatio": 2.237,
+  "photo": null
+ },
+ {
+  "id": "flan-aux-fraises",
+  "title": "Flan aux fraises",
+  "cahier": 1,
+  "pages": [
+   "h1_p21"
+  ],
+  "region": {
+   "page": "h1_p21",
+   "top": 0.09,
+   "bottom": 0.95
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "4 oeufs",
+     "4 brioches",
+     "180g. sucre en poudre",
+     "50g. farine",
+     "¾ litres de lait",
+     "400g. fraises"
+    ]
+   }
+  ],
+  "method": [
+   "I Travaillez les oeufs entiers en ajoutant 150g. de sucre",
+   "II ajoutez peu à peu la farine et continuez de battre",
+   "III ajoutez les ¾ de litres de lait froid remuez bien. Le mélange doit être lisse comme une crème",
+   "IIII Coupez les 4 brioches en tranches fines et régulières",
+   "V Beurrez un plat disposez les brioches dans le fond et ajoutez les fraises lavées.",
+   "VI Versez dessus le melange de crème",
+   "VII Enfournez et faites cuire à four doux 1 heure. Puis sortez le flan du four saupoudrez le de sucre et laissez refroidir avant de servir"
+  ],
+  "notes": [
+   "6 personnes"
+  ],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Flan aux fraises et brioche",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Sucre de la liste : lu 180 g (le chiffre du milieu ressemble à un 8, peut-être un 5 corrigé) ; la méthode utilise 150 g au début et le reste pour saupoudrer, ce qui concorde avec 180 g — à vérifier. Étapes numérotées en chiffres romains par elle (« IIII » pour la 4e). Fin d'étape II : « de batt[re] » coupé au bord de la page. Dernier mot « servir » lu avec un peu d'incertitude (« sortir » possible).",
+  "titleImg": "titres/flan-aux-fraises.png",
+  "titleRatio": 5.131,
+  "photo": null
+ },
+ {
+  "id": "parfait-aux-fraises",
+  "title": "Parfait aux fraises",
+  "cahier": 1,
+  "pages": [
+   "h1_p22"
+  ],
+  "region": {
+   "page": "h1_p22",
+   "top": 0.08,
+   "bottom": 0.26
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 livre de fraises",
+     "100 gr de sucre en poudre",
+     "100gr de crème double"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Parfait glacé aux fraises",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Ingrédients seulement, aucune méthode écrite.",
+  "titleImg": "titres/parfait-aux-fraises.png",
+  "titleRatio": 4.638,
+  "photo": null
+ },
+ {
+  "id": "cerises-meringuees",
+  "title": "Cerises méringuées",
+  "cahier": 1,
+  "pages": [
+   "h1_p22"
+  ],
+  "region": {
+   "page": "h1_p22",
+   "top": 0.3,
+   "bottom": 0.95
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1Kg. de cerises",
+     "300gr. de sucre",
+     "2 oeufs"
+    ]
+   }
+  ],
+  "method": [
+   "Enlevez queues et noyaux des cerises. Mettez les fruits dans une casserole avec 200 gr de sucre et un verre d'eau. Faites cuire la compote. Il faut que les fruits ne s'écrasent pas et que le sirop soit épais. Si le sirop est trop liquide, lorsque lorsque les cerises sont cuites sortez les avec l'écumoire et faites réduire le sirop. Versez compote dans un plat allant au four Battez les blancs en neige ajoutez les 50 gr de sucre et couvrez [?] la compote d'une couche de blanc. Saupoudrez avec le reste du sucre. Passez à four pas très chaud."
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Cerises meringuées",
+  "confidence": "medium",
+  "fragment": false,
+  "comments": "Elle a répété « lorsque » (fin et début de ligne) — gardé tel quel. Avant « compote », les mots « le plat » sont barrés (d'où « Versez compote » sans article). « couvrez » lu avec incertitude (« nappez » possible). Petite marque après le « 2 » de « 2 oeufs » (ignorée). Les 300 g de sucre = 200 g compote + 50 g meringue + reste à saupoudrer.",
+  "titleImg": "titres/cerises-meringuees.png",
+  "titleRatio": 5.825,
+  "photo": null
+ },
+ {
+  "id": "fraises-romanoff",
+  "title": "Fraises Romanoff",
+  "cahier": 1,
+  "pages": [
+   "h1_p23"
+  ],
+  "region": {
+   "page": "h1_p23",
+   "top": 0.02,
+   "bottom": 0.59
+  },
+  "credit": "Dumanu [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 livre de grosses fraises",
+     "2 déc. de curaçao",
+     "10 morceaux de sucre, les écorces fraîches de 2 oranges",
+     "½ litres de crème Chantilly."
+    ]
+   }
+  ],
+  "method": [
+   "Frottez longuement les morceaux de sucre sur les écorces d'orange. Mettez à macérer les fraises avec le curaçao et le sucre. Placez le tout dans un plat que vous posez dans une terrine de glace pilée. Garnir de crème chantilly"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish": "Fraises Romanoff",
+  "confidence": "high",
+  "fragment": false,
+  "comments": "Nom en haut à droite difficile : « Dumanu » / « Dumama » / « Dumane » — à confirmer par la famille. « Garnir » pourrait être « Garnissez » (fin de mot écrasée). Recette complète sur cette page ; la page 24 n'en est pas la suite.",
+  "titleImg": "titres/fraises-romanoff.png",
+  "titleRatio": 4.703,
+  "photo": {
+   "src": "photos/fraises-romanoff.jpg",
+   "title": "Strawberries Romanoff.jpg",
+   "author": "Nelo Hotsuma",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Strawberries_Romanoff.jpg"
+  }
+ },
+ {
+  "id": "suite-d-une-recette-debut-manquant",
+  "title": "Suite d'une recette (début manquant)",
+  "cahier": 1,
+  "pages": [
+   "h1_p24"
+  ],
+  "region": {
+   "page": "h1_p24",
+   "top": 0.1,
+   "bottom": 0.37
+  },
+  "credit": null,
+  "groups": [],
+  "method": [
+   "beurré, puis recouvrez [?] la pâte à moitié de la hauteur. Laissez lever jusqu'au bord. Faites cuire une heure à four moyen. Laissez refroidir avant de démouler. Saupoudrez de sucre glace"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish": "Kugelhopf / baba (pâte levée démoulée)",
+  "confidence": "medium",
+  "fragment": true,
+  "comments": "La page commence au milieu d'une phrase (« …beurré, puis… ») : le début de la méthode manque. Ce n'est PAS la suite de la page 23 (Fraises Romanoff est complète). Le papier et la marge semblent différents des pages 17-23 (peut-être une page d'un autre cahier). Par le contenu (pâte levée, moule beurré, démoulage, sucre glace), cela pourrait être la fin de la méthode du « Baba Rayes » (p. 18, sans méthode) ou d'un kugelhopf d'une page antérieure — non fusionné faute de lien direct. « recouvrez » lu avec incertitude (on attendrait plutôt « remplissez/versez »).",
+  "titleImg": null,
+  "titleRatio": null,
+  "photo": null
+ }
+]

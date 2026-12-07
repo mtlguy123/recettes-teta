@@ -1,0 +1,206 @@
+[
+  {
+    "title": "Délicieuses au fromage",
+    "pages": ["h1_p17"],
+    "region": {"page": "h1_p17", "top": 0.10, "bottom": 0.56},
+    "title_band": {"top": 0.10, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["4 blancs d'oeufs", "250 grs de gruyère", "1 bol de chapelure"]}
+    ],
+    "method": ["Battez les blancs en neige et mélangez-les à la gruyère râpé Modelez à la main de petites boules de la grosseur d'une noix. Roulez-les à la chapelure. jetez-les dans la friture chaude, laissez-les gonfler et dorer sur toutes les faces. salez et servez chaud."],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Beignets de fromage / boulettes de gruyère frites",
+    "confidence": "high",
+    "transcriber_comments": "Elle a bien écrit « à la gruyère râpé » (sic)."
+  },
+  {
+    "title": "Sacristains au fromage",
+    "pages": ["h1_p17"],
+    "region": {"page": "h1_p17", "top": 0.61, "bottom": 0.65},
+    "title_band": {"top": 0.61, "bottom": 0.65},
+    "credit": null,
+    "groups": [],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Sacristains au fromage (torsades feuilletées au fromage)",
+    "confidence": "high",
+    "transcriber_comments": "Titre seul : rien n'a été écrit sous ce titre (le texte pâle visible plus bas est la transparence du verso). La page 24 ne semble pas en être la suite (elle parle d'une pâte levée démoulée)."
+  },
+  {
+    "title": "Baba Rayes",
+    "pages": ["h1_p18"],
+    "region": {"page": "h1_p18", "top": 0.08, "bottom": 0.43},
+    "title_band": {"top": 0.08, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["550 grs de farine", "330 grs {de} beurre", "22 grs levures", "17 {grs} {de} sel", "22 {grs} {de} sucre", "1 dcl. lait tiède", "100 grs raisins secs", "8 oeufs"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Baba aux raisins",
+    "confidence": "medium",
+    "transcriber_comments": "Ingrédients seulement, aucune méthode sur cette page. « Rayes » est probablement un nom de famille (la personne qui a donné la recette) — à vérifier. Le 17 (sel) est bien lisible mais paraît beaucoup pour 550 g de farine : à vérifier. « dcl. » (décilitre) : lecture un peu incertaine. Les guillemets de répétition sous « de » et « grs » ont été développés entre accolades. La page 24 (fin de méthode d'une pâte levée : « laissez lever jusqu'au bord… démouler… sucre glace ») pourrait être la méthode de ce baba, mais son début manque ; je ne l'ai pas fusionnée."
+  },
+  {
+    "title": "Crème au choc. à la minute",
+    "pages": ["h1_p18"],
+    "region": {"page": "h1_p18", "top": 0.49, "bottom": 0.73},
+    "title_band": {"top": 0.49, "bottom": 0.53},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["250 grs chocolat", "125 {grs} sucre", "150 gr crème fraîche", "8 oeufs blancs", "½ litres de lait"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème au chocolat / mousse au chocolat rapide",
+    "confidence": "high",
+    "transcriber_comments": "Ingrédients seulement, aucune méthode écrite."
+  },
+  {
+    "title": "Gâteau de Folkestone",
+    "pages": ["h1_p19"],
+    "region": {"page": "h1_p19", "top": 0.06, "bottom": 0.95},
+    "title_band": {"top": 0.06, "bottom": 0.12},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["2 oeufs", "5 cuillerées de sucre en poudre", "2 tasses de lait", "1 pincée de vanille en poudre", "2 brioches au beurre", "2 petits verres de Kirsch"]},
+      {"name": "Décoration", "items": ["150 grs de sucre.", "250 grs de fraises.", "1 petit verre de Kirsch"]}
+    ],
+    "method": ["Travaillez les jaunes d'oeufs avec le sucre. faites tiédir le lait incorporez-le ainsi que la vanille les brioches émiettées et le Kirsch. Battez le tout. Faites cuire au four dans un grand bol de verre ou de faïence. Retirez le gâteau du four. Saupoudrez les fraises de sucre. Arrosez-les de Kirsch et laissez macerer quelques instants. Recouvrez le gâteau des fruits. Battez les 2 blancs en neige avec un peu de sucre. Recouvrez les fruits et faites dorer au four. Servez tiède ou froid."],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Pudding de brioche aux fraises meringué",
+    "confidence": "medium",
+    "transcriber_comments": "Titre : lu « Folkestone » (ville anglaise), mais l'écriture ressemble aussi à « Folbestone » — à vérifier. Sur la page, « Décoration 150 grs de sucre. 250 grs de fraises. 1 petit verre de Kirsch » est écrit d'un trait sur deux lignes ; je l'ai mis en groupe « Décoration »."
+  },
+  {
+    "title": "Petit four",
+    "pages": ["h1_p20"],
+    "region": {"page": "h1_p20", "top": 0.04, "bottom": 0.43},
+    "title_band": {"top": 0.08, "bottom": 0.13},
+    "credit": "Daad",
+    "groups": [
+      {"name": null, "items": ["1 gr paquet Danish", "4 tasses sucre", "6 {tasses} farine", "8 oeufs", "1 once raisin sec", "2 gr. cuil. cognac", "Vanille, zeste de citron", "B. P."]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Petits fours secs au beurre",
+    "confidence": "high",
+    "transcriber_comments": "Ingrédients seulement. « 1 gr paquet Danish » = sans doute 1 grand paquet de beurre Danish (beurre danois) — à confirmer par la famille. « gr. cuil. » = grandes cuillerées."
+  },
+  {
+    "title": "Flan aux fraises",
+    "pages": ["h1_p21"],
+    "region": {"page": "h1_p21", "top": 0.09, "bottom": 0.95},
+    "title_band": {"top": 0.09, "bottom": 0.14},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["4 oeufs", "4 brioches", "180g. sucre en poudre", "50g. farine", "¾ litres de lait", "400g. fraises"]}
+    ],
+    "method": [
+      "I Travaillez les oeufs entiers en ajoutant 150g. de sucre",
+      "II ajoutez peu à peu la farine et continuez de battre",
+      "III ajoutez les ¾ de litres de lait froid remuez bien. Le mélange doit être lisse comme une crème",
+      "IIII Coupez les 4 brioches en tranches fines et régulières",
+      "V Beurrez un plat disposez les brioches dans le fond et ajoutez les fraises lavées.",
+      "VI Versez dessus le melange de crème",
+      "VII Enfournez et faites cuire à four doux 1 heure. Puis sortez le flan du four saupoudrez le de sucre et laissez refroidir avant de servir"
+    ],
+    "notes": ["6 personnes"],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Flan aux fraises et brioche",
+    "confidence": "medium",
+    "transcriber_comments": "Sucre de la liste : lu 180 g (le chiffre du milieu ressemble à un 8, peut-être un 5 corrigé) ; la méthode utilise 150 g au début et le reste pour saupoudrer, ce qui concorde avec 180 g — à vérifier. Étapes numérotées en chiffres romains par elle (« IIII » pour la 4e). Fin d'étape II : « de batt[re] » coupé au bord de la page. Dernier mot « servir » lu avec un peu d'incertitude (« sortir » possible)."
+  },
+  {
+    "title": "Parfait aux fraises",
+    "pages": ["h1_p22"],
+    "region": {"page": "h1_p22", "top": 0.08, "bottom": 0.26},
+    "title_band": {"top": 0.08, "bottom": 0.12},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 livre de fraises", "100 gr de sucre en poudre", "100gr de crème double"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Parfait glacé aux fraises",
+    "confidence": "high",
+    "transcriber_comments": "Ingrédients seulement, aucune méthode écrite."
+  },
+  {
+    "title": "Cerises méringuées",
+    "pages": ["h1_p22"],
+    "region": {"page": "h1_p22", "top": 0.30, "bottom": 0.95},
+    "title_band": {"top": 0.285, "bottom": 0.325},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1Kg. de cerises", "300gr. de sucre", "2 oeufs"]}
+    ],
+    "method": ["Enlevez queues et noyaux des cerises. Mettez les fruits dans une casserole avec 200 gr de sucre et un verre d'eau. Faites cuire la compote. Il faut que les fruits ne s'écrasent pas et que le sirop soit épais. Si le sirop est trop liquide, lorsque lorsque les cerises sont cuites sortez les avec l'écumoire et faites réduire le sirop. Versez compote dans un plat allant au four Battez les blancs en neige ajoutez les 50 gr de sucre et couvrez [?] la compote d'une couche de blanc. Saupoudrez avec le reste du sucre. Passez à four pas très chaud."],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Cerises meringuées",
+    "confidence": "medium",
+    "transcriber_comments": "Elle a répété « lorsque » (fin et début de ligne) — gardé tel quel. Avant « compote », les mots « le plat » sont barrés (d'où « Versez compote » sans article). « couvrez » lu avec incertitude (« nappez » possible). Petite marque après le « 2 » de « 2 oeufs » (ignorée). Les 300 g de sucre = 200 g compote + 50 g meringue + reste à saupoudrer."
+  },
+  {
+    "title": "Fraises Romanoff",
+    "pages": ["h1_p23"],
+    "region": {"page": "h1_p23", "top": 0.02, "bottom": 0.59},
+    "title_band": {"top": 0.07, "bottom": 0.11},
+    "credit": "Dumanu [?]",
+    "groups": [
+      {"name": null, "items": ["1 livre de grosses fraises", "2 déc. de curaçao", "10 morceaux de sucre, les écorces fraîches de 2 oranges", "½ litres de crème Chantilly."]}
+    ],
+    "method": ["Frottez longuement les morceaux de sucre sur les écorces d'orange. Mettez à macérer les fraises avec le curaçao et le sucre. Placez le tout dans un plat que vous posez dans une terrine de glace pilée. Garnir de crème chantilly"],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Fraises Romanoff",
+    "confidence": "high",
+    "transcriber_comments": "Nom en haut à droite difficile : « Dumanu » / « Dumama » / « Dumane » — à confirmer par la famille. « Garnir » pourrait être « Garnissez » (fin de mot écrasée). Recette complète sur cette page ; la page 24 n'en est pas la suite."
+  },
+  {
+    "title": null,
+    "continues_from_previous": true,
+    "pages": ["h1_p24"],
+    "region": {"page": "h1_p24", "top": 0.10, "bottom": 0.37},
+    "title_band": null,
+    "credit": null,
+    "groups": [],
+    "method": ["beurré, puis recouvrez [?] la pâte à moitié de la hauteur. Laissez lever jusqu'au bord. Faites cuire une heure à four moyen. Laissez refroidir avant de démouler. Saupoudrez de sucre glace"],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Kugelhopf / baba (pâte levée démoulée)",
+    "confidence": "medium",
+    "transcriber_comments": "La page commence au milieu d'une phrase (« …beurré, puis… ») : le début de la méthode manque. Ce n'est PAS la suite de la page 23 (Fraises Romanoff est complète). Le papier et la marge semblent différents des pages 17-23 (peut-être une page d'un autre cahier). Par le contenu (pâte levée, moule beurré, démoulage, sucre glace), cela pourrait être la fin de la méthode du « Baba Rayes » (p. 18, sans méthode) ou d'un kugelhopf d'une page antérieure — non fusionné faute de lien direct. « recouvrez » lu avec incertitude (on attendrait plutôt « remplissez/versez »)."
+  }
+]

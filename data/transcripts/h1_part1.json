@@ -1,0 +1,206 @@
+[
+  {
+    "title": "Gâteau aux amandes",
+    "pages": ["h1_p02"],
+    "region": {"page": "h1_p02", "top": 0.07, "bottom": 0.45},
+    "title_band": {"top": 0.07, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 verre de galette", "2½ {verres} {de} sucre", "1 {verre} d'amande grillée", "2 cuillerée de farine", "7 œufs", "jus et zeste d'une orange", "cognac", "B. P.  vanille"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau aux amandes",
+    "confidence": "high",
+    "transcriber_comments": "Ligne « 2½ » : deux guillemets de répétition sous « verre » et « de ». Ligne « 1 » : un seul guillemet sous « verre ». La « Crème au beurre » plus bas sur la même page est probablement le glaçage de ce gâteau (transcrite à part)."
+  },
+  {
+    "title": "Crème au beurre",
+    "pages": ["h1_p02"],
+    "region": {"page": "h1_p02", "top": 0.58, "bottom": 0.84},
+    "title_band": {"top": 0.58, "bottom": 0.63},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["¾ paquet de beurre", "1 blanc d'œuf", "1 cuil. cognac", "1 verre sucre en poudre", "cacao à volonté"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème au beurre",
+    "confidence": "high",
+    "transcriber_comments": "Probablement la garniture du Gâteau aux amandes au-dessus. « cognac » ressemble à « cagnac » dans l'écriture ; lu comme cognac."
+  },
+  {
+    "title": "Savoyard",
+    "pages": ["h1_p03"],
+    "region": {"page": "h1_p03", "top": 0.10, "bottom": 0.75},
+    "title_band": {"top": 0.10, "bottom": 0.15},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["8 œufs", "½ paquet de beurre", "2 tablettes de chocolat", "2 onces savoyard", "lait à volonté", "cognac, vanille"]}
+    ],
+    "method": [
+      "Dissoudre le chocolat au feu avec le beurre. Battre le blanc d'œuf seul et le jaune à part. ajouter le jaune avec un peu de vanille sur le chocolat. ajouter le blanc d'œuf. Trempez les savoyards dans le lait mélangé avec un peu de cognac les recouvrir de chocolat"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Savoyard / Charlotte au chocolat",
+    "confidence": "high",
+    "transcriber_comments": "« 2 onces savoyard » : quantité de biscuits à la cuillère (savoyards) en onces."
+  },
+  {
+    "title": "gâteau aux chocolat",
+    "pages": ["h1_p04"],
+    "region": {"page": "h1_p04", "top": 0.10, "bottom": 0.45},
+    "title_band": {"top": 0.10, "bottom": 0.15},
+    "credit": "Assia [?]",
+    "groups": [
+      {"name": null, "items": ["8 œufs", "1⅔ tasses de sucre", "1 paquet de beurre", "2 tasses de galettes", "2 {tasses} {de} noise [?]", "½ tasse de cacao", "4 cuill. à thé B. P.", "vanille zeste de citron"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau au chocolat aux noix",
+    "confidence": "medium",
+    "transcriber_comments": "À vérifier : la quantité de sucre ressemble à 1⅔ (un « 2 » au-dessus de la barre, un petit « 3 » dessous), pourrait aussi être 1½. Le mot « noise » est écrit ainsi ; sens probable : noix (ou noisettes). Titre écrit « aux » chocolat. Nom en marge lu « Assia » (pourrait être « Asma »)."
+  },
+  {
+    "title": "Biscuit aux amandes",
+    "pages": ["h1_p04"],
+    "region": {"page": "h1_p04", "top": 0.48, "bottom": 0.77},
+    "title_band": {"top": 0.48, "bottom": 0.53},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 verre de beurre de cuisine", "1 {verre} {de} sucre", "5 œufs", "1 cuil. à soupe B. P.", "farine suivant la pâte", "1 tasse de raisin sec"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Cake aux raisins secs",
+    "confidence": "high",
+    "transcriber_comments": "Aucune amande n'apparaît dans la liste malgré le titre ; rien n'a été ajouté."
+  },
+  {
+    "title": "Gâteau à l'orange",
+    "pages": ["h1_p05"],
+    "region": {"page": "h1_p05", "top": 0.09, "bottom": 0.85},
+    "title_band": {"top": 0.09, "bottom": 0.14},
+    "credit": "Mme Hanny",
+    "groups": [
+      {"name": null, "items": ["2 verres de farine (Gold-Médal)", "2 {verres} {de} sucre en poudre", "8 œufs les blancs battus en neige", "200 grs de beurre frais", "jus et zeste d'une orange", "1 verre d'amande hachées", "1 cuillère à soupe B. P.", "1 {cuillère} {à} {soupe} de curaçao"]}
+    ],
+    "method": [
+      "Battre le beurre ajouter les jaunes d'œufs puis le sucre le jus d'orange les amandes la farine et en dernier lieu les blancs battus en neige qu'on incorpore doucement. Mettre la pâte dans un moule beurré et fariné faire cuire dans un four moyen à 350°."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau à l'orange",
+    "confidence": "high",
+    "transcriber_comments": "350° = degrés Fahrenheit (environ 175 °C). Nom en marge écrit « Mme Hanny » (abrégé « Mme » en exposant)."
+  },
+  {
+    "title": "Crème renversée",
+    "pages": ["h1_p06"],
+    "region": {"page": "h1_p06", "top": 0.07, "bottom": 0.33},
+    "title_band": {"top": 0.07, "bottom": 0.11},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 Kg lait", "7 œufs", "10 cuillerées de sucre", "vanille  zeste de citron", "1 verre sucre brûlé"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème renversée / Crème caramel",
+    "confidence": "high",
+    "transcriber_comments": "Un gribouillis (hachures) en marge à gauche du titre, sans texte."
+  },
+  {
+    "title": "Chocolat chaud",
+    "pages": ["h1_p06"],
+    "region": {"page": "h1_p06", "top": 0.45, "bottom": 0.65},
+    "title_band": {"top": 0.45, "bottom": 0.49},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["175 grs chocolat", "½ tasse à thé café", "4 grandes tasses de lait chaud", "6 morceaux de sucre", "crème fouettée"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "boissons",
+    "dish_name_common": "Chocolat chaud",
+    "confidence": "high",
+    "transcriber_comments": ""
+  },
+  {
+    "title": "Barazek",
+    "pages": ["h1_p07"],
+    "region": {"page": "h1_p07", "top": 0.10, "bottom": 0.43},
+    "title_band": {"top": 0.10, "bottom": 0.15},
+    "credit": "Claire [?]",
+    "groups": [
+      {"name": null, "items": ["5 verres de farine", "1½ {verres} {de} sucre", "1 {verre} {de} crisco", "2½ cuil. B. P."]}
+    ],
+    "method": [
+      "Faire la pâte avec de lait et de l'eau partie égale. Enduire de miel et de simson [?]"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "libanais",
+    "dish_name_common": "Barazek",
+    "confidence": "medium",
+    "transcriber_comments": "« simson » [?] = sésame (simsom, mot arabe) ; dernier mot difficile à lire. « Enduire » pourrait être écrit « Enduira ». Nom en marge lu « Claire » (fin du mot peu lisible)."
+  },
+  {
+    "title": "Sfouf",
+    "pages": ["h1_p07"],
+    "region": {"page": "h1_p07", "top": 0.47, "bottom": 0.95},
+    "title_band": {"top": 0.47, "bottom": 0.51},
+    "credit": "Minerve [?]",
+    "groups": [
+      {"name": null, "items": ["8 verres farines", "4 {verres} sucre", "1 verre crisco", "1 verre huile d'olive", "1 gr. cuillère عقدة صفرة [?]", "1 petite {cuillère} Bicarbonate de soude", "2 grandes {cuillères} anis يانسون [?]", "1 {grande} {cuillère} B. P.", "1 verre d'eau ou l'on dissout le sucre sur le feu", "1 once d'amande"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": "Mots arabes dans la liste : « عقدة صفرة » = curcuma ; « يانسون » = anis.",
+    "category": "libanais",
+    "dish_name_common": "Sfouf",
+    "confidence": "medium",
+    "transcriber_comments": "Recette en français avec deux mots arabes (language laissé à « fr », traductions dans translation_fr). Lecture de l'arabe incertaine mais cohérente avec le sfouf (curcuma, anis). « sur le feu » est écrit en deux morceaux au bout de la ligne (« sur » au-dessus, « le feu » en dessous). Nom en marge lu « Minerve » (pourrait être « Mirena » / « Minena »)."
+  },
+  {
+    "title": "Gâteau au chocolat",
+    "pages": ["h1_p08"],
+    "region": {"page": "h1_p08", "top": 0.10, "bottom": 0.50},
+    "title_band": {"top": 0.10, "bottom": 0.16},
+    "credit": "Maria [?]",
+    "groups": [
+      {"name": null, "items": ["2 tasses de farine", "1½ {tasses} {de} sucre", "1 {tasse} {de} lait", "1 paquet de beurre", "3 œufs", "2 cuill. à café de B. P.", "1 {cuill.} {à} {café} vanille", "1 tablette de chocolat", "2 zestes de citron"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau au chocolat",
+    "confidence": "high",
+    "transcriber_comments": "Nom en marge lu « Maria » (pourrait être « Marie »)."
+  }
+]
