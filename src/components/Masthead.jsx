@@ -40,7 +40,7 @@ export default function Masthead() {
           </h1>
           {/* la couverture de son cahier, de sa main */}
           <div className="mast-sig" role="img" aria-label="Sur la couverture, de sa main : Recettes de gâteaux, Hend Mouracadé">
-            <Hand src="cover-recettes.png" ratio={5.401} className="sig-1 write" label="" />
+            <Hand src="cover-recettes.png" ratio={4.009} className="sig-1 write" label="" />
             <Hand src="cover-nom.png" ratio={2.646} className="sig-2 write" label="" />
           </div>
           <p className="mast-note seq" style={{ '--d': '1400ms' }}>

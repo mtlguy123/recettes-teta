@@ -67,7 +67,7 @@ main:focus { outline: none; }
 .mast-underline path { fill: none; stroke: var(--abricot); stroke-width: 6; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1s cubic-bezier(.55, .05, .35, 1) 1.1s; }
 .on .mast-underline path { stroke-dashoffset: 0; }
 /* la couverture de son cahier, de sa main, sous le titre */
-.mast-sig { --hand-color: var(--sur-cedre); display: grid; gap: var(--e2); width: min(400px, 82%); margin-top: var(--e6); }
+.mast-sig { --hand-color: var(--sur-cedre); display: grid; gap: 0; width: min(400px, 82%); margin-top: var(--e6); }
 .mast-sig .sig-1 { width: 100%; --wd: 300ms; }
 .mast-sig .sig-2 { width: 62%; margin-left: 16%; --wd: 1000ms; }
 .mast-note { margin: var(--e6) 0 0; max-width: 34ch; font-size: 1.12rem; line-height: 1.5; color: var(--sur-cedre-doux); }
