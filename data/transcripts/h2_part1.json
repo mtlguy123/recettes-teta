@@ -1,0 +1,535 @@
+[
+ {
+  "title": "Kugelhopf",
+  "pages": [
+   "h2_p01",
+   "h1_p24"
+  ],
+  "region": {
+   "page": "h2_p01",
+   "top": 0.06,
+   "bottom": 0.91
+  },
+  "title_band": {
+   "top": 0.06,
+   "bottom": 0.12
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "500 grs farine",
+     "200 grs beurre",
+     "100 {grs} sucre en poudre",
+     "3 œufs",
+     "10 gr. sel",
+     "70 {gr.} lait",
+     "35 {gr.} levure",
+     "200 g. raisins secs",
+     "100 gr. d'amandes",
+     "30 g. de sucre glace"
+    ]
+   }
+  ],
+  "method": [
+   "Mélangez 125 g. de farine avec la levure et le lait tiède. Laissez lever dans une pièce chauffée. Ajoutez ensuite le reste de la farine, les œufs, le beurre et le sel. Mélangez jusqu'à ce que la pâte se détache des mains et des bords de la terrine. Ajoutez le sucre et mélangez à nouveau. Mettez les raisins secs et les amandes mondées et effilées dans le fond du moule. beurré, puis recouvrez [?] la pâte à moitié de la hauteur. Laissez lever jusqu'au bord. Faites cuire une heure à four moyen. Laissez refroidir avant de démouler. Saupoudrez de sucre glace"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish_name_common": "Kugelhopf",
+  "confidence": "high",
+  "transcriber_comments": "La recette continue sur une page rangée par erreur à la fin du cahier 1 (cahier 1, page 24) : même papier, même encre, et la phrase s'enchaîne (« …dans le fond du moule / beurré, puis recouvrez [?] la pâte à moitié de la hauteur… »). Le sucre glace de la liste sert à la fin. Lignes « 100 », « 70 » et « 35 » : guillemets de répétition sous « grs » / « gr. ». « recouvrez » lu avec incertitude (on attendrait « remplissez »)."
+ },
+ {
+  "title": "Mousse au chocolat",
+  "pages": [
+   "h2_p02"
+  ],
+  "region": {
+   "page": "h2_p02",
+   "top": 0.06,
+   "bottom": 0.94
+  },
+  "title_band": {
+   "top": 0.06,
+   "bottom": 0.1
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "125 grs de chocolat",
+     "75 grs de beurre",
+     "200 grs de sucre",
+     "4 œufs"
+    ]
+   }
+  ],
+  "method": [
+   "Mettez dans une petite casserole le chocolat coupé en morceaux chauffez la dans le bain Marie. Lorsque vous obtenez une crème épaisse ajoutez 75 grs de beurre émietté et le sucre. Tournez bien. Lorsque le mélange est bien homogène retirez du bain-marie, laissez tiédir. Cassez les quatres œufs un par un en séparant les jaunes des blancs. Ajoutez les jaunes au choc. en tournant vivement entre chaque [?] jaune. Battez les blancs en neige ferme. Versez le mélange choc. beurre jaune dans une terrine. Lorsqu'il est froid ajoutez les blancs petit à petit en soulevant la masse avec une spatule. Transvasez dans un compotier et faites réfrigerez deux heures"
+  ],
+  "notes": [
+   "pr 4 pers."
+  ],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish_name_common": "Mousse au chocolat",
+  "confidence": "high",
+  "transcriber_comments": "« chaque » [?] : seul « cha… » est lisible au bord droit de la page. « choc. » = chocolat (abréviation de sa main, deux fois). « quatres » et « faites réfrigerez » écrits ainsi. Note « pr 4 pers. » en haut à gauche, en biais."
+ },
+ {
+  "title": "Gateau Breton",
+  "pages": [
+   "h2_p03"
+  ],
+  "region": {
+   "page": "h2_p03",
+   "top": 0.06,
+   "bottom": 0.76
+  },
+  "title_band": {
+   "top": 0.06,
+   "bottom": 0.11
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "6 œufs",
+     "500 grs de farine",
+     "2 cuil. à soupe de Rhum",
+     "250 grs beurre   sel",
+     "250 gr. sucre en poudre"
+    ]
+   }
+  ],
+  "method": [
+   "Mettez un œuf entier et 5 jaunes dans une terrine. Battez bien avec une fourchette. Ajoutez la farine, le sucre le sel, le beurre amolli et le Rhum Pétrissez avec les doigts sans ajouter de liquide jusqu'à ce que le mélange se décolle de la terrine. Beurrez un tourtière à bord assez haut. Remplissez la avec la pâte. Trempez un pinceau dans du lait badigeonnez le dessus de la pâte. Rayez [?] la surface en zagzags avec une fourchette."
+  ],
+  "notes": [
+   "pr 8 pers-"
+  ],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish_name_common": "Gâteau breton",
+  "confidence": "medium",
+  "transcriber_comments": "Titre écrit « Gateau » sans accent. « 6 œufs » dans la liste = 1 œuf entier + 5 jaunes dans la méthode (5 blancs non utilisés).« sel » est écrit au bout de la ligne du beurre, sans quantité. « Rayez » [?] : mot peu lisible. « zagzags » écrit ainsi (= zigzags). Aucune indication de cuisson (four, durée) sur la page. « un tourtière » écrit ainsi."
+ },
+ {
+  "title": "Bâtons à l'anis",
+  "pages": [
+   "h2_p04"
+  ],
+  "region": {
+   "page": "h2_p04",
+   "top": 0.07,
+   "bottom": 0.36
+  },
+  "title_band": {
+   "top": 0.07,
+   "bottom": 0.11
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "3 onces de farine",
+     "1½ {onces} de beurre",
+     "1¼ sucre",
+     "2 jaunes d'œufs",
+     "1 tasse à thé de lait",
+     "2 p. cuil. B. P.",
+     "anis à volonté"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish_name_common": "Bâtonnets à l'anis (biscuits)",
+  "confidence": "medium",
+  "transcriber_comments": "Ligne « 1½ » : un guillemet de répétition sous « onces ». Ligne « 1¼ sucre » : pas de guillemet visible, l'unité (onces ?) n'est pas écrite. « p. cuil. » = petites cuillères. Aucune méthode écrite. Un « X » en haut de la page (ignoré)."
+ },
+ {
+  "title": "Les tuiles",
+  "pages": [
+   "h2_p04"
+  ],
+  "region": {
+   "page": "h2_p04",
+   "top": 0.41,
+   "bottom": 0.93
+  },
+  "title_band": {
+   "top": 0.41,
+   "bottom": 0.45
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 tasse crème fraîche",
+     "1 {tasse} sucre",
+     "1 {tasse} farine",
+     "1 cuil. à soupe Rhum",
+     "50 gr. d'amandes émincées"
+    ]
+   }
+  ],
+  "method": [
+   "Faites une pâte lisse avec crème, sucre, farine, rhum. Graissez une tôle à four. Déposez la pâte sur la tôle en faisant avec une cuillère à café de petits tas très espacés. Egrenez quelques amandes sur chacun. Four moyen 4 à 5 minutes"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish_name_common": "Tuiles aux amandes",
+  "confidence": "high",
+  "transcriber_comments": "Lignes « sucre » et « farine » : guillemets de répétition sous « tasse »."
+ },
+ {
+  "title": "Biscuit au beurre (Robert)",
+  "pages": [
+   "h2_p05"
+  ],
+  "region": {
+   "page": "h2_p05",
+   "top": 0.12,
+   "bottom": 0.36
+  },
+  "title_band": {
+   "top": 0.12,
+   "bottom": 0.16
+  },
+  "credit": "Robert [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 tasse de beurre mou",
+     "½ tasse de sucre",
+     "1 oeuf"
+    ]
+   },
+   {
+    "name": null,
+    "items": [
+     "3 tasses de farine",
+     "½ cuil à thé de B. P"
+    ]
+   }
+  ],
+  "method": [
+   "Mélanger soigneusement",
+   "Y ajouter,",
+   "Refroidir la pâte - Four chaud de 5 à 7 min."
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish_name_common": "Biscuits au beurre (sablés)",
+  "confidence": "high",
+  "transcriber_comments": "Page écrite d'une autre main (écriture script, crayon/stylo plus fin), pas celle de Teta. Mise en page : « Mélanger soigneusement » est écrit à gauche des trois premiers ingrédients (1er groupe), « Y ajouter, » à gauche de la farine et de la levure (2e groupe). Le nom « Robert » est écrit entre parenthèses dans le titre (la dernière lettre pourrait être lue autrement)."
+ },
+ {
+  "title": "Spritz",
+  "pages": [
+   "h2_p05"
+  ],
+  "region": {
+   "page": "h2_p05",
+   "top": 0.42,
+   "bottom": 0.67
+  },
+  "title_band": {
+   "top": 0.42,
+   "bottom": 0.46
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "1 verre de beurre mou",
+     "⅔ de tasse de sucre",
+     "3 jaunes d'oeufs",
+     "¼ de tasse d'amandes râpées"
+    ]
+   }
+  ],
+  "method": [
+   "Bien travailler les ingrédients ci-dessus; puis y ajouter 2 tasses ½ de farine."
+  ],
+  "notes": [
+   "( quantité 6 dozens)"
+  ],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "biscuits-petits-fours",
+  "dish_name_common": "Spritz (biscuits à la poche)",
+  "confidence": "high",
+  "transcriber_comments": "Même autre main que « Biscuit au beurre » au-dessus. « dozens » écrit ainsi (= douzaines). Pas de cuisson indiquée pour les Spritz (peut-être la même que la recette au-dessus : four chaud 5 à 7 min, mais ce n'est pas écrit)."
+ },
+ {
+  "title": "Soufflé au Nescafé",
+  "pages": [
+   "h2_p06"
+  ],
+  "region": {
+   "page": "h2_p06",
+   "top": 0.06,
+   "bottom": 0.75
+  },
+  "title_band": {
+   "top": 0.06,
+   "bottom": 0.12
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "¼ litre de lait",
+     "40 grs beurre",
+     "50 grs farine",
+     "2 cuil. à soupe de nescafé",
+     "150 grs sucre",
+     "4 œufs",
+     "sucre glace pr saupoudrer"
+    ]
+   }
+  ],
+  "method": [
+   "Faites bouillir le lait. Pendant ce temps faites fondre le beurre dans une casserole. Ajoutez la farine et remuez sur feu doux jusqu'à ce que le mélange devient mousseux. Ajoutez en mélangeant le lait parfumé au Nescafé. Mettez le sucre, puis les jaunes d'œufs un à un et enfin terminez les blancs battus en neige ferme"
+  ],
+  "notes": [
+   "Pour 4 personnes"
+  ],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish_name_common": "Soufflé au café",
+  "confidence": "high",
+  "transcriber_comments": "« Pour 4 personnes » écrit en biais dans la marge gauche. La recette s'arrête après les blancs en neige : pas de moule, de cuisson ni d'usage du sucre glace écrits sur la page."
+ },
+ {
+  "title": "gâteau à l'orange",
+  "pages": [
+   "h2_p07"
+  ],
+  "region": {
+   "page": "h2_p07",
+   "top": 0.07,
+   "bottom": 0.69
+  },
+  "title_band": {
+   "top": 0.07,
+   "bottom": 0.13
+  },
+  "credit": "Marcelle [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "6 œufs",
+     "2 tasses sucre",
+     "2½ {tasses} farine",
+     "½ {tasses} jus d'orange",
+     "3 cuill. à café zeste d'orange",
+     "1 cuil. vanille, B. P."
+    ]
+   },
+   {
+    "name": "Crème",
+    "items": [
+     "5 blancs d'œufs",
+     "1½ verre sucre poudre",
+     "1½ onces beurre",
+     "1 tasses jus d'orange",
+     "zest d'une orange"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish_name_common": "Gâteau à l'orange avec crème à l'orange",
+  "confidence": "medium",
+  "transcriber_comments": "Nom en marge à droite du titre lu « Marcelle » (lecture incertaine). Lignes « 2½ » et « ½ » : guillemets de répétition sous « tasses ». « 1 cuil. vanille, B. P. » : une seule quantité pour la vanille et la levure. Crème : « 1 tasses » écrit avec « tasses » au pluriel, le chiffre ressemble à ses « 1 » : à vérifier. « zest » écrit sans e. Aucune méthode écrite. Petits points/coches à droite de certaines lignes (ignorés)."
+ },
+ {
+  "title": "Bananes au riz",
+  "pages": [
+   "h2_p09",
+   "h2_p08"
+  ],
+  "region": {
+   "page": "h2_p09",
+   "top": 0.06,
+   "bottom": 0.88
+  },
+  "title_band": {
+   "top": 0.06,
+   "bottom": 0.1
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "½ litres de lait",
+     "150 grs de riz",
+     "100 grs de sucre - vanille",
+     "2 œufs",
+     "1 noix de beurre, 1 cuil de rhum",
+     "4 bananes, 15 morceaux de sucre"
+    ]
+   }
+  ],
+  "method": [
+   "Lavez le riz plongez-le ensuite 2 minutes dans une grande quantité d'eau bouillante. puis terminer sa cuisson dans le lait bouillant et vanillé casserole couverte",
+   "Pendant la cuisson du riz caramélisez un moule avec 50 grs de sucre imbibé d'eau, le caramel doit recouvrir le fond et les bords du moule",
+   "Laisser refroidir le caramel puis garnir tout l'intérieur du moule avec des rondelles de deux bananes",
+   "Coupez les autres bananes en petits morceaux",
+   "Quant le riz est cuit, le ajouter le sucre, le beurre puis les œufs battus en omelette et enfin les petit morceaux de bananes Parfumer avec le rhum, faire ce melange très délicatement",
+   "Verser le riz dans le moule et mettre à four chaud pendant ½ heure",
+   "Laisser refroidir avant de demouler"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish_name_common": "Gâteau de riz aux bananes caramélisé",
+  "confidence": "high",
+  "transcriber_comments": "ORDRE DES PAGES : la recette commence sur h2_p09 (page de droite) et se termine sur h2_p08 (la page de gauche du même cahier ouvert, restée libre) ; le texte de h2_p08 (« Quant le riz est cuit… ») suit directement « Coupez les autres bananes en petits morceaux ». h2_p08 ne contient rien d'autre (plus le reflet à l'envers de la crème de h2_p07). « 15 morceaux de sucre » + « 50 grs de sucre » pour le caramel : les morceaux servent probablement au caramel, ce n'est pas précisé. « Quant » et « le ajouter » écrits ainsi (sens : quand / lui ajouter). « terminer » écrit avec -er."
+ },
+ {
+  "title": "Gateau au laitcaillé",
+  "pages": [
+   "h2_p10"
+  ],
+  "region": {
+   "page": "h2_p10",
+   "top": 0.06,
+   "bottom": 0.44
+  },
+  "title_band": {
+   "top": 0.09,
+   "bottom": 0.145
+  },
+  "credit": "Paulette",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "2 tasses de sucre",
+     "4 œufs",
+     "1 tasse crisco",
+     "3 {tasse} farine",
+     "3 petite cuil. B. P.",
+     "1 tasse laitcaillé",
+     "zeste de citron, vanille"
+    ]
+   }
+  ],
+  "method": [],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish_name_common": "Gâteau au lait caillé (babeurre)",
+  "confidence": "medium",
+  "transcriber_comments": "Nom « Paulette » en marge au-dessus à droite du titre. « laitcaillé » écrit en un seul mot (titre et liste). Ligne « 3 farine » : guillemet de répétition sous « tasse ». Le premier chiffre (sucre) est lu « 2 » ; à vérifier. « petite » peut-être « petites ». Aucune méthode écrite."
+ },
+ {
+  "title": "Omelette Mousseline",
+  "pages": [
+   "h2_p11"
+  ],
+  "region": {
+   "page": "h2_p11",
+   "top": 0.1,
+   "bottom": 0.84
+  },
+  "title_band": {
+   "top": 0.1,
+   "bottom": 0.13
+  },
+  "credit": null,
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "6 œufs",
+     "150 grs sucre en poudre",
+     "1 cuil. de farine",
+     "1 cuil. de lait",
+     "40 grs de beurre pr la cuisson"
+    ]
+   }
+  ],
+  "method": [
+   "Séparer les jaunes d'œuf des blancs Verser le sucre en pluie sur les jaunes et travailler le mélange pr le rendre mousseux. Ajouter ensuite le lait et la farine, parfumer à la vanille. Battre les blancs en neige ferme et les incorporer au mélange. Faire fondre le beurre dans une grande poêle à frire & lorsque le beurre est couleur noisette verser la pâte et moderer le feu. Saupoudrer de sucre glace et avec un tisonnier rougi à la flamme dessiner des croisillons caramelisés"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "cremes-desserts",
+  "dish_name_common": "Omelette mousseline sucrée (omelette soufflée)",
+  "confidence": "high",
+  "transcriber_comments": "La vanille et le sucre glace sont dans la méthode mais pas dans la liste. « moderer » et « caramelisés » écrits sans accent sur le premier e."
+ },
+ {
+  "title": "Bûche de Noël",
+  "pages": [
+   "h2_p12"
+  ],
+  "region": {
+   "page": "h2_p12",
+   "top": 0.09,
+   "bottom": 0.84
+  },
+  "title_band": {
+   "top": 0.09,
+   "bottom": 0.125
+  },
+  "credit": "Marie Claire [?]",
+  "groups": [
+   {
+    "name": null,
+    "items": [
+     "4 œufs + 3 blancs",
+     "300 grs sucre en poudre",
+     "100 grs farine",
+     "20 grs beurre",
+     "1 pincée de sel",
+     "1 {pincée} de vanille"
+    ]
+   }
+  ],
+  "method": [
+   "Dans une terrine mélangez 4 jaunes d'œufs et 15 grs sucre. Ajoutez la poudre de vanille, puis la farine. Travaillez à la cuillère de bois. Dans un grand bol battez les 4 blancs en neige ferme avec la pincée de sel. Incorporez-en la moitié au mélange jaunes d'œuf farine, remuez. Incorporez le reste avec précaution en soulevant la pâte plutôt qu'en la remuant (comme un soufflet) Beurré une plaque à four rectangulaire Mettez à four chaud une dizaine de minute. La pâte doit être légèrement dorée"
+  ],
+  "notes": [],
+  "language": "fr",
+  "translation_fr": null,
+  "category": "gateaux",
+  "dish_name_common": "Bûche de Noël",
+  "confidence": "medium",
+  "transcriber_comments": "Nom en marge en haut à droite lu « Marie Claire » (fin du mot peu nette). À VÉRIFIER : la méthode dit « 15 grs sucre » alors que la liste donne 300 grs ; c'est bien « 15 » sur la page (peut-être 150, l'autre moitié servant au décor). « 4 œufs + 3 blancs » : la méthode n'utilise que les 4 blancs ; les 3 blancs et le reste du sucre servent sans doute à la page suivante h2_p13, qui commence par un titre « Décoration de la Bûche » (3 blancs, 150 grs sucre) — hors de ma plage, donc continues_on_next laissé à false. Le beurre (20 grs) sert sans doute à beurrer la plaque. « soufflet » (= soufflé), « Beurré » (= beurrez) et « minute » écrits ainsi."
+ }
+]

@@ -22,10 +22,23 @@ export const byId = Object.fromEntries(recipes.map((r) => [r.id, r]))
 /** Nom de la personne qui a donné la recette, sans le [?] de transcription. */
 export const cleanCredit = (c) => (c ? c.replace(/\s*\[\?\]\s*/g, '').trim() : null)
 
+/** Journaux et magazines d'où viennent certaines recettes (pas des personnes) */
+const PUBLICATIONS = { elle: 'Elle', 'marie claire': 'Marie Claire', 'le jour': 'Le Jour' }
+export const publication = (name) => PUBLICATIONS[(name || '').toLowerCase()] || null
+
+/** « de Hilda », « d'Assia », « d'après Elle » */
+export const deNom = (name) => {
+  if (!name) return ''
+  if (publication(name)) return `d'après ${publication(name)}`
+  return /^[aeiouyhàâéèêîôûAEIOUYHÉÈ]/.test(name) ? `d'${name}` : `de ${name}`
+}
+
+export const SOURCES = [...new Set(recipes.map((r) => publication(cleanCredit(r.credit))).filter(Boolean))]
+
 export const PEOPLE = Object.entries(
   recipes.reduce((acc, r) => {
     const n = cleanCredit(r.credit)
-    if (n) acc[n] = (acc[n] || 0) + 1
+    if (n && !publication(n)) acc[n] = (acc[n] || 0) + 1
     return acc
   }, {}),
 ).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'fr'))

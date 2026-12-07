@@ -3,7 +3,7 @@ import Hand from './Hand'
 import Heart from './Heart'
 import Transcript from './Transcript'
 import Lightbox from './Lightbox'
-import { RECIPES, catLabel, cleanCredit, pageLabel, pageSrc } from '../lib/data'
+import { RECIPES, catLabel, cleanCredit, deNom, pageLabel, pageSrc } from '../lib/data'
 import { useReveal, useWakeLock } from '../lib/hooks'
 import { splitSteps, ROMAN } from '../lib/steps'
 
@@ -73,7 +73,7 @@ export default function RecipePage({ r }) {
         )}
         <h1 className="recette-titre"><Transcript text={r.title} /></h1>
         <p className="recette-sous">
-          {credit && <span className="recette-de">Recette de {credit}{r.credit.includes('[?]') ? ' (nom à confirmer)' : ''}</span>}
+          {credit && <span className="recette-de">{`Recette ${deNom(credit)}`}{r.credit.includes('[?]') ? ' (nom à confirmer)' : ''}</span>}
           <span>{r.pages.map(pageLabel).join(' · ').replace(/^c/, 'C')}</span>
         </p>
       </header>

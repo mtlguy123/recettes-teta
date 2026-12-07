@@ -1,0 +1,149 @@
+{
+ "_regle": "Réglages manuels des titres manuscrits : bande (fraction de hauteur), marge pad, x0/x1 (fraction de largeur) pour exclure un nom voisin, ink 'any' pour l'encre noire, le crayon ou l'arabe, cols false pour garder toute la ligne. skip : pas de titre manuscrit (découpe illisible). seuil : avec ink 'any', encre gardée au-dessus de ce seuil.",
+ "spritz": {
+  "top": 0.425,
+  "bottom": 0.458,
+  "pad": 0.003,
+  "x0": 0.3,
+  "x1": 0.9,
+  "cols": false
+ },
+ "decoration-de-la-buche": {
+  "top": 0.1,
+  "bottom": 0.15,
+  "pad": 0.003,
+  "ink": "any",
+  "x0": 0.2
+ },
+ "pain-d-epices": {
+  "top": 0.088,
+  "bottom": 0.127,
+  "pad": 0.003,
+  "x0": 0.2,
+  "ink": "any",
+  "seuil": 0.2
+ },
+ "savarin-montmorency": {
+  "top": 0.112,
+  "bottom": 0.147,
+  "pad": 0.003,
+  "x0": 0.2
+ },
+ "goraibeh": {
+  "top": 0.1,
+  "bottom": 0.137,
+  "pad": 0.003,
+  "x0": 0.22,
+  "x1": 0.58,
+  "cols": false,
+  "ink": "any",
+  "seuil": 0.2
+ },
+ "biscuit-souad": {
+  "top": 0.36,
+  "bottom": 0.397,
+  "pad": 0.003,
+  "x0": 0.3,
+  "x1": 0.75
+ },
+ "soufflet-au-chocolat": {
+  "top": 0.095,
+  "bottom": 0.132,
+  "pad": 0.003,
+  "ink": "any",
+  "x0": 0.25,
+  "x1": 0.8
+ },
+ "crepe": {
+  "top": 0.455,
+  "bottom": 0.487,
+  "pad": 0,
+  "ink": "any",
+  "x0": 0.3,
+  "x1": 0.6
+ },
+ "bousat-meringues-aux-pistaches": {
+  "skip": true
+ },
+ "namoura": {
+  "top": 0.435,
+  "bottom": 0.47,
+  "pad": 0.002,
+  "x0": 0.42,
+  "x1": 0.56,
+  "cols": false
+ },
+ "marjolaine": {
+  "top": 0.1,
+  "bottom": 0.137,
+  "pad": 0.002,
+  "x0": 0.2
+ },
+ "gateau-aux-noisettes": {
+  "top": 0.095,
+  "bottom": 0.132,
+  "pad": 0.002,
+  "x0": 0.2
+ },
+ "sfouf-2": {
+  "top": 0.385,
+  "bottom": 0.422,
+  "pad": 0.002,
+  "x0": 0.33,
+  "x1": 0.56
+ },
+ "maamoul": {
+  "top": 0.078,
+  "bottom": 0.117,
+  "pad": 0.002,
+  "x0": 0.42,
+  "x1": 0.56,
+  "cols": false
+ },
+ "kaak-aux-dattes": {
+  "top": 0.525,
+  "bottom": 0.567,
+  "pad": 0.002,
+  "x0": 0.43,
+  "x1": 0.63,
+  "cols": false
+ },
+ "gateau-yvette-sursok": {
+  "top": 0.078,
+  "bottom": 0.117,
+  "pad": 0.002,
+  "x0": 0.34,
+  "x1": 0.92,
+  "cols": false
+ },
+ "patee-de-foie-gras": {
+  "top": 0.08,
+  "bottom": 0.128,
+  "pad": 0.002,
+  "x0": 0.2
+ },
+ "riz-au-poulet-au-curry": {
+  "top": 0.12,
+  "bottom": 0.176,
+  "pad": 0.003,
+  "x0": 0.17,
+  "x1": 0.84,
+  "cols": false
+ },
+ "tarte-roberte": {
+  "top": 0.395,
+  "bottom": 0.437,
+  "pad": 0.002,
+  "x0": 0.3,
+  "x1": 0.85,
+  "cols": false
+ },
+ "gateau-aux-galettes-et-aux-amandes": {
+  "top": 0.09,
+  "bottom": 0.132,
+  "pad": 0.002,
+  "x0": 0.2,
+  "x1": 1.0,
+  "cols": false
+ }
+}

@@ -1,0 +1,560 @@
+[
+  {
+    "title": "Baba au Rhum Jola [?]",
+    "pages": [
+      "h3_p01"
+    ],
+    "region": {
+      "page": "h3_p01",
+      "top": 0.07,
+      "bottom": 0.33
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.13
+    },
+    "credit": "Jola [?]",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "1 œufs",
+          "1 cuillère à soupe galette",
+          "1 {cuillère} {à} {soupe} sucre po",
+          "B. P.  vanille zeste citron",
+          "Rhum  sirop."
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [
+      "pour (dans la marge, à gauche de « 1 œufs »)"
+    ],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Baba au rhum",
+    "confidence": "medium",
+    "transcriber_comments": "« pour » écrit dans la marge devant la liste : les quantités semblent données pour 1 œuf (proportions à multiplier). Le dernier mot du titre se lit « Jola » (ou « Lola ») : sans doute le nom de la personne qui a donné la recette, à confirmer. « sucre po » = sucre en poudre (abrégé). Ingrédients seulement, aucune méthode et pas de levure dans la liste. Ce n'est pas la pâte levée de l'énigme (b) du cahier 1."
+  },
+  {
+    "title": "Biscuit Souad",
+    "pages": [
+      "h3_p01"
+    ],
+    "region": {
+      "page": "h3_p01",
+      "top": 0.36,
+      "bottom": 0.71
+    },
+    "title_band": {
+      "top": 0.36,
+      "bottom": 0.41
+    },
+    "credit": "Souad",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "1 Kg. farine",
+          "5 œufs",
+          "1 verre sucre",
+          "1 {verre} Dibs",
+          "1 paquet Danish petit",
+          "1 cuil. moyenne jamzabil [?]",
+          "1 cuil {moyenne} canelle [?]",
+          "noix de muscade 2 petites cuil. bicarbonate"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Biscuits au dibs (mélasse) et aux épices",
+    "confidence": "medium",
+    "transcriber_comments": "« Souad » est écrit sur la ligne du titre (le même prénom figure en haut de la page suivante : « Souad Bachour »). « Dibs » = mélasse (de raisin ou de caroube). « paquet Danish petit » = un petit paquet de beurre Danish. « jamzabil » [?] = gingembre (janzabil/zanjabil en arabe) ; la première lettre peut aussi se lire « f » (« famzabil »). Après « canelle » il y a deux petits signes (ressemblant à « ق ؟ » ou « è g ») que je n'ai pas su lire. La dernière ligne contient deux ingrédients sur la même ligne (« noix de muscade » puis « 2 petites cuil. bicarbonate ») ; la quantité de muscade n'est pas indiquée. Pas de méthode."
+  },
+  {
+    "title": "Soufflet au chocolat",
+    "pages": [
+      "h3_p02"
+    ],
+    "region": {
+      "page": "h3_p02",
+      "top": 0.03,
+      "bottom": 0.39
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.13
+    },
+    "credit": "Souad Bachour [?]",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "3 verres de lait",
+          "5 cuil. à soupe farine",
+          "100 gr beurre",
+          "6 œufs  chocolat",
+          "sucre à volonté."
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Soufflé au chocolat",
+    "confidence": "high",
+    "transcriber_comments": "Page écrite à l'encre noire, d'une autre écriture que celle de Teta (peut-être de la main de Souad Bachour elle-même). Nom en haut à droite : « Souad Bachour » (nom de famille lu avec un peu d'incertitude ; il peut aussi s'appliquer à la Crêpe plus bas). Titre écrit « Soufflet ». « 6 œufs  chocolat » : la quantité de chocolat n'est pas indiquée. Ingrédients seulement."
+  },
+  {
+    "title": "Crêpe",
+    "pages": [
+      "h3_p02"
+    ],
+    "region": {
+      "page": "h3_p02",
+      "top": 0.46,
+      "bottom": 0.76
+    },
+    "title_band": {
+      "top": 0.46,
+      "bottom": 0.5
+    },
+    "credit": "Souad Bachour [?]",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "250 grs de farine",
+          "1 cuil. à soupe d'huile",
+          "½ litre de lait",
+          "1 bonne pincée de sel",
+          "1 cuil. à soupe d'eau de fleurs d'oranger",
+          "½ verre d'eau tiède",
+          "3 œufs"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crêpes",
+    "confidence": "high",
+    "transcriber_comments": "Même encre noire et même écriture que le Soufflet au-dessus ; le crédit « Souad Bachour » (en haut de la page) est repris ici par prudence, à confirmer. La fin de « d'oranger » est ajoutée à l'encre bleue. Ingrédients seulement."
+  },
+  {
+    "title": "Gâteau léger Daad",
+    "pages": [
+      "h3_p03"
+    ],
+    "region": {
+      "page": "h3_p03",
+      "top": 0.07,
+      "bottom": 0.46
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.13
+    },
+    "credit": "Daad",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "1 verre de lait",
+          "2 {verres} {de} sucre",
+          "3 {verres} {de} farine",
+          "4 œufs",
+          "1 petit paquet beurre Danish",
+          "1 gr. cuill. B. P.",
+          "clous de giroffe",
+          "4 bananes"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau à la banane (banana bread)",
+    "confidence": "high",
+    "transcriber_comments": "« Daad » est écrit sur la ligne du titre. Guillemets de répétition sous « verre » et « de » développés entre accolades. « clous de giroffe » écrit ainsi, sans quantité. « gr. cuill. » = grande cuillerée. Ingrédients seulement."
+  },
+  {
+    "title": "Biscuits à l'anis",
+    "pages": [
+      "h3_p04"
+    ],
+    "region": {
+      "page": "h3_p04",
+      "top": 0.08,
+      "bottom": 0.69
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.14
+    },
+    "credit": "Noujaim [?]",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "12 œufs petits ou 10 grands",
+          "300 grs sucre en poudre",
+          "300 grs farine",
+          "1 cuil. à café B. P.",
+          "1 {cuil.} ½ à soupe d'anis moulue"
+        ]
+      }
+    ],
+    "method": [
+      "Battre les œufs et le sucre ensemble pendant 15 minute, ajouter la farine et le B. P. mélanger juste ce qu'il faut et ajouter l'anis. Le mettre dans un four chaud 20 minutes puis l'enlever du four le mettre sur une planche. Une fois refroidi, couper et remettre au four doux pendant 20 minutes"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Biscuits à l'anis (biscottes / ka'ak à l'anis)",
+    "confidence": "medium",
+    "transcriber_comments": "Nom entre parenthèses après le titre : lu « (Noujaim) » (nom de famille libanais), lecture incertaine — à confirmer. Ligne de l'anis : « 1 » suivi d'un guillemet de répétition (sous « cuil. ») puis « ½ à soupe », soit 1½ cuil. à soupe d'anis moulu ; on pourrait aussi lire « 1 1½ ». « minute » écrit au singulier la première fois."
+  },
+  {
+    "title": "Bûche de Noël",
+    "pages": [
+      "h3_p05",
+      "h3_p06"
+    ],
+    "region": {
+      "page": "h3_p05",
+      "top": 0.07,
+      "bottom": 0.97
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.13
+    },
+    "credit": "Elle",
+    "groups": [
+      {
+        "name": "Pâte",
+        "items": [
+          "8 œufs",
+          "250 grs de sucre",
+          "200 grs farine",
+          "200 grs de poudre d'amande"
+        ]
+      },
+      {
+        "name": "La crème",
+        "items": [
+          "1½ [?] de beurre",
+          "600 grs de sucre en poudre",
+          "6 jaunes d'œuf",
+          "200 grs de cacao en poudre",
+          "1 sachet de sucre vanillé",
+          "1 verre de Rhum"
+        ]
+      }
+    ],
+    "method": [
+      "Pâte",
+      "Travaillez avec un grand fouet 8 œufs entiers et 250 gr. de sucre dans un cul de poule en cuivre a feu modéré ou dans un grand saladier au bain-marie. Dès que le mélange est mousseux retirez-le du feu et continuez à le battre jusqu'à ce que la pâte fasse bien le ruban. Tamisez ensemble la farine et la poudre d'amande. Versez-les peu à peu dans les œufs en remuant toujours dans le même sens. Versez la pâte sur la plaque à genoise beurrée Mettez à four doux 20 mn. environ. Terminez la cuisson à four éteint 10 mn. [?] Demoulez chaud sur une grille.",
+      "La crème au beurre",
+      "Faites cuire 450 grs de sucre juste recouvert d'eau, jusqu'à ce que les gouttes en tombant d'une fourchette laissent un fil.",
+      "Fouettez 6 jaunes d'œufs en ajoutant le sirop bouillant petit à petit travaillez énergiquement jusqu'au ruban. Battez le beurre en pommade ajoutez lui le mélange œufs sucre et le sucre vanillé. Prélevez une tasse de ce mélange pr garnir les extrémités et les nœuds de la bûche puis ajoutez au reste le cacao en poudre"
+    ],
+    "notes": [
+      "(Elle) — à droite du titre"
+    ],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Bûche de Noël",
+    "confidence": "medium",
+    "transcriber_comments": "« (Elle) » à côté du titre : probablement le magazine Elle comme source, plutôt qu'une personne. À VÉRIFIER : la quantité de beurre de la crème est écrite « 1½ » sans unité claire (un petit trait entre le 1 et le ½ pourrait être un « l » = livre ?). Le sucre de la crème est de 600 grs dans la liste mais la méthode dit « 450 grs » : à vérifier. Fin de la ligne « Terminez la cuisson à four éteint … » : lu « 10 mn. » avec doute (pourrait être « 5 mn. » ou « comme… »). La méthode s'arrête en bas de la page 6 après le cacao : le rhum de la liste n'est jamais utilisé et le roulage/montage de la bûche n'est pas décrit (la page 7 est une autre recette). « genoise », « Demoulez », « a feu » écrits sans accent."
+  },
+  {
+    "title": "Bousât (meringues aux pistaches)",
+    "pages": [
+      "h3_p07"
+    ],
+    "region": {
+      "page": "h3_p07",
+      "top": 0.02,
+      "bottom": 0.36
+    },
+    "title_band": {
+      "top": 0.1,
+      "bottom": 0.13
+    },
+    "credit": "كاترين (Catherine) [?]",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "كل زلال بيضة",
+          "فنجان سكر (بودره) عادي",
+          "ملعقة صغيرة قرفه",
+          "ملعقة ونص [?] كبش قرنفل",
+          "فنجان ونصف فستق محمص"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [
+      "Titre en arabe : بوسات",
+      "Nom en haut à gauche, entre parenthèses : (كاترين)"
+    ],
+    "language": "ar",
+    "translation_fr": "Bousât\nPour chaque blanc d'œuf :\n– une tasse à café (fenjan) de sucre (en poudre) ordinaire\n– une petite cuillère de cannelle\n– une cuillère et demie [?] de clous de girofle\n– une tasse à café et demie de pistaches grillées",
+    "category": "libanais",
+    "dish_name_common": "Bousât (meringues libanaises à la pistache)",
+    "confidence": "medium",
+    "transcriber_comments": "Recette entièrement en arabe. Titre « بوسات » (bousât, « bisous » : petites meringues). Le nom en marge se lit « كاترين » (Catherine), à confirmer. Ligne du clou de girofle : un petit mot est ajouté au-dessus de la ligne, lu « ونص » (« et demie ») avec doute — la quantité de clou de girofle (1½ cuillère ?) paraît beaucoup à côté d'une petite cuillère de cannelle : à vérifier par la famille. Proportions données « pour chaque blanc d'œuf ». Pas de méthode."
+  },
+  {
+    "title": "Namoura",
+    "pages": [
+      "h3_p07"
+    ],
+    "region": {
+      "page": "h3_p07",
+      "top": 0.44,
+      "bottom": 0.7
+    },
+    "title_band": {
+      "top": 0.44,
+      "bottom": 0.47
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "٤ فناجين سميد",
+          "١ فنجان زبدة",
+          "١ {فنجان} حليب",
+          "١ {فنجان} ونص سكر"
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          "نقش بلوز على الوجه",
+          "قطر"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [
+      "Titre en arabe : نموره"
+    ],
+    "language": "ar",
+    "translation_fr": "Namoura\n4 tasses à café (fenjan) de semoule\n1 tasse de beurre\n1 {tasse} de lait\n1 {tasse} et demie de sucre\nDécorer le dessus avec des amandes\nSirop (atar)",
+    "category": "libanais",
+    "dish_name_common": "Namoura (gâteau de semoule au sirop)",
+    "confidence": "high",
+    "transcriber_comments": "Recette entièrement en arabe. Guillemets de répétition (« ،، ») sous « فنجان » développés entre accolades. « نقش بلوز على الوجه » = décorer le dessus avec des amandes ; « قطر » = sirop (atar). Pas de méthode ni de levure/bicarbonate notés."
+  },
+  {
+    "title": "Gateau",
+    "pages": [
+      "h3_p08"
+    ],
+    "region": {
+      "page": "h3_p08",
+      "top": 0.02,
+      "bottom": 0.41
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.13
+    },
+    "credit": "Greta Dallal",
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "4 œufs battus ensembles",
+          "2 verres sucre",
+          "2½ farine",
+          "1 verre lait ou jus",
+          "½ paquet beurre Danish",
+          "zeste citron B. P."
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [
+      "Four 350° - 40 minutes environ"
+    ],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau simple au citron (quatre-quarts)",
+    "confidence": "high",
+    "transcriber_comments": "Nom entre parenthèses à côté du titre : « (Greta Dallal) ». « 2½ farine » : l'unité n'est pas répétée (probablement des verres, sans guillemet de répétition). Petite virgule sous le « 2 » du sucre : sans doute le haut du « 1 » de « 2½ » en dessous. 350° = degrés Fahrenheit (environ 175 °C). Ingrédients seulement."
+  },
+  {
+    "title": "Marjolaine",
+    "pages": [
+      "h3_p09"
+    ],
+    "region": {
+      "page": "h3_p09",
+      "top": 0.1,
+      "bottom": 0.97
+    },
+    "title_band": {
+      "top": 0.1,
+      "bottom": 0.14
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "2 onces de sucre en poudre",
+          "2 onces d'amandes pilées et passées au four",
+          "8 blancs d'œuf en neiges un peu de musc"
+        ]
+      },
+      {
+        "name": "crème",
+        "items": [
+          "3 œufs entiers",
+          "2 onces de sucre semoule",
+          "2 paquet de Danish Butter",
+          "une petite cuil. de Nescafé",
+          "½ verre d'eau"
+        ]
+      }
+    ],
+    "method": [
+      "On bat les œufs blancs en neige, puis on les amalgame au sucre et aux amandes et musc. Mélanger très doucement et mettre le tout dans un moule rond et de 2 cm de profondeur et le passer au four presque froid pendant 1 h. ½.",
+      "Pour un grand dîner on fait 3 fois ce mélange pour avoir 3 étages de gâteau qu'on lie avec la crème suivante",
+      "On fait bouillir le sucre avec ½ verre d'eau jusqu'à durcissement, on ajoute les œufs bien battus et on laisse refroidir. Puis on mélange le beurre et le Nescafé on décore l'intérieur et l'extérieur de ce gâteau avec cette crème et des amandes pilées"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Marjolaine (gâteau meringué aux amandes, crème au beurre au café)",
+    "confidence": "high",
+    "transcriber_comments": "« crème » est écrit dans la marge gauche devant la seconde liste. « musc » = probablement le mastic (mistki), à confirmer. « 2 paquet de Danish Butter » = 2 paquets de beurre Danish. « durcissement » : lecture probable (une ou deux « s »)."
+  },
+  {
+    "title": "Rôti en croûte",
+    "pages": [
+      "h3_p10"
+    ],
+    "region": {
+      "page": "h3_p10",
+      "top": 0.07,
+      "bottom": 0.67
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.11
+    },
+    "credit": null,
+    "groups": [],
+    "method": [
+      "On fait cuire un filet de 3 Kg. comme un rôti ordinaire avec du sel du poivre du joz tibe. puis un peu de beurre et on le met au four pendant ½ heure",
+      "On l'enlève du four et après qu'il ait refroidi on le coupe comme un rôti Puis on prend une pâte feuilletée d'une épaisseur de ½ cm. et on met le rôti coupé au milieu de la pâtes. et après l'avoir enrobé de sauce béchamel et de fromage râpé on l'enroule dans la pâtes. On met tout l'appareil dans le four durant trente minutes après avoir peint la pâte de jaune d'œufs. On le garnit de légumes et pommes de terre."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Filet de bœuf en croûte (bœuf Wellington)",
+    "confidence": "high",
+    "transcriber_comments": "« joz tibe » = jawz el-tib, noix de muscade (mot arabe). Une phrase barrée après « au milieu de la pâtes. » (« On met tout l'appareil ») a été omise : elle est réécrite plus loin. « un filet » : fin du mot peu nette. Pas de liste d'ingrédients séparée."
+  },
+  {
+    "title": "Gateau aux noisettes",
+    "pages": [
+      "h3_p11"
+    ],
+    "region": {
+      "page": "h3_p11",
+      "top": 0.09,
+      "bottom": 0.73
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.14
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "300 grs de noisettes décortiquées",
+          "4 œufs",
+          "8 cuil. à soupe d'huile",
+          "300 grs de miel liquide",
+          "400 grs farine",
+          "100 grs cacao"
+        ]
+      }
+    ],
+    "method": [
+      "Griller les noisettes au four. Conserver une petite poignée pr la décoration et passer le reste à la moulinette. Travailler les jaunes d'œufs avec la poudre de noisettes ajouter une pincée de sel l'huile peu à peu, le miel le cacao et la farine peut-être quelques cuil. de lait si le mélange est trop épais. Ajoutez les blancs d'œufs en neige ferme. Verser dans un moule huilé. Décorer de noisettes entières. Faire cuire 25 m. à four doux en recouvrant d'un papier huilé vers la fin de la cuisson. Servir avec une crème instantanée au chocolat et à la noisette"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau aux noisettes, miel et cacao",
+    "confidence": "high",
+    "transcriber_comments": "« 25 m. » = 25 minutes. « pr » = pour (abrégé)."
+  },
+  {
+    "title": "Gateau aux galettes et aux amandes",
+    "pages": [
+      "h3_p12"
+    ],
+    "region": {
+      "page": "h3_p12",
+      "top": 0.08,
+      "bottom": 0.42
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "10 œufs",
+          "10 cuil. grandes galettes",
+          "10 {cuil.} {grandes} amande",
+          "10 {cuil.} {grandes} sucre",
+          "B. P. zeste citron et orange",
+          "vanille",
+          "jus d'orange"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau aux amandes et à la chapelure de biscuits",
+    "confidence": "high",
+    "transcriber_comments": "Titre écrit en bout de ligne, un peu tassé (« galettes » pourrait être écrit « gallettes »). Guillemets de répétition sous « cuil. » et « grandes » développés entre accolades. « galettes » = biscuits secs écrasés (chapelure), comme dans le cahier 1. Ingrédients seulement."
+  }
+]

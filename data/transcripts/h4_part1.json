@@ -1,0 +1,356 @@
+[
+  {
+    "title": "Brioche",
+    "pages": [
+      "h4_p01"
+    ],
+    "region": {
+      "page": "h4_p01",
+      "top": 0.08,
+      "bottom": 0.42
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.12
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "1 Kg farine",
+          "6 œufs",
+          "1 petit paquet Danish.",
+          "6 cuil. à soupe sucre poudre",
+          "1 cuil. محلب [?]",
+          "30 grs levure de bière",
+          "1 pincée sel."
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [
+      "Compensant [?]"
+    ],
+    "language": "fr",
+    "translation_fr": "Mot arabe dans la liste : « محلب » = mahlab (épice).",
+    "category": "gateaux",
+    "dish_name_common": "Brioche",
+    "confidence": "medium",
+    "transcriber_comments": "Liste d'ingrédients seulement, aucune méthode sur la page (la page suivante commence une autre recette). « 1 cuil. » est suivi d'un mot en arabe, lu « محلب » (mahlab, noyaux de cerise de Sainte-Lucie moulus, épice courante dans les brioches libanaises) ; lecture incertaine, la famille devrait vérifier. « 1 petit paquet Danish. » : probablement du beurre danois (marque/type), mot écrit ainsi. Mot en marge en haut à gauche, lu « Compensant » (peut-être « Comprenant ») ; sens incertain, ce n'est pas un nom connu. Énigme (b) du cahier 1 : c'est une pâte levée de type brioche dont il ne reste que les ingrédients, sans méthode ; elle pourrait correspondre au début de la recette dont la fin se trouve dans le cahier 1, mais rien sur la page ne le confirme (aucun renvoi, aucun moule ni cuisson)."
+  },
+  {
+    "title": "Biscuit Daad",
+    "pages": [
+      "h4_p02"
+    ],
+    "region": {
+      "page": "h4_p02",
+      "top": 0.09,
+      "bottom": 0.34
+    },
+    "title_band": {
+      "top": 0.09,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [],
+    "method": [
+      "Battre, 4 œufs entiers ajouter 1 tasse ½ Mazolla. Zeste vanille ajouter 1 tasse ½ sucre 4 tasses de farine B. P. 4 p. cuillérées"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau à l'huile (biscuit / gâteau éponge)",
+    "confidence": "high",
+    "transcriber_comments": "Recette écrite d'un seul trait, sans liste d'ingrédients séparée. « Mazolla » = huile de maïs (Mazola). « 4 p. cuillérées » = 4 petites cuillerées de B. P. Le nom « Daad » fait partie du titre (pas en marge), donc credit laissé vide ; il s'agit sans doute de la personne qui a donné la recette."
+  },
+  {
+    "title": "Biscuit sucré sec",
+    "pages": [
+      "h4_p03"
+    ],
+    "region": {
+      "page": "h4_p03",
+      "top": 0.08,
+      "bottom": 0.29
+    },
+    "title_band": {
+      "top": 0.08,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "500 gr. farine",
+          "240 {gr.} sucre",
+          "240 {gr.} beurre",
+          "1 pincée de sel 4 œufs entiers"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Sablés / biscuits secs au beurre",
+    "confidence": "high",
+    "transcriber_comments": "Guillemets de répétition sous « gr. » sur les lignes 240. La dernière ligne contient deux ingrédients (sel et œufs) écrits à la suite ; laissée telle quelle. Pas de méthode."
+  },
+  {
+    "title": "Gateau aux noix et dattes",
+    "pages": [
+      "h4_p04"
+    ],
+    "region": {
+      "page": "h4_p04",
+      "top": 0.07,
+      "bottom": 0.51
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.13
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "6 œufs",
+          "3 tasses farine",
+          "2 {tasses} sucre dont 1 brulée et 1 avec les œufs",
+          "1 tasse beurre",
+          "1 {tasse} eau moitié sur le sucre brulé et moitié avec du [?] lait",
+          "1 tasse noix",
+          "1 {tasse} dattes",
+          "B.P. vanille zeste citron"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau aux noix et dattes (au caramel)",
+    "confidence": "high",
+    "transcriber_comments": "« 2 » sucre : son 2 ressemble un peu à un 9 mais c'est bien 2 (même forme ailleurs). « brulée » = caramélisée. Ligne de l'eau : un mot raturé/surchargé avant « lait », lu « du » [?]. Titre écrit « Gateau » sans accent. Pas de méthode."
+  },
+  {
+    "title": "Forêt Noire",
+    "pages": [
+      "h4_p05"
+    ],
+    "region": {
+      "page": "h4_p05",
+      "top": 0.05,
+      "bottom": 0.54
+    },
+    "title_band": {
+      "top": 0.05,
+      "bottom": 0.12
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "5 œufs",
+          "1 verre sucre",
+          "1½ {verre} farine",
+          "2 cuill. cacao",
+          "½ verre beurre fondu",
+          "zeste B.P. vanille",
+          "crème Chantilly",
+          "salade de fruit",
+          "½ Kilo sucre dans 1 litre eau",
+          "Rhum ou sirop fraise"
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Forêt-Noire",
+    "confidence": "high",
+    "transcriber_comments": "« dans » est ajouté au-dessus de la ligne du sirop. Le sirop (½ kilo de sucre dans 1 litre d'eau, rhum ou sirop de fraise) sert probablement à imbiber le gâteau ; la salade de fruits remplace sans doute les cerises. « fraise » un peu tassé en fin de ligne. Pas de méthode."
+  },
+  {
+    "title": "Lasania Verdi",
+    "pages": [
+      "h4_p06"
+    ],
+    "region": {
+      "page": "h4_p06",
+      "top": 0.07,
+      "bottom": 0.57
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.12
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "200 gr. viande haché",
+          "1 pte boite champignons",
+          "carottes",
+          "huile - vin - jus tomate",
+          "sauce viande - sel épice.",
+          "sauce bechamel."
+        ]
+      },
+      {
+        "name": "Pâte",
+        "items": [
+          "7 verre farine",
+          "4 œufs",
+          "½ Kgs épinard haché",
+          "1 cuil. huile - sel."
+        ]
+      }
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Lasagne verde (lasagnes vertes aux épinards)",
+    "confidence": "high",
+    "transcriber_comments": "« pte » écrit en petit au-dessus = petite (boîte). « 7 » verres de farine : le 7 est barré à la française, lecture sûre. Titre écrit « Lasania Verdi » (dernière lettre peu nette). Pas de méthode."
+  },
+  {
+    "title": "Gâteau Yvette Sursok [?]",
+    "pages": [
+      "h4_p07"
+    ],
+    "region": {
+      "page": "h4_p07",
+      "top": 0.07,
+      "bottom": 0.58
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.115
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "450 gr. chocolat",
+          "300 {gr.} sucre",
+          "8 œufs",
+          "6 gr. cuil. farine",
+          "2 gr. {cuil.} nescafé",
+          "1 {gr.} {cuil.} cognac"
+        ]
+      }
+    ],
+    "method": [
+      "Mélangez les jaunes d'œufs avec le sucre ajoutez la farine le choc. bien travaillez - Battre les blancs avec 1 pincée de sel en neige et les ajouter au mélange",
+      "350° four 45 minutes"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau au chocolat (sans beurre)",
+    "confidence": "medium",
+    "transcriber_comments": "Nom dans le titre lu « Yvette Sursok » (dernière lettre entre b et k ; probablement Sursock) ; credit laissé vide car le nom est dans le titre. « 300 » sucre : le premier chiffre a une boucle, lu 3 (pas 2 ni 9) – à vérifier. « gr. cuil. » = grandes cuillerées. Guillemets de répétition : ligne 2 sous « gr. » ; ligne nescafé sous « cuil. » ; ligne cognac sous « gr. » et « cuil. ». 350° = Fahrenheit (env. 175 °C)."
+  },
+  {
+    "title": "BROWNIES",
+    "pages": [
+      "h4_p08"
+    ],
+    "region": {
+      "page": "h4_p08",
+      "top": 0.085,
+      "bottom": 0.71
+    },
+    "title_band": {
+      "top": 0.085,
+      "bottom": 0.12
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "1½ tasse beurre",
+          "3½ {tasse} Sucre",
+          "4 œufs",
+          "10 gr. cuil. au ¾ tasse cacao",
+          "3 tasses farine",
+          "2 p. cuil. B. P.",
+          "¼ cuil. vanille"
+        ]
+      }
+    ],
+    "method": [
+      "Mélanger beurre + sucre",
+      "Mettre dessus œufs + sel + vanille",
+      "Bien melanger. farine + cacao + B. P. + amandes au noix.",
+      "Beurrer le plateau",
+      "Pâte épaisse. Etaler sur 2 cm."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Brownies",
+    "confidence": "high",
+    "transcriber_comments": "« au » est écrit pour « ou » (deux fois : « au ¾ tasse cacao », « amandes au noix ») ; laissé tel quel. Le sel et les amandes/noix apparaissent dans la méthode mais pas dans la liste, sans quantité. « 3½ » tasses de sucre : lecture nette malgré la grande quantité. « 2 cm. » pourrait se lire « 2 cms. »."
+  },
+  {
+    "title": "Biscuit à l'arack",
+    "pages": [
+      "h4_p09"
+    ],
+    "region": {
+      "page": "h4_p09",
+      "top": 0.07,
+      "bottom": 0.52
+    },
+    "title_band": {
+      "top": 0.07,
+      "bottom": 0.11
+    },
+    "credit": null,
+    "groups": [
+      {
+        "name": null,
+        "items": [
+          "375 gr. beurre",
+          "1¾ sucre poudre",
+          "¼ verre huile arachide",
+          "½ œufs",
+          "¾ verre Arack + ¼ cognac tasse à café",
+          "1 Kg. farine"
+        ]
+      }
+    ],
+    "method": [
+      "Bien mélanger le tout.",
+      "Ajouter ¼ cuil. B. P.",
+      "Diluer la pâte avec eau ½ tasse à thé [?]",
+      "Pas trop molle."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "libanais",
+    "dish_name_common": "Kaak bi arak (biscuits à l'arak)",
+    "confidence": "medium",
+    "transcriber_comments": "À VÉRIFIER : la colonne des quantités est décalée et certaines lignes n'ont pas d'unité. « 1¾ sucre poudre » sans unité (verre ? tasse ?). La ligne « œufs » porte « ½ » (un 1 au-dessus d'un 2, comme les autres fractions) : « ½ œufs » n'a pas de sens, peut-être ½ douzaine ou 12 – la famille doit trancher. Dans le cahier, l'ordre est : liste jusqu'au cognac, « Bien mélanger le tout. », « Ajouter ¼ cuil. B. P. », « 1 Kg. farine », puis « Diluer… » ; la farine a été mise dans la liste. Le dernier mot de « ½ tasse à thé » est écrit tout petit dans la marge, lu « thé » (peut-être « café »). Arack = arak, anisette libanaise."
+  }
+]

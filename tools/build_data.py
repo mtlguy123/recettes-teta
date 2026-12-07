@@ -84,23 +84,27 @@ def main_run(profile, gap):
     return max(runs, key=lambda r: profile[r[0]: r[1] + 1].sum())
 
 
-def ink_png(page_id, top, bottom, out):
+def ink_png(page_id, top, bottom, out, pad=0.015, ink=None, x0=0.0, x1=1.0, cols=True, seuil=0.55):
     """Découpe une bande de la page et n'en garde que l'encre, en PNG transparent."""
     page = pdf_page(page_id)
     r = page.rect
     z = 1800 / r.width
-    y0, y1 = max(0, (top - 0.015) * r.height), min(r.height, (bottom + 0.015) * r.height)
+    y0, y1 = max(0, (top - pad) * r.height), min(r.height, (bottom + pad) * r.height)
     pix = page.get_pixmap(matrix=fitz.Matrix(z, z), clip=fitz.Rect(0, y0, r.width, y1))
     a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width, pix.n)[:, :, :3].astype(float)
     R, G, B = a[..., 0], a[..., 1], a[..., 2]
     lum = 0.3 * R + 0.59 * G + 0.11 * B
     paper = np.percentile(lum, 70)
     alpha = np.clip((paper - 25 - lum) / 85, 0, 1)        # plus foncé que le papier
-    alpha *= np.clip((B - R + 12) / 30, 0, 1)              # bleu, pas la marge rouge
+    if ink != "any":                                       # « any » : encre noire, crayon (la marge est exclue par x0)
+        alpha *= np.clip((B - R + 12) / 30, 0, 1)          # bleu, pas la marge rouge
+    else:
+        alpha[alpha < seuil] = 0                           # sans filtre de couleur : seulement l'encre franche
+        alpha[:, (alpha > 0).mean(0) > 0.6] = 0            # et pas les lignes verticales du quadrillage
     alpha[alpha < 0.2] = 0
     edge = int(alpha.shape[1] * 0.035)                     # bords du scan
-    alpha[:, :edge] = 0
-    alpha[:, -edge:] = 0
+    alpha[:, :max(edge, int(alpha.shape[1] * x0))] = 0
+    alpha[:, min(alpha.shape[1] - edge, int(alpha.shape[1] * x1)):] = 0
     lines = (alpha > 0).mean(1) > 0.35                     # lignes du cahier, nettes
     alpha[lines] = 0
     faint = (alpha > 0).mean(1) > 0.10                     # lignes pâles : on ne garde que l'encre franche
@@ -111,9 +115,10 @@ def ink_png(page_id, top, bottom, out):
         return None
     alpha[: rb[0]] = 0
     alpha[rb[1] + 1:] = 0
-    cb = main_run(alpha.sum(0), gap=110)
-    alpha[:, : cb[0]] = 0
-    alpha[:, cb[1] + 1:] = 0
+    if cols:
+        cb = main_run(alpha.sum(0), gap=110)
+        alpha[:, : cb[0]] = 0
+        alpha[:, cb[1] + 1:] = 0
     cols, rows = np.where(alpha.sum(0) > 4)[0], np.where(alpha.sum(1) > 6)[0]
     if len(cols) == 0:
         return None
@@ -147,6 +152,10 @@ def main():
             prev["method"] += r.get("method", [])
             prev["notes"] += r.get("notes", [])
             continue
+        elif not r.get("title") and merged:
+            # liste sans titre écrite sous une recette : on la nomme d'après sa voisine, sans rien inventer
+            r["title"] = f"Sans titre, sous « {merged[-1].get('title')} »"
+            r["untitled"] = True
         merged.append(r)
 
     photos_path = os.path.join(ROOT, "data", "photos.json")
@@ -154,6 +163,8 @@ def main():
     steps_path = os.path.join(ROOT, "data", "steps.json")
     all_steps = json.load(open(steps_path, encoding="utf-8")) if os.path.exists(steps_path) else {}
     os.makedirs(os.path.join(ROOT, "public", "titres"), exist_ok=True)
+    fix_path = os.path.join(ROOT, "data", "titres.json")
+    title_fix = json.load(open(fix_path, encoding="utf-8")) if os.path.exists(fix_path) else {}
 
     seen, out = {}, []
     for r in merged:
@@ -163,8 +174,11 @@ def main():
         first = r["pages"][0]
         band = r.get("title_band") or {}
         ratio = None
-        if r.get("title") and band.get("bottom"):
-            ratio = ink_png(first, band["top"], band["bottom"], os.path.join(ROOT, "public", "titres", f"{rid}.png"))
+        fx = title_fix.get(rid, {})
+        band = {**band, **{k: fx[k] for k in ("top", "bottom") if k in fx}}
+        if r.get("title") and band.get("bottom") and not r.get("untitled") and not fx.get("skip"):
+            ratio = ink_png(first, band["top"], band["bottom"], os.path.join(ROOT, "public", "titres", f"{rid}.png"),
+                            **{k: fx[k] for k in ("pad", "ink", "x0", "x1", "cols", "seuil") if k in fx})
         out.append({
             "id": rid,
             "title": r.get("title") or "Sans titre",
@@ -181,6 +195,7 @@ def main():
             "dish": r.get("dish_name_common"),
             "confidence": r.get("confidence", "medium"),
             "fragment": bool(r.get("fragment")),
+            "untitled": bool(r.get("untitled")),
             "comments": r.get("transcriber_comments") or "",
             "titleImg": f"titres/{rid}.png" if ratio else None,
             "titleRatio": ratio,

@@ -90,7 +90,7 @@ export default function Masthead() {
               <img src={pageSrc(f.page)} alt="" loading="eager" />
             </a>
           ))}
-          <span className="fan-tag">Cahier 1</span>
+          <span className="fan-tag">{CAHIERS > 1 ? `${CAHIERS} cahiers` : 'Cahier 1'}</span>
           <figure className="mast-photo">
             <div className="tirage">
               <img src="teta/soiree.jpg" alt="Teta Hend, souriante, un verre à la main" />

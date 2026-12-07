@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import Masthead from './Masthead'
 import Toolbar from './Toolbar'
 import RecipeCard, { RecipeRow } from './RecipeCard'
-import { CATEGORIES, RECIPES, PEOPLE, cleanCredit, catLabel } from '../lib/data'
+import { CATEGORIES, RECIPES, PEOPLE, SOURCES, cleanCredit, catLabel, deNom, publication } from '../lib/data'
 import { search } from '../lib/search'
 import { setHomeParams, useFavorites, useReveal, go } from '../lib/hooks'
 
@@ -18,7 +18,7 @@ export default function Home({ params, onGlossary }) {
   const list = useMemo(() => {
     let l = search(RECIPES, q)
     if (cat) l = l.filter((r) => r.category === cat)
-    if (de) l = l.filter((r) => cleanCredit(r.credit) === de)
+    if (de) l = l.filter((r) => { const c = cleanCredit(r.credit); return c === de || (publication(c) && publication(c) === publication(de)) })
     if (fav) l = l.filter((r) => favs.has(r.id))
     return l
   }, [q, cat, de, fav, favs])
@@ -63,6 +63,17 @@ export default function Home({ params, onGlossary }) {
                 </li>
               ))}
             </ul>
+            {SOURCES.length > 0 && (
+              <p className="people-sources">
+                Et quelques recettes découpées dans{' '}
+                {SOURCES.map((s, i) => (
+                  <span key={s}>
+                    {i > 0 && (i === SOURCES.length - 1 ? ' et ' : ', ')}
+                    <button type="button" className="btn-texte" onClick={() => change({ de: s })}><cite>{s}</cite></button>
+                  </span>
+                ))}.
+              </p>
+            )}
           </section>
         )}
 
@@ -79,7 +90,7 @@ export default function Home({ params, onGlossary }) {
               <h2>
                 {list.length} {list.length > 1 ? 'recettes' : 'recette'}
                 {cat && <> · {catLabel(cat)}</>}
-                {de && <> · de {de}</>}
+                {de && <> · {deNom(de)}</>}
                 {fav && <> · mes favoris</>}
                 {q && <> pour « {q} »</>}
               </h2>

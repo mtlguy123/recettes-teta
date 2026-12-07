@@ -1,7 +1,7 @@
 import Hand from './Hand'
 import Heart from './Heart'
 import Transcript from './Transcript'
-import { cleanCredit, tiltOf, pageShort } from '../lib/data'
+import { cleanCredit, deNom, tiltOf, pageShort } from '../lib/data'
 
 // Le lien couvre toute la fiche (::after) ; le cœur est un bouton à côté, pas dedans.
 export default function RecipeCard({ r, index = 0 }) {
@@ -30,7 +30,7 @@ export default function RecipeCard({ r, index = 0 }) {
         <a href={`#/recette/${r.id}`} className="carte-lien"><Transcript text={r.title} /></a>
       </h3>
       {/* deux lignes de hauteur fixe : les titres restent alignés d'une fiche à l'autre */}
-      <p className="carte-meta">{credit ? <span className="carte-de">de {credit}</span> : null}</p>
+      <p className="carte-meta">{credit ? <span className="carte-de">{deNom(credit)}</span> : null}</p>
       <p className="carte-flag-ligne">
         <span>{pageShort(r.pages[0])}</span>
         {r.method.length === 0 && !r.fragment ? <span className="carte-flag">{r.groups.length ? 'ingrédients seuls' : 'titre seul'}</span> : null}
@@ -47,7 +47,7 @@ export function RecipeRow({ r }) {
     <li className="ligne-recette">
       <a href={`#/recette/${r.id}`} className="ligne-lien">
         <span className="ligne-titre"><Transcript text={r.title} /></span>
-        {credit && <span className="carte-de">de {credit}</span>}
+        {credit && <span className="carte-de">{deNom(credit)}</span>}
       </a>
       <span className="ligne-meta">
         {r.method.length === 0 && !r.fragment && <span className="carte-flag">{r.groups.length ? 'ingrédients seuls' : 'titre seul'}</span>}

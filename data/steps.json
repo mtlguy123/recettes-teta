@@ -346,23 +346,1103 @@
    }
   ]
  },
- "suite-d-une-recette-debut-manquant": {
+ "kugelhopf": {
   "steps": [
    {
-    "text": "… beurré, puis recouvrez [?] la pâte à moitié de la hauteur."
-   },
-   {
-    "text": "Laissez lever jusqu'au bord."
-   },
-   {
-    "text": "Faites cuire une heure à four moyen.",
+    "text": "Mélangez 125 g. de farine avec la levure et le lait tiède.",
     "sub": [
-     "Laissez refroidir avant de démouler."
+     "Laissez lever dans une pièce chauffée."
     ]
    },
    {
-    "text": "Saupoudrez de sucre glace."
+    "text": "Ajoutez ensuite le reste de la farine, les œufs, le beurre et le sel.",
+    "sub": [
+     "Mélangez jusqu'à ce que la pâte se détache des mains et des bords de la terrine.",
+     "Ajoutez le sucre et mélangez à nouveau."
+    ]
+   },
+   {
+    "text": "Mettez les raisins secs et les amandes mondées et effilées dans le fond du moule beurré, puis recouvrez [?] la pâte à moitié de la hauteur.",
+    "sub": [
+     "Laissez lever jusqu'au bord."
+    ]
+   },
+   {
+    "text": "Faites cuire une heure à four moyen."
+   },
+   {
+    "text": "Laissez refroidir avant de démouler.",
+    "sub": [
+     "Saupoudrez de sucre glace."
+    ]
    }
+  ]
+ },
+ "mousse-au-chocolat": {
+  "steps": [
+   {
+    "text": "Mettez dans une petite casserole le chocolat coupé en morceaux, chauffez-la dans le bain-marie.",
+    "sub": [
+     "Lorsque vous obtenez une crème épaisse, ajoutez 75 grs de beurre émietté et le sucre.",
+     "Tournez bien.",
+     "Lorsque le mélange est bien homogène, retirez du bain-marie, laissez tiédir."
+    ]
+   },
+   {
+    "text": "Cassez les quatre œufs un par un en séparant les jaunes des blancs.",
+    "sub": [
+     "Ajoutez les jaunes au choc. en tournant vivement entre chaque [?] jaune."
+    ]
+   },
+   {
+    "text": "Battez les blancs en neige ferme."
+   },
+   {
+    "text": "Versez le mélange choc.-beurre-jaune dans une terrine.",
+    "sub": [
+     "Lorsqu'il est froid, ajoutez les blancs petit à petit en soulevant la masse avec une spatule."
+    ]
+   },
+   {
+    "text": "Transvasez dans un compotier et faites réfrigérer deux heures."
+   }
+  ],
+  "corrections": [
+   [
+    "bain Marie",
+    "bain-marie"
+   ],
+   [
+    "quatres",
+    "quatre"
+   ],
+   [
+    "faites réfrigerez",
+    "faites réfrigérer"
+   ]
+  ]
+ },
+ "gateau-breton": {
+  "steps": [
+   {
+    "text": "Mettez un œuf entier et 5 jaunes dans une terrine.",
+    "sub": [
+     "Battez bien avec une fourchette."
+    ]
+   },
+   {
+    "text": "Ajoutez la farine, le sucre, le sel, le beurre amolli et le rhum.",
+    "sub": [
+     "Pétrissez avec les doigts sans ajouter de liquide jusqu'à ce que le mélange se décolle de la terrine."
+    ]
+   },
+   {
+    "text": "Beurrez une tourtière à bord assez haut.",
+    "sub": [
+     "Remplissez-la avec la pâte."
+    ]
+   },
+   {
+    "text": "Trempez un pinceau dans du lait, badigeonnez le dessus de la pâte.",
+    "sub": [
+     "Rayez [?] la surface en zigzags avec une fourchette."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "un tourtière",
+    "une tourtière"
+   ],
+   [
+    "zagzags",
+    "zigzags"
+   ]
+  ]
+ },
+ "les-tuiles": {
+  "steps": [
+   {
+    "text": "Faites une pâte lisse avec crème, sucre, farine, rhum."
+   },
+   {
+    "text": "Graissez une tôle à four."
+   },
+   {
+    "text": "Déposez la pâte sur la tôle en faisant avec une cuillère à café de petits tas très espacés.",
+    "sub": [
+     "Égrenez quelques amandes sur chacun."
+    ]
+   },
+   {
+    "text": "Four moyen, 4 à 5 minutes."
+   }
+  ],
+  "corrections": [
+   [
+    "Egrenez",
+    "Égrenez"
+   ]
+  ]
+ },
+ "biscuit-au-beurre-robert": {
+  "steps": [
+   {
+    "text": "Mélanger soigneusement."
+   },
+   {
+    "text": "Y ajouter."
+   },
+   {
+    "text": "Refroidir la pâte."
+   },
+   {
+    "text": "Four chaud de 5 à 7 min."
+   }
+  ]
+ },
+ "spritz": {
+  "steps": [
+   {
+    "text": "Bien travailler les ingrédients ci-dessus.",
+    "sub": [
+     "Puis y ajouter 2 tasses ½ de farine."
+    ]
+   }
+  ]
+ },
+ "souffle-au-nescafe": {
+  "steps": [
+   {
+    "text": "Faites bouillir le lait."
+   },
+   {
+    "text": "Pendant ce temps, faites fondre le beurre dans une casserole.",
+    "sub": [
+     "Ajoutez la farine et remuez sur feu doux jusqu'à ce que le mélange devienne mousseux.",
+     "Ajoutez en mélangeant le lait parfumé au Nescafé."
+    ]
+   },
+   {
+    "text": "Mettez le sucre, puis les jaunes d'œufs un à un et enfin terminez les blancs battus en neige ferme."
+   }
+  ],
+  "corrections": [
+   [
+    "devient",
+    "devienne"
+   ]
+  ]
+ },
+ "bananes-au-riz": {
+  "steps": [
+   {
+    "text": "Lavez le riz, plongez-le ensuite 2 minutes dans une grande quantité d'eau bouillante.",
+    "sub": [
+     "Puis terminer sa cuisson dans le lait bouillant et vanillé, casserole couverte."
+    ]
+   },
+   {
+    "text": "Pendant la cuisson du riz, caramélisez un moule avec 50 grs de sucre imbibé d'eau.",
+    "sub": [
+     "Le caramel doit recouvrir le fond et les bords du moule.",
+     "Laisser refroidir le caramel, puis garnir tout l'intérieur du moule avec des rondelles de deux bananes."
+    ]
+   },
+   {
+    "text": "Coupez les autres bananes en petits morceaux."
+   },
+   {
+    "text": "Quand le riz est cuit, le ajouter le sucre, le beurre, puis les œufs battus en omelette et enfin les petits morceaux de bananes.",
+    "sub": [
+     "Parfumer avec le rhum.",
+     "Faire ce mélange très délicatement."
+    ]
+   },
+   {
+    "text": "Verser le riz dans le moule et mettre à four chaud pendant ½ heure.",
+    "sub": [
+     "Laisser refroidir avant de démouler."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "Quant",
+    "Quand"
+   ],
+   [
+    "les petit morceaux",
+    "les petits morceaux"
+   ],
+   [
+    "melange",
+    "mélange"
+   ],
+   [
+    "demouler",
+    "démouler"
+   ]
+  ]
+ },
+ "omelette-mousseline": {
+  "steps": [
+   {
+    "text": "Séparer les jaunes d'œuf des blancs.",
+    "sub": [
+     "Verser le sucre en pluie sur les jaunes et travailler le mélange pr le rendre mousseux.",
+     "Ajouter ensuite le lait et la farine, parfumer à la vanille."
+    ]
+   },
+   {
+    "text": "Battre les blancs en neige ferme et les incorporer au mélange."
+   },
+   {
+    "text": "Faire fondre le beurre dans une grande poêle à frire & lorsque le beurre est couleur noisette, verser la pâte et modérer le feu."
+   },
+   {
+    "text": "Saupoudrer de sucre glace et, avec un tisonnier rougi à la flamme, dessiner des croisillons caramélisés."
+   }
+  ],
+  "corrections": [
+   [
+    "moderer",
+    "modérer"
+   ],
+   [
+    "caramelisés",
+    "caramélisés"
+   ]
+  ]
+ },
+ "buche-de-noel": {
+  "steps": [
+   {
+    "text": "Dans une terrine, mélangez 4 jaunes d'œufs et 15 grs sucre.",
+    "sub": [
+     "Ajoutez la poudre de vanille, puis la farine.",
+     "Travaillez à la cuillère de bois."
+    ]
+   },
+   {
+    "text": "Dans un grand bol, battez les 4 blancs en neige ferme avec la pincée de sel.",
+    "sub": [
+     "Incorporez-en la moitié au mélange jaunes d'œuf-farine, remuez.",
+     "Incorporez le reste avec précaution en soulevant la pâte plutôt qu'en la remuant (comme un soufflé)."
+    ]
+   },
+   {
+    "text": "Beurrez une plaque à four rectangulaire."
+   },
+   {
+    "text": "Mettez à four chaud une dizaine de minutes.",
+    "sub": [
+     "La pâte doit être légèrement dorée."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "soufflet",
+    "soufflé"
+   ],
+   [
+    "Beurré",
+    "Beurrez"
+   ],
+   [
+    "dizaine de minute",
+    "dizaine de minutes"
+   ]
+  ]
+ },
+ "decoration-de-la-buche": {
+  "steps": [
+   {
+    "text": "Battez en neige ferme trois blancs d'œufs.",
+    "sub": [
+     "Ajoutez peu à peu 150 grs de sucre en poudre [?] cuillerée à la fois en continuant à battre."
+    ]
+   },
+   {
+    "text": "Mettez environ le quart de ce mélange dans une poche munie de dents [?].",
+    "sub": [
+     "Enrobez la bûche avec le reste, puis ajoutez quelques décorations avec la poche à douille."
+    ]
+   },
+   {
+    "text": "Mettez à four moyen une dizaine de minutes, puis 5 minutes à four doux.",
+    "sub": [
+     "La bûche doit être légèrement dorée et sèche au toucher.",
+     "Si elle était dorée sans être sèche, éteignez le four et laissez sécher la bûche dedans."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "au touchez",
+    "au toucher"
+   ]
+  ]
+ },
+ "pain-d-epices": {
+  "steps": [
+   {
+    "text": "Dans une terrine, mélangez l'anis et la farine."
+   },
+   {
+    "text": "Dans une autre terrine, mettez le miel, le sucre et délayez avec une tasse d'eau bouillante dans laquelle vous aurez fait dissoudre le bicarbonate.",
+    "sub": [
+     "Remuez bien et mélangez à la farine anisée."
+    ]
+   },
+   {
+    "text": "Beurrez un moule à cake, tapissez-le avec du papier sulfurisé."
+   },
+   {
+    "text": "Versez la composition et faites cuire au four."
+   }
+  ],
+  "corrections": [
+   [
+    "delayez",
+    "délayez"
+   ]
+  ]
+ },
+ "baba-au-rhum": {
+  "steps": [
+   {
+    "text": "Four modéré de 30 à 45 min."
+   }
+  ]
+ },
+ "savarin-montmorency": {
+  "steps": [
+   {
+    "text": "Délayez 200 gr. de levure de boulanger avec 2 cuillerées à soupe de lait tiède, ajoutez le ⅓ de 200 gr. de farine pour former une pâte pas trop molle.",
+    "sub": [
+     "Recouvrez et laissez lever dans un endroit tiède."
+    ]
+   },
+   {
+    "text": "Ajoutez 3 œufs, 100 gr. de beurre ramolli, le reste de la farine, une pincée de sel et 75 grs de sucre en poudre.",
+    "sub": [
+     "Travaillez la pâte en la soulevant pendant 15 minutes.",
+     "Elle est à point lorsqu'elle se détache des mains."
+    ]
+   },
+   {
+    "text": "La pâte ne doit remplir que la moitié du moule.",
+    "sub": [
+     "Laissez encore lever dans le moule pendant 45 minutes et mettez à cuire à feu moyen 45 m."
+    ]
+   },
+   {
+    "text": "Préparez un sirop avec 250 gr. de sucre en poudre, un verre d'eau et 1 verre de cognac blond."
+   },
+   {
+    "text": "Quand le gâteau est cuit, sortez-le du four, laissez reposer 15 minutes, puis imbibez-le peu à peu du sirop tiède."
+   },
+   {
+    "text": "Égouttez une boîte de cerises au sirop en conservant celui-ci, auquel vous ajoutez 150 grs de gelée de groseille et ½ verre de cognac.",
+    "sub": [
+     "Mettez sur feu doux pour faire fondre la gelée.",
+     "Laissez refroidir."
+    ]
+   },
+   {
+    "text": "Garnissez le dessus du gâteau avec les cerises, nappez du sirop ou, si vous préférez, servez-le à côté."
+   }
+  ],
+  "corrections": [
+   [
+    "Delayez",
+    "Délayez"
+   ],
+   [
+    "boîte de cerise",
+    "boîte de cerises"
+   ],
+   [
+    "la gelé",
+    "la gelée"
+   ]
+  ]
+ },
+ "beignets-soufflets": {
+  "steps": [
+   {
+    "text": "Séparez les blancs et les jaunes de 3 œufs.",
+    "sub": [
+     "Mettez-les dans 2 gros bols différents."
+    ]
+   },
+   {
+    "text": "Ajoutez dans le bol aux jaunes 2 tasses de farine, ⅓ de tasse d'eau tiède, 2 cuil. à soupe de rhum et 1 pincée de sel.",
+    "sub": [
+     "Battez avec la main jusqu'à ce que la pâte se détache du bol."
+    ]
+   },
+   {
+    "text": "Battez les blancs d'œufs en neige très ferme.",
+    "sub": [
+     "Versez-les sur la pâte sans mélanger.",
+     "Laissez reposer 2 heures."
+    ]
+   },
+   {
+    "text": "Posez une grande poêle sur feu doux, versez-y deux tasses d'huile."
+   },
+   {
+    "text": "Mélangez le contenu du bol avec la cuillère en bois."
+   },
+   {
+    "text": "Quand l'huile est chaude, prenez une cuil. à soupe de pâte, poussez-la dans l'huile avec le doigt.",
+    "sub": [
+     "Laissez souffler une minute de chaque côté et enlevez."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "d'huiles",
+    "d'huile"
+   ]
+  ]
+ },
+ "crevettes-au-four-cardinal": {
+  "steps": [
+   {
+    "text": "2 Kgs de crevettes à faire bouillir."
+   },
+   {
+    "text": "Faire une béchamel : beurre, farine, 2 Kgs de lait.",
+    "sub": [
+     "La sauce doit être un peu épaisse."
+    ]
+   },
+   {
+    "text": "Enlever du feu, ajouter :",
+    "sub": [
+     "une demi-bouteille de Ketchups [?],",
+     "1 verre de vin blanc,",
+     "2 cuillerées à café de cognac,",
+     "beaucoup de Tabasco de façon à ce que la sauce soit très piquante,",
+     "et à la dernière minute 1 once ½ de crème fraîche."
+    ]
+   },
+   {
+    "text": "Mettre dans le pyrex les crevettes et des champignons et ajouter la sauce, et recouvrir de beaucoup de fromage.",
+    "sub": [
+     "Et mettre dans le four une dizaine de minutes."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "dizaine de minute",
+    "dizaine de minutes"
+   ]
+  ]
+ },
+ "gateau-au-chocolat-2": {
+  "steps": [
+   {
+    "text": "Couper le choc. en morceaux, les faire fondre très doucement."
+   },
+   {
+    "text": "Dans un plat, battre les jaunes d'œufs et le sucre, ajouter farine, beurre, chocolat fondu.",
+    "sub": [
+     "Bien mélanger et battre les blancs en neige ferme."
+    ]
+   },
+   {
+    "text": "Verser dans un moule à charlotte beurré et cuire à four moyen 30 minutes."
+   },
+   {
+    "text": "Délayer le sucre glace et l'essence de café avec un peu d'eau et recouvrir le gâteau."
+   }
+  ]
+ },
+ "biscuits-a-l-anis": {
+  "steps": [
+   {
+    "text": "Battre les œufs et le sucre ensemble pendant 15 minutes.",
+    "sub": [
+     "Ajouter la farine et le B. P., mélanger juste ce qu'il faut et ajouter l'anis."
+    ]
+   },
+   {
+    "text": "Le mettre dans un four chaud 20 minutes, puis l'enlever du four, le mettre sur une planche."
+   },
+   {
+    "text": "Une fois refroidi, couper et remettre au four doux pendant 20 minutes."
+   }
+  ],
+  "corrections": [
+   [
+    "15 minute",
+    "15 minutes"
+   ]
+  ]
+ },
+ "buche-de-noel-2": {
+  "steps": [
+   {
+    "text": "Pâte : travaillez avec un grand fouet 8 œufs entiers et 250 gr. de sucre dans un cul de poule en cuivre à feu modéré ou dans un grand saladier au bain-marie.",
+    "sub": [
+     "Dès que le mélange est mousseux, retirez-le du feu et continuez à le battre jusqu'à ce que la pâte fasse bien le ruban."
+    ]
+   },
+   {
+    "text": "Tamisez ensemble la farine et la poudre d'amande.",
+    "sub": [
+     "Versez-les peu à peu dans les œufs en remuant toujours dans le même sens."
+    ]
+   },
+   {
+    "text": "Versez la pâte sur la plaque à génoise beurrée.",
+    "sub": [
+     "Mettez à four doux 20 mn. environ.",
+     "Terminez la cuisson à four éteint 10 mn. [?]",
+     "Démoulez chaud sur une grille."
+    ]
+   },
+   {
+    "text": "La crème au beurre : faites cuire 450 grs de sucre juste recouvert d'eau, jusqu'à ce que les gouttes en tombant d'une fourchette laissent un fil."
+   },
+   {
+    "text": "Fouettez 6 jaunes d'œufs en ajoutant le sirop bouillant petit à petit.",
+    "sub": [
+     "Travaillez énergiquement jusqu'au ruban."
+    ]
+   },
+   {
+    "text": "Battez le beurre en pommade, ajoutez-lui le mélange œufs-sucre et le sucre vanillé."
+   },
+   {
+    "text": "Prélevez une tasse de ce mélange pr garnir les extrémités et les nœuds de la bûche, puis ajoutez au reste le cacao en poudre."
+   }
+  ],
+  "corrections": [
+   [
+    "a feu modéré",
+    "à feu modéré"
+   ],
+   [
+    "genoise",
+    "génoise"
+   ],
+   [
+    "Demoulez",
+    "Démoulez"
+   ]
+  ]
+ },
+ "marjolaine": {
+  "steps": [
+   {
+    "text": "On bat les œufs blancs en neige, puis on les amalgame au sucre et aux amandes et musc.",
+    "sub": [
+     "Mélanger très doucement et mettre le tout dans un moule rond et de 2 cm de profondeur,",
+     "et le passer au four presque froid pendant 1 h. ½."
+    ]
+   },
+   {
+    "text": "Pour un grand dîner, on fait 3 fois ce mélange pour avoir 3 étages de gâteau qu'on lie avec la crème suivante :"
+   },
+   {
+    "text": "On fait bouillir le sucre avec ½ verre d'eau jusqu'à durcissement.",
+    "sub": [
+     "On ajoute les œufs bien battus et on laisse refroidir.",
+     "Puis on mélange le beurre et le Nescafé."
+    ]
+   },
+   {
+    "text": "On décore l'intérieur et l'extérieur de ce gâteau avec cette crème et des amandes pilées."
+   }
+  ]
+ },
+ "roti-en-croute": {
+  "steps": [
+   {
+    "text": "On fait cuire un filet de 3 Kg. comme un rôti ordinaire avec du sel, du poivre, du joz tibe.",
+    "sub": [
+     "Puis un peu de beurre, et on le met au four pendant ½ heure."
+    ]
+   },
+   {
+    "text": "On l'enlève du four et, après qu'il ait refroidi, on le coupe comme un rôti."
+   },
+   {
+    "text": "Puis on prend une pâte feuilletée d'une épaisseur de ½ cm. et on met le rôti coupé au milieu de la pâte.",
+    "sub": [
+     "Et après l'avoir enrobé de sauce béchamel et de fromage râpé, on l'enroule dans la pâte."
+    ]
+   },
+   {
+    "text": "On met tout l'appareil dans le four durant trente minutes après avoir peint la pâte de jaune d'œufs."
+   },
+   {
+    "text": "On le garnit de légumes et pommes de terre."
+   }
+  ],
+  "corrections": [
+   [
+    "la pâtes",
+    "la pâte"
+   ]
+  ]
+ },
+ "gateau-aux-noisettes": {
+  "steps": [
+   {
+    "text": "Griller les noisettes au four.",
+    "sub": [
+     "Conserver une petite poignée pr la décoration et passer le reste à la moulinette."
+    ]
+   },
+   {
+    "text": "Travailler les jaunes d'œufs avec la poudre de noisettes, ajouter :",
+    "sub": [
+     "une pincée de sel,",
+     "l'huile peu à peu,",
+     "le miel,",
+     "le cacao et la farine,",
+     "peut-être quelques cuil. de lait si le mélange est trop épais."
+    ]
+   },
+   {
+    "text": "Ajoutez les blancs d'œufs en neige ferme."
+   },
+   {
+    "text": "Verser dans un moule huilé.",
+    "sub": [
+     "Décorer de noisettes entières."
+    ]
+   },
+   {
+    "text": "Faire cuire 25 m. à four doux en recouvrant d'un papier huilé vers la fin de la cuisson."
+   },
+   {
+    "text": "Servir avec une crème instantanée au chocolat et à la noisette."
+   }
+  ]
+ },
+ "barazeks": {
+  "steps": [
+   {
+    "text": "Bouillir le miel et l'eau.",
+    "sub": [
+     "Jeter le sésame (1 once)."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "les sésame",
+    "le sésame"
+   ]
+  ]
+ },
+ "gateaux-au-miel-et-aux-noisettes": {
+  "steps": [
+   {
+    "text": "Mélangez le miel et le jaune d'œufs."
+   },
+   {
+    "text": "Ajoutez peu à peu, en travaillant, la farine et les noisettes."
+   },
+   {
+    "text": "Incorporez délicatement les blancs d'œufs battus en neige ferme."
+   },
+   {
+    "text": "Versez la composition dans un moule beurré et faites cuire une demi-heure."
+   }
+  ],
+  "corrections": [
+   [
+    "Melangez",
+    "Mélangez"
+   ],
+   [
+    "delicatement",
+    "délicatement"
+   ],
+   [
+    "demi heure",
+    "demi-heure"
+   ]
+  ]
+ },
+ "tarte-aux-amandes": {
+  "steps": [
+   {
+    "text": "Mélanger le beurre avec la farine.",
+    "sub": [
+     "Ajouter le sucre, les œufs et les amandes.",
+     "Laisser la pâte au frigo ½ heure."
+    ]
+   },
+   {
+    "text": "Travailler 5 blancs d'œufs en neige, ajouter :",
+    "sub": [
+     "180 grs sucre,",
+     "200 grs d'amandes pilées",
+     "et 90 grs de chocolat râpé."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "chocolat rapées",
+    "chocolat râpé"
+   ]
+  ]
+ },
+ "souffle-au-fromage": {
+  "steps": [
+   {
+    "text": "Faire une béchamel épaisse avec le beurre, la farine et le lait.",
+    "sub": [
+     "Hors du feu, incorporer un à un les jaunes d'œufs, puis presque tout le râpé.",
+     "Assaisonner."
+    ]
+   },
+   {
+    "text": "Monter les blancs en neige ferme.",
+    "sub": [
+     "Les ajouter au mélange petit à petit."
+    ]
+   },
+   {
+    "text": "Beurrer un moule à soufflé, y verser la préparation.",
+    "sub": [
+     "Saupoudrer le dessus avec le reste du râpé."
+    ]
+   },
+   {
+    "text": "Mettre au four préalablement chauffé.",
+    "sub": [
+     "Faire cuire 20 à 25 minutes à four moyen, puis chaud."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "epaisse",
+    "épaisse"
+   ],
+   [
+    "rapé",
+    "râpé"
+   ]
+  ]
+ },
+ "maamoul": {
+  "steps": [
+   {
+    "text": "يخمر لثاني العجين [?]."
+   }
+  ]
+ },
+ "biscuit-daad": {
+  "steps": [
+   {
+    "text": "Battre 4 œufs entiers, ajouter 1 tasse ½ Mazolla.",
+    "sub": [
+     "Zeste vanille."
+    ]
+   },
+   {
+    "text": "Ajouter :",
+    "sub": [
+     "1 tasse ½ sucre,",
+     "4 tasses de farine,",
+     "B. P. 4 p. cuillérées."
+    ]
+   }
+  ]
+ },
+ "gateau-yvette-sursok": {
+  "steps": [
+   {
+    "text": "Mélangez les jaunes d'œufs avec le sucre, ajoutez la farine, le choc., bien travaillez."
+   },
+   {
+    "text": "Battre les blancs avec 1 pincée de sel en neige et les ajouter au mélange."
+   },
+   {
+    "text": "350° four, 45 minutes."
+   }
+  ]
+ },
+ "brownies": {
+  "steps": [
+   {
+    "text": "Mélanger beurre + sucre."
+   },
+   {
+    "text": "Mettre dessus œufs + sel + vanille.",
+    "sub": [
+     "Bien mélanger."
+    ]
+   },
+   {
+    "text": "Farine + cacao + B. P. + amandes ou noix."
+   },
+   {
+    "text": "Beurrer le plateau."
+   },
+   {
+    "text": "Pâte épaisse.",
+    "sub": [
+     "Étaler sur 2 cm."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "melanger",
+    "mélanger"
+   ],
+   [
+    "au noix",
+    "ou noix"
+   ],
+   [
+    "Etaler",
+    "Étaler"
+   ]
+  ]
+ },
+ "biscuit-a-l-arack": {
+  "steps": [
+   {
+    "text": "Bien mélanger le tout."
+   },
+   {
+    "text": "Ajouter ¼ cuil. B. P."
+   },
+   {
+    "text": "Diluer la pâte avec eau ½ tasse à thé [?].",
+    "sub": [
+     "Pas trop molle."
+    ]
+   }
+  ]
+ },
+ "poulets-aux-mais": {
+  "steps": [
+   {
+    "text": "Faire bouillir les poulets et les désosser."
+   },
+   {
+    "text": "Faire frire la farine avec le beurre.",
+    "sub": [
+     "Ramollir avec la sauce des poulets, aussi épaisse que la purée.",
+     "Sel, poivre.",
+     "Ajouter 1 boîte de crème de maïs, tourner [?] 2 fois.",
+     "Éteindre le feu."
+    ]
+   },
+   {
+    "text": "Une fois refroidi, ajouter 2 boîtes de crème Nestlé."
+   },
+   {
+    "text": "1 couche de maïs, 1 couche de poulet, 1 couche de sauce blanche.",
+    "sub": [
+     "Recommencer."
+    ]
+   },
+   {
+    "text": "Gruyère à volonté au milieu et à la surface."
+   }
+  ],
+  "corrections": [
+   [
+    "desosser",
+    "désosser"
+   ],
+   [
+    "boite",
+    "boîte"
+   ],
+   [
+    "Eteindre",
+    "Éteindre"
+   ],
+   [
+    "boites",
+    "boîtes"
+   ]
+  ]
+ },
+ "charlotte-a-l-oranges": {
+  "steps": [
+   {
+    "text": "Mélangez la crème et le lait, qui doivent être froids ; les ustensiles doivent être froids aussi."
+   },
+   {
+    "text": "Tremper légèrement les biscuits dans le jus d'orange composé d'1 verre de jus d'orange + 1 cuillerée de sucre + 1 cuil. de cognac."
+   },
+   {
+    "text": "Tapisser de biscuit le fond du moule et autour du moule.",
+    "sub": [
+     "Mettre la crème.",
+     "Recouvrir entièrement de biscuits."
+    ]
+   },
+   {
+    "text": "Croquants : 1 tasse à thé sucre + 1 tasse d'amandes bouillies et épluchées et frites légèrement au beurre."
+   },
+   {
+    "text": "Mettre sur le feu ½ tasse d'eau + sucre + amandes.",
+    "sub": [
+     "Remuer toujours avec une cuillère en bois.",
+     "Laisser refroidir sur un marbre huilé."
+    ]
+   },
+   {
+    "text": "Recouvrir les biscuits.",
+    "sub": [
+     "Les amandes doivent être pilées."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "amendes",
+    "amandes"
+   ],
+   [
+    "êtres",
+    "être"
+   ]
+  ]
+ },
+ "creme-renversee-2": {
+  "steps": [
+   {
+    "text": "Faire bouillir le lait.",
+    "sub": [
+     "Laisser refroidir."
+    ]
+   },
+   {
+    "text": "3 verres sucre + 7 œufs, bien battre.",
+    "sub": [
+     "Ajouter le lait petit à petit.",
+     "1 tasse rhum.",
+     "Zeste vanille."
+    ]
+   }
+  ]
+ },
+ "filet-stroganof": {
+  "steps": [
+   {
+    "text": "Prendre 1 queue de filet.",
+    "sub": [
+     "Enlever les nerfs, la couper en bandes, les émincer en fines lamelles."
+    ]
+   },
+   {
+    "text": "Mettre cette viande dans une sauteuse contenant du beurre brûlant ou du crisco + un peu d'huile.",
+    "sub": [
+     "La faire saisir."
+    ]
+   },
+   {
+    "text": "Verser 1 grande cuillerée de muscade râpée.",
+    "sub": [
+     "Saler, poivrer.",
+     "Arroser d'1 jus de citron + tomate + une cuill. de farine.",
+     "Faire un bouillon consistant."
+    ]
+   },
+   {
+    "text": "Avant de servir, ajouter 1 once de crème fraîche, quelques gouttes de A1 sauce [?] à volonté."
+   }
+  ]
+ },
+ "patee-de-foie-gras": {
+  "steps": [
+   {
+    "text": "Couper les foies en dés, les faire bouillir.",
+    "sub": [
+     "Les hacher dans le moulinex.",
+     "Les mélanger avec tous les autres ingrédients."
+    ]
+   },
+   {
+    "text": "Les mettre dans un moule, entourés de morceaux de lard.",
+    "sub": [
+     "Les mettre 1 heure au four dans un bain-marie."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "hâcher",
+    "hacher"
+   ],
+   [
+    "de lards",
+    "de lard"
+   ],
+   [
+    "dans bain Marie",
+    "dans un bain-marie"
+   ]
+  ]
+ },
+ "riz-au-poulet-au-curry": {
+  "steps": [
+   {
+    "text": "Bouillir 2 poulets."
+   },
+   {
+    "text": "Faire revenir au crisco 2 beaux oignons.",
+    "sub": [
+     "Quand ils sont dorés, ajouter 4 pommes découpées en carrés.",
+     "Quand elles fondent (بيبلوا), ajouter du bouillon (1/2 casserole)."
+    ]
+   },
+   {
+    "text": "Ailleurs, mélanger 4 cuillères de corn flour, 2 cuillères de curry.",
+    "sub": [
+     "Les diluer dans du bouillon froid et les incorporer à la casserole, avec un verre de lait.",
+     "Remuer sans arrêt jusqu'à ce que cela s'épaississe."
+    ]
+   }
+  ],
+  "corrections": [
+   [
+    "decoupées",
+    "découpées"
+   ],
+   [
+    "en Carré",
+    "en carrés"
+   ],
+   [
+    "cassérole",
+    "casserole"
+   ],
+   [
+    "Melanger",
+    "Mélanger"
+   ],
+   [
+    "cuilleres",
+    "cuillères"
+   ],
+   [
+    "s'epaissise",
+    "s'épaississe"
+   ]
   ]
  }
 }

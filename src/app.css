@@ -187,6 +187,9 @@ main:focus { outline: none; }
 }
 .tag-nom span { font: 600 .75rem var(--f-texte); color: var(--texte-doux); margin-left: var(--e1); vertical-align: super; }
 .people-toggle { display: none; }
+.people-sources { margin: var(--e4) 0 0; font-size: .92rem; color: var(--texte-doux); }
+.people-sources .btn-texte { min-height: 32px; padding: 0 2px; }
+.people-sources cite { font-style: italic; }
 .tag-nom:hover { transform: rotate(-3deg) translateY(-2px); color: var(--grenade); border-color: var(--grenade); }
 
 .rayon { margin-bottom: var(--e8); }
@@ -457,7 +460,7 @@ main:focus { outline: none; }
   .people { padding: var(--e4); margin-bottom: var(--e6); }
   .people-h { margin-bottom: var(--e2); }
   .people-toggle { display: inline-flex; align-items: center; gap: var(--e2); min-height: 44px; padding: 0; border: 0; background: none; font-weight: 600; color: var(--encre); text-decoration: underline; text-underline-offset: 4px; }
-  .people:not(.ouvert) ul { display: none; }
+  .people:not(.ouvert) ul, .people:not(.ouvert) .people-sources { display: none; }
   .people.ouvert .people-toggle { margin-bottom: var(--e2); }
   .ligne-recette { grid-template-columns: minmax(0, 1fr) 44px; gap: 0 var(--e2); padding: var(--e1) 0 var(--e1) var(--e1); }
   .ligne-meta { grid-column: 1; grid-row: 2; padding-bottom: var(--e2); }

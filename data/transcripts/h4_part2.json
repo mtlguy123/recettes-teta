@@ -1,0 +1,185 @@
+[
+  {
+    "title": "Poulets aux maïs",
+    "pages": ["h4_p10"],
+    "region": {"page": "h4_p10", "top": 0.09, "bottom": 0.94},
+    "title_band": {"top": 0.09, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["4 poulets", "3 boites de maïs 1 Kg.", "1 boite crème de maïs", "2 boites de crème Nestlé ou Plumrose", "sel - poivre."]},
+      {"name": "Sauce blanche", "items": ["7 grandes cuillerées de farine."]}
+    ],
+    "method": [
+      "Faire bouillir les poulets et les desosser.",
+      "Faire frire la farine avec le beurre. Ramollir avec la sauce des poulets aussi épaisse que la purée. sel. poivre. Ajouter 1 boite de crème de maïs - tourner [?] 2 fois - Eteindre le feu.",
+      "Une fois refroidi, ajouter 2 boites de crème Nestlé.",
+      "1 couche de maïs - 1 couche de poulet - 1 couche de sauce blanche",
+      "Recommencer. Gruyère à volonté au milieu et à la surface."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Gratin de poulet au maïs et béchamel",
+    "confidence": "high",
+    "transcriber_comments": "« Plumrose » : marque de crème en boîte (lecture probable). « tourner [?] 2 fois » : le mot en bout de ligne est coupé par le bord (« tourn… »), lecture probable. La quantité de beurre pour la sauce blanche n'est pas indiquée (rien n'a été ajouté). « Gruyère » est écrit sans accent visible, lu « Gruyère »."
+  },
+  {
+    "title": "Charlotte à l'oranges",
+    "pages": ["h4_p11"],
+    "region": {"page": "h4_p11", "top": 0.07, "bottom": 0.97},
+    "title_band": {"top": 0.07, "bottom": 0.11},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["½ Kg. biscuit à la cuillère", "½ {Kg} crème fraîche", "½ boite lait concentré sucré Nestlé"]}
+    ],
+    "method": [
+      "Mélangez la crème et le lait qui doivent être froids les ustensiles doivent être froids aussi.",
+      "Tremper légèrement les biscuits dans le jus d'orange composé d'1 verre de jus d'orange + 1 cuillerée de sucre + 1 cuil. de cognac.",
+      "Tapisser de biscuit le fond du moule et autour du moule. Mettre la crème Recouvrir entièrement de biscuits.",
+      "Croquants. 1 tasse à thé sucre + 1 tasse d'amandes bouillies et épluchées et frites légèrement au beurre.",
+      "Mettre sur le feu ½ tasse d'eau + sucre + amendes. Remuer toujours avec une cuillère en bois. Laisser refroidir sur un marbre huilé Recouvrir les biscuits. Les amandes doivent êtres pilées."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Charlotte à l'orange (aux biscuits à la cuillère, nappée de pralin)",
+    "confidence": "high",
+    "transcriber_comments": "Titre écrit « l'oranges » (avec un s final, semble-t-il). Ligne 2 : deux petits guillemets de répétition sous « Kg » → « ½ {Kg} crème fraîche ». Ligne 3 : après « ½ » il y a un petit signe griffonné (ressemble à un guillemet raturé ou un « x ») avant « boite » ; lu « ½ boite ». « Croquants » est souligné (sous-titre du pralin, ingrédients écrits dans le texte). « 1 cuillerée de sucre » : « sucre » est écrit tout petit au bord de la page. « amendes » et « êtres » sont écrits ainsi."
+  },
+  {
+    "title": "Crème renversée",
+    "pages": ["h4_p12"],
+    "region": {"page": "h4_p12", "top": 0.06, "bottom": 0.54},
+    "title_band": {"top": 0.06, "bottom": 0.11},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["3 Verres sucre", "1 gr. cuil. eau pour brûler"]},
+      {"name": null, "items": ["3 tasses lait Poudre", "11 tasses eau"]}
+    ],
+    "method": [
+      "Faire bouillir le lait Laisser refroidir. 3 Verres sucre + 7 œufs bien battre. Ajouter le lait petit à petit. 1 tasse Rhum. Zeste vanille."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème renversée / Crème caramel",
+    "confidence": "high",
+    "transcriber_comments": "Deux blocs d'ingrédients séparés par une ligne vide : les 3 premiers verres de sucre + l'eau servent au caramel (« pour brûler »), les 3 autres verres de sucre sont dans le texte. Le « V » de « Verres » ressemble à un « S » dans son écriture. Un trait horizontal sépare cette recette de la variante sans titre plus bas (transcrite à part)."
+  },
+  {
+    "title": null,
+    "pages": ["h4_p12"],
+    "region": {"page": "h4_p12", "top": 0.66, "bottom": 0.76},
+    "title_band": null,
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["8 œufs entiers", "4 Kgs lait", "8 grs cuil. sucre", "vanille zeste Rhum"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème renversée / Crème caramel",
+    "confidence": "medium",
+    "transcriber_comments": "Bloc sans titre sous la Crème renversée, après un trait de séparation : probablement une autre version de la crème renversée (pas de suite au verso). À vérifier : « 4 Kgs lait » — le chiffre ressemble à un 4 (comme le « 4 poulets » de la p. 10), mais 4 kg de lait pour 8 œufs paraît beaucoup ; pourrait être « 1 ». « grs cuil. » = grosses cuillerées."
+  },
+  {
+    "title": "Biscuit Souad",
+    "pages": ["h4_p13"],
+    "region": {"page": "h4_p13", "top": 0.07, "bottom": 0.40},
+    "title_band": {"top": 0.07, "bottom": 0.11},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 grand paquet Danish ½ Kg.", "2 Verres sucres", "2 œufs", "1 Kg. farine", "2 p. cuil Corn flower", "Vanille zeste citron orange cognac"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Biscuits sablés au beurre",
+    "confidence": "medium",
+    "transcriber_comments": "Titre lu « Biscuit Souad » (le S majuscule a la même forme que dans « Sauce blanche » p. 10) ; pourrait être « Fouad ». Probablement le nom de la personne qui a donné la recette. « Danish » = beurre danois en paquet (½ Kg). « 2 œufs » : le chiffre est un peu mal formé, lu 2. « p. cuil » = petites cuillères ; « Corn flower » écrit ainsi (= maïzena). Pas de méthode. Le bas de la page ne montre que l'écriture du verso par transparence."
+  },
+  {
+    "title": "Filet Stroganof",
+    "pages": ["h4_p14"],
+    "region": {"page": "h4_p14", "top": 0.10, "bottom": 0.73},
+    "title_band": {"top": 0.10, "bottom": 0.15},
+    "credit": null,
+    "groups": [],
+    "method": [
+      "Prendre 1 queue de filet - Enlever les nerfs la couper en bandes, les émincer en fines lamelles.",
+      "Mettre cette viande dans une sauteuse contenant du beurre brûlant ou du crisco + un peu d'huile. La faire saisir. Verser 1 grande cuillerée de muscade râpée. Saler poivrer - Arroser d'1 jus de citron + tomate + une cuill. de farine. Faire un bouillon consistant - Avant de servir ajouter 1 once de crème fraîche quelques gouttes de A1 sauce [?] à volonté-"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Bœuf Stroganoff",
+    "confidence": "medium",
+    "transcriber_comments": "À vérifier : « 1 grande cuillerée de muscade râpée » est bien écrit ainsi (« 1 grande » coupé en bout de ligne), quantité étonnante. « A1 sauce [?] » : lu comme la sauce A.1. (sauce à steak) ; l'écriture ressemble à « Al sauce ». « un peu d'huile » : écrit attaché, la fin « -ile » descend dans la marge. « queue de filet » : pourrait être « queues ». « d'1 jus de citron » = d'un jus de citron."
+  },
+  {
+    "title": "Patée de foie gras",
+    "pages": ["h4_p15"],
+    "region": {"page": "h4_p15", "top": 0.07, "bottom": 0.62},
+    "title_band": {"top": 0.07, "bottom": 0.12},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["½ Kg de foie de volaille", "½ {Kg} {de} {foie} de moutons", "1 boite de crème fraîche", "vinaigre - poivre - câpre - moutarde - cognac - mayonnaise"]}
+    ],
+    "method": [
+      "Couper les foies en dés les faire bouillir les hâcher dans le moulinex les mélanger avec tous les autres ingrédients les mettre dans un moule entourés de morceaux de lards. les mettre 1 heure au four dans bain Marie"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Pâté de foies de volaille",
+    "confidence": "high",
+    "transcriber_comments": "Ligne 2 : trois guillemets de répétition sous « Kg », « de », « foie ». Quantités de vinaigre, poivre, câpres, moutarde, cognac et mayonnaise non précisées. « moulinex » (hachoir) lu ainsi ; « bain Marie » pourrait être « bains Marie »."
+  },
+  {
+    "title": "Riz au Poulet au curry",
+    "pages": ["h4_p16"],
+    "region": {"page": "h4_p16", "top": 0.10, "bottom": 0.74},
+    "title_band": {"top": 0.12, "bottom": 0.19},
+    "credit": "Lodi [?]",
+    "groups": [],
+    "method": [
+      "Bouillir 2 Poulets",
+      "Faire revenir au crisco 2 beaux oignons; Quand ils sont dorés, Ajouter 4 Pommes decoupées en Carré. Quand elles fondent (بيبلوا), Ajouter du bouillon (1/2 cassérole)",
+      "Ailleurs, Melanger 4 cuilleres de corn flour, 2 cuilleres de curry, les diluer dans du bouillon froid et les incorporer à la cassérole, avec un verre de lait. Remuer sans arrêt jusqu'à ce que cela s'epaissise."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": "Mot arabe entre parenthèses : « بيبلوا » [?] ≈ « (elles) ramollissent / se flétrissent » — glose dialectale libanaise de « fondent ».",
+    "category": "sales",
+    "dish_name_common": "Poulet au curry et aux pommes, servi avec du riz",
+    "confidence": "medium",
+    "transcriber_comments": "Page d'une autre écriture (lettres détachées, presque en script). Nom en marge à gauche du titre, écrit en diagonale, très incertain : lu « Lodi » (pourrait être « Lali », « Laoli »…). Mot arabe entre parenthèses lu « بيبلوا » [?] ; pourrait être « بيدبلوا » (ils se flétrissent / ramollissent) — à faire vérifier par un arabophone. « cassérole » : l'accent au-dessus est peu clair. Un petit dessin/monogramme griffonné sous le texte (sans mot lisible). Le riz du titre n'apparaît pas dans le texte (rien n'a été ajouté)."
+  },
+  {
+    "title": "Meringues (Aînée)",
+    "pages": ["h4_p17"],
+    "region": {"page": "h4_p17", "top": 0.07, "bottom": 0.36},
+    "title_band": {"top": 0.07, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["Pour 6 blancs d'œufs", "1 verre de sucre poudre", "1 {verre} {de} {sucre} naturel", "vanille", "Mistikeh"]}
+    ],
+    "method": [],
+    "notes": ["« muscade » rayé, remplacé par « vanille »."],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Meringues au mastic",
+    "confidence": "medium",
+    "transcriber_comments": "Mot entre parenthèses dans le titre lu « Aînée » [?] (accent circonflexe placé au-dessus, un peu décalé) ; pourrait être un prénom (« Aimée »). Ligne 3 : trois guillemets de répétition sous « verre », « de », « sucre ». « Mistikeh » = mastic (mastikeh, résine aromatique), écrit ainsi."
+  }
+]

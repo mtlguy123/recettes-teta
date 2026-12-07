@@ -1,0 +1,328 @@
+[
+  {
+    "title": "Gateau Ananas",
+    "pages": ["h3_p13"],
+    "region": {"page": "h3_p13", "top": 0.06, "bottom": 0.40},
+    "title_band": {"top": 0.06, "bottom": 0.12},
+    "credit": "Souad [?]",
+    "groups": [
+      {"name": null, "items": ["7 œufs", "2 verres farine", "2 {verres} sucre", "2 p. cuil. B. P.", "zeste citron Rhum"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau à l'ananas",
+    "confidence": "high",
+    "transcriber_comments": "Titre écrit « Gateau Ananas » sans accent. Aucun ananas n'apparaît dans la liste et aucune méthode n'est écrite ; rien n'a été ajouté. Nom en marge (entre parenthèses, en haut à droite) lu « Souad » ; à confirmer par la famille. Premier chiffre lu « 7 » (barré au milieu, à la française). La petite liste sans titre plus bas sur la page (5 œufs, 1 verre…) est transcrite à part."
+  },
+  {
+    "title": null,
+    "pages": ["h3_p13"],
+    "region": {"page": "h3_p13", "top": 0.50, "bottom": 0.67},
+    "title_band": null,
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["5 œufs", "1 verres farine", "1 {verres} sucre", "1 cuil. B. P. vanille zeste citron une pincée sel"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Génoise / Gâteau de Savoie",
+    "confidence": "high",
+    "transcriber_comments": "Liste SANS TITRE en bas de la page du « Gateau Ananas », séparée par un grand espace. title null, mais ce n'est PAS une suite de la page 12 (la page 13 commence par un titre). Peut-être une version réduite du Gâteau Ananas (proportions proches) ou une autre recette (génoise) : à décider par la famille. « verres » est écrit au pluriel après « 1 ». « zeste » est écrit au-dessus de « citron » ; « sel » est écrit sous la ligne, après « une pincée »."
+  },
+  {
+    "title": "Barazeks",
+    "pages": ["h3_p14"],
+    "region": {"page": "h3_p14", "top": 0.06, "bottom": 0.47},
+    "title_band": {"top": 0.06, "bottom": 0.11},
+    "credit": "Odette [?]",
+    "groups": [
+      {"name": null, "items": ["1 verre beurre", "1 {verre} sucre", "3½ {verres} farine", "¾ eau", "2 p. cuil. B. P.", "1 gr. cuil. miel avec un peu d'eau."]}
+    ],
+    "method": [
+      "Bouillir le miel et l'eau jeter les sésame (1 once)"
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "libanais",
+    "dish_name_common": "Barazek",
+    "confidence": "medium",
+    "transcriber_comments": "Fin du titre peu nette : « Barazeks » (pourrait être « Barazets »). Nom en marge lu « Odette » (parenthèse non fermée). « ¾ » est écrit dans la marge devant « eau », sans unité (probablement ¾ de verre, à vérifier). « jeter les » est souligné. La « Crème » plus bas sur la page est transcrite à part (elle ne semble pas liée aux barazek)."
+  },
+  {
+    "title": "Crème",
+    "pages": ["h3_p14"],
+    "region": {"page": "h3_p14", "top": 0.49, "bottom": 0.71},
+    "title_band": {"top": 0.49, "bottom": 0.52},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 boite lait Nestlé", "2 œufs", "½ tasse citron pressé", "Biscuit Marie rapée"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "cremes-desserts",
+    "dish_name_common": "Crème au citron au lait concentré et biscuits Marie",
+    "confidence": "high",
+    "transcriber_comments": "« lait Nestlé » = lait concentré sucré en boîte. « Biscuit Marie rapée » écrit ainsi. Titre court « Crème », sans autre précision ; aucune méthode écrite."
+  },
+  {
+    "title": "Gateaux au miel et aux noisettes",
+    "pages": ["h3_p15"],
+    "region": {"page": "h3_p15", "top": 0.08, "bottom": 0.61},
+    "title_band": {"top": 0.08, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["300 grs de miell liquide", "6 jaunes d'œufs", "6 blancs {d'œufs}", "100 grs de farine", "100 grs de noisettes mondées et pilées."]}
+    ],
+    "method": [
+      "Melangez le miel et le jaune d'œufs. Ajoutez peu à peu en travaillant la farine et les noisettes. Incorporez delicatement les blancs d'œufs battus en neige ferme. Versez la composition dans un moule beurré et faites cuire une demi heure."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau au miel et aux noisettes",
+    "confidence": "medium",
+    "transcriber_comments": "Titre : premier mot lu « Gateaux » (fin du mot ambiguë, pourrait être « Gateau »). « miell » semble écrit avec deux l. « mondées et pilées » est écrit d'un seul trait ; lu « mondées et pilées ». « en travaillant » est très serré en bout de ligne. Pas de température de four indiquée."
+  },
+  {
+    "title": "Gateau au miel",
+    "pages": ["h3_p16"],
+    "region": {"page": "h3_p16", "top": 0.06, "bottom": 0.35},
+    "title_band": {"top": 0.08, "bottom": 0.12},
+    "credit": "Salwa Af. [?]",
+    "groups": [
+      {"name": null, "items": ["4 jaunes d'œufs", "farine", "1 once d'amande", "1 verre et ½ miel", "cognac vanille"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau au miel",
+    "confidence": "medium",
+    "transcriber_comments": "Nom en marge lu « Salwa » avec « Af. » en dessous (initiale du nom de famille ?) ; à confirmer. Aucune quantité pour la farine. « cognac » ressemble à « coyanac » dans l'écriture ; lu cognac. Aucune méthode."
+  },
+  {
+    "title": "Sfouf",
+    "pages": ["h3_p16"],
+    "region": {"page": "h3_p16", "top": 0.38, "bottom": 0.68},
+    "title_band": {"top": 0.38, "bottom": 0.42},
+    "credit": "Daad",
+    "groups": [
+      {"name": null, "items": ["5 verres de farine", "2½ {verres} sucre (fondu dans l'eau et refroidi)", "2 {verres} d'huile", "1½ d'eau", "2 petits cuil. de B. P.", "3 {petits} {cuil.} anis poudre", "2 {petits} {cuil.} عقدة صفرة curcuma"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": "Mot arabe dans la liste : « عقدة صفرة » = curcuma (elle a d'ailleurs écrit « curcuma » à côté).",
+    "category": "libanais",
+    "dish_name_common": "Sfouf",
+    "confidence": "medium",
+    "transcriber_comments": "QUANTITÉ D'HUILE À VÉRIFIER : un « 1 » a été raturé et un « 2 » écrit dans la marge à gauche ; lu 2 verres d'huile. « (fondu dans l'eau et refroidi) » est écrit à droite de la ligne du sucre, entre parenthèses. « 1½ d'eau » sans unité (probablement verres). Sur la dernière ligne, un mot (« Safran » ?) est raturé/gribouillé et remplacé par l'arabe « عقدة صفرة » et « curcuma ». « petits » écrit ainsi. Recette en français avec un mot arabe : language laissé à « fr ». Autre recette de sfouf dans le carnet 1 (Minerve)."
+  },
+  {
+    "title": "Gateau chocolat Royal",
+    "pages": ["h3_p17"],
+    "region": {"page": "h3_p17", "top": 0.04, "bottom": 0.54},
+    "title_band": {"top": 0.08, "bottom": 0.13},
+    "credit": "Souad B. [?]",
+    "groups": [
+      {"name": null, "items": ["2 cuil. grande cacao", "2 cuil. {grande} beurre", "5 {cuil.} {grande} farine", "2 p. cuil. B. P.", "1 verre ½ sucre", "6 œufs"]},
+      {"name": "creme", "items": ["1 paquet beurre", "2 cuill. cacao", "4 cuil. sucre poudre"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Gâteau au chocolat (Royal)",
+    "confidence": "medium",
+    "transcriber_comments": "Ligne 2 : « farine » est barré et remplacé par « beurre » (2 grandes cuil. de beurre). Nom en marge entre parenthèses, au-dessus de « Royal », lu « Souad B. » (même écriture que le « Souad » de la page 13 ?) ; à confirmer. Le sous-titre « creme » est écrit sans accent visible. Aucune méthode. Écriture fantôme (verso) visible dans le bas de la page, ignorée."
+  },
+  {
+    "title": "Tarte aux amandes",
+    "pages": ["h3_p18"],
+    "region": {"page": "h3_p18", "top": 0.02, "bottom": 0.61},
+    "title_band": {"top": 0.06, "bottom": 0.11},
+    "credit": "Bachou [?]",
+    "groups": [
+      {"name": null, "items": ["200 grs farine", "120 {grs} beurre", "60 {grs} sucre", "60 {grs} amandes pilées", "2 jaunes d'œufs", "1 p. cuil. B. P."]}
+    ],
+    "method": [
+      "Mélanger le beurre avec la farine. ajouter le sucre les œufs et les amandes. Laisser la pâte au frigo ½ heure. Travailler 5 blancs d'œufs en neige ajouter 180 grs sucre, 200 grs d'amandes pilées et 90 grs de chocolat rapées."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "tartes",
+    "dish_name_common": "Tarte aux amandes et au chocolat (meringuée)",
+    "confidence": "high",
+    "transcriber_comments": "Nom en marge (en haut à droite, sans parenthèses) lu « Bachou » ; même nom sur la page suivante. « Laisser » pourrait être écrit « Laisse ». La recette s'arrête après la garniture : pas d'indication d'assemblage ni de cuisson."
+  },
+  {
+    "title": "Cakes aux dattes",
+    "pages": ["h3_p19"],
+    "region": {"page": "h3_p19", "top": 0.04, "bottom": 0.46},
+    "title_band": {"top": 0.07, "bottom": 0.11},
+    "credit": "Bachou [?]",
+    "groups": [
+      {"name": null, "items": ["1 tasse farine", "1 {tasse} sucre", "4 œufs", "1 tasse de noix", "2 tasses de dattes", "2 cuil. à café B. P.", "un peu de canelle, muscade clous de girofle"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Cake aux dattes et aux noix",
+    "confidence": "high",
+    "transcriber_comments": "Premier mot du titre lu « Cakes » (écriture serrée). Pas de matière grasse dans la liste et aucune méthode ; rien n'a été ajouté. « canelle » écrit avec un seul n."
+  },
+  {
+    "title": "Meringues",
+    "pages": ["h3_p20"],
+    "region": {"page": "h3_p20", "top": 0.06, "bottom": 0.32},
+    "title_band": {"top": 0.09, "bottom": 0.13},
+    "credit": "Le jour",
+    "groups": [
+      {"name": null, "items": ["2 blancs d'œufs", "7 à 8 cuil. grande de sucre en poudre", "1 pincée de sel", "1 cuil. à café de citron"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "biscuits-petits-fours",
+    "dish_name_common": "Meringues",
+    "confidence": "high",
+    "transcriber_comments": "« (Le jour) » en marge : probablement le quotidien beyrouthin « Le Jour » (source de la recette) plutôt qu'une personne ; même mention sur la Bûche de Noël (page 24). « grande » est ajouté au-dessus de « cuil. »."
+  },
+  {
+    "title": "Tarte Roberte",
+    "pages": ["h3_p20"],
+    "region": {"page": "h3_p20", "top": 0.40, "bottom": 0.67},
+    "title_band": {"top": 0.40, "bottom": 0.44},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["1 once beurre", "1 once de sucre poudre", "1½ {once} farine", "1 jaune d'œuf", "1 cuil. f [?] rhum vanille"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "tartes",
+    "dish_name_common": "Pâte sablée / Tarte Roberte",
+    "confidence": "medium",
+    "transcriber_comments": "Dernière ligne : une lettre isolée ressemblant à « f » entre « cuil. » et « rhum » (abréviation ? « de » ?) ; non résolue. Seulement la liste de la pâte, aucune garniture ni méthode."
+  },
+  {
+    "title": "Maamoul à l'huile",
+    "pages": ["h3_p21"],
+    "region": {"page": "h3_p21", "top": 0.09, "bottom": 0.37},
+    "title_band": {"top": 0.09, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["2½ tasse farine", "¾ {tasse} mazolla", "2 p. cuil. B. P.", "3 g. cuil. eau de rose", "2 {g.} cuil eau de fleurs", "sirop", "farce aux noix"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "libanais",
+    "dish_name_common": "Maamoul",
+    "confidence": "high",
+    "transcriber_comments": "Écrit au crayon. « mazolla » = huile de maïs (marque Mazola). « ¾ » est écrit en fraction verticale dans la marge. Sur la ligne « 2 ″ cuil eau de fleurs », le guillemet est sous « g. » (grandes cuillères). « sirop » et « farce aux noix » sont des mentions sans quantité. Autre recette de maamoul (en arabe) à la page 23."
+  },
+  {
+    "title": "Soufflé au fromage",
+    "pages": ["h3_p22"],
+    "region": {"page": "h3_p22", "top": 0.08, "bottom": 0.75},
+    "title_band": {"top": 0.08, "bottom": 0.13},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["5 œufs", "125 gr. gruyère rapé", "3 gr. cuil. de farine", "75 gr. beurre", "¾ litre de lait", "sel poivre"]}
+    ],
+    "method": [
+      "Faire une béchamel epaisse avec le beurre la farine et le lait. Hors du feu incorporer un à un les jaunes d'œufs puis presque tout le rapé. Assaisonner",
+      "Monter les blancs en neige ferme. les ajouter au mélange petit à petit. Beurrer un moule à soufflé y verser la préparation saupoudrer le dessus avec le reste du rapé. Mettre au four préalablement chauffé. Faire cuire 20 à 25 minutes à four moyen puis chaud."
+    ],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "sales",
+    "dish_name_common": "Soufflé au fromage",
+    "confidence": "high",
+    "transcriber_comments": "« gr. » devant gruyère et beurre = grammes ; « 3 gr. cuil. » = 3 grandes cuillères. « préalablement » et « minutes » sont tassés en bout de ligne."
+  },
+  {
+    "title": "Maamoul",
+    "pages": ["h3_p23"],
+    "region": {"page": "h3_p23", "top": 0.05, "bottom": 0.76},
+    "title_band": {"top": 0.08, "bottom": 0.12},
+    "credit": "ريس [?]",
+    "groups": [
+      {"name": null, "items": ["٢٥٠ غرام سميد", "٧٥٠ {غرام} طحين فرخه", "٤٥٠ غرام زبده محميه", "١٧٥ {غرام} ماء ورد", "٢٥ {غرام} ماء زهر"]},
+      {"name": "حشوة", "items": ["nettoyer et moudre ⇒ ½ kg sucre", "1 kg noix", "un peu مي زهر", "un peu مي ورد"]}
+    ],
+    "method": [
+      "يخمر لثاني العجين [?]"
+    ],
+    "notes": [
+      "×2 (entouré, à côté du titre)",
+      "la veille (accolade englobant les lignes سميد et طحين)",
+      "laisser reposer jusqu'au lendemain (dans la marge, avec accolade)",
+      "¾ faire fondre et refroidis et frotter avec farine et smid (encadré, à côté de la ligne زبده)",
+      "ajouter du mahlab / ¼ [?] c. de sucre / 1 c. rase de levure (dans la marge, reliés par un trait à la ligne يخمر … العجين)"
+    ],
+    "language": "ar",
+    "translation_fr": "Maamoul (titre arabe : معمول). Ingrédients : 250 g de semoule ; 750 g de farine fine (« farine farkha », farine blanche de pâtisserie) ; 450 g de beurre clarifié (beurre chauffé) ; 175 g d'eau de rose ; 25 g d'eau de fleur d'oranger. Méthode : laisser lever / reposer la pâte jusqu'au lendemain [lecture incertaine]. Farce (حشوة) : nettoyer et moudre ⇒ ½ kg de sucre, 1 kg de noix ; un peu d'eau de fleur d'oranger ; un peu d'eau de rose.",
+    "category": "libanais",
+    "dish_name_common": "Maamoul",
+    "confidence": "low",
+    "transcriber_comments": "Page mixte arabe / français, beaucoup d'annotations en marge (transcrites dans notes). Titre arabe « معمول » ; « ×2 » entouré à côté (recette à doubler ?). Nom entre parenthèses lu « ريس » (Rayess ?) ; à confirmer. SEMOULE : un nombre est raturé à côté de « ٢٥٠ » et « 250 » est réécrit au-dessus en chiffres latins : 250 g. Quantités arabes : ٢٥٠=250, ٧٥٠=750, ٤٥٠=450, ١٧٥=175, ٢٥=25 ; le signe « = » sous « غرام » est un guillemet de répétition. La ligne « يخمر لثاني العجين » est d'une lecture incertaine (le 2e mot pourrait aussi être « لتبييت », « pour faire reposer la nuit ») ; le sens rejoint la note « laisser reposer jusqu'au lendemain ». Le « ¾ » de l'encadré porte sans doute sur le beurre (¾ du beurre fondu, refroidi, puis frotté avec farine et semoule « smid »). Le premier caractère de « ¼ c. de sucre » est surchargé (¼ ou 1 ?). La farce aux noix (en bas à gauche) est rattachée au maamoul par déduction (noix), mais elle se trouve à côté du « كعك بتمر » : à vérifier."
+  },
+  {
+    "title": "Kaak aux dattes",
+    "pages": ["h3_p23"],
+    "region": {"page": "h3_p23", "top": 0.51, "bottom": 0.76},
+    "title_band": {"top": 0.51, "bottom": 0.57},
+    "credit": null,
+    "groups": [
+      {"name": null, "items": ["ذات العجينة", "١٠ غرام محلب", "٢٠٠٠ {غرام} تمر"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "ar",
+    "translation_fr": "Kaak aux dattes (titre arabe : كعك بتمر). La même pâte (que le maamoul au-dessus) ; 10 g de mahlab ; 2000 g de dattes.",
+    "category": "libanais",
+    "dish_name_common": "Kaak bi tamr / Maamoul aux dattes",
+    "confidence": "medium",
+    "transcriber_comments": "Titre arabe « كعك بتمر » (pas de titre français écrit ; titre = traduction). « ذات العجينة » = la même pâte que le maamoul au-dessus. QUANTITÉ DE DATTES À VÉRIFIER : écrit « ٢ » suivi de trois points (zéros arabes), lu ٢٠٠٠ = 2000 g ; pourrait être 200 suivi d'un point."
+  },
+  {
+    "title": "Bûche de Noël",
+    "pages": ["h3_p24"],
+    "region": {"page": "h3_p24", "top": 0.09, "bottom": 0.57},
+    "title_band": {"top": 0.09, "bottom": 0.14},
+    "credit": "le jour",
+    "groups": [
+      {"name": "la pâte", "items": ["4 œufs", "125 grs sucre", "125 {grs} farine", "75 {grs} amande en poudre"]},
+      {"name": "la crème", "items": ["250 grs sucre", "375 {grs} beurre", "3 jaunes d'œufs", "125 grs chocolat", "1 sachet de sucre vanillé"]}
+    ],
+    "method": [],
+    "notes": [],
+    "language": "fr",
+    "translation_fr": null,
+    "category": "gateaux",
+    "dish_name_common": "Bûche de Noël",
+    "confidence": "high",
+    "transcriber_comments": "« (le jour » (parenthèse non fermée) : probablement le quotidien « Le Jour », comme pour les Meringues (page 20). Seulement les ingrédients, aucune méthode ; le reste de la page est vide (la recette ne semble pas continuer sur la page 25). Écriture fantôme du verso visible en haut à droite, ignorée."
+  }
+]
