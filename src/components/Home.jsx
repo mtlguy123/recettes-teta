@@ -26,12 +26,13 @@ export default function Home({ params, onGlossary }) {
   const change = (patch) => setHomeParams({ q, cat, de, fav, ...patch })
   const filtered = q || cat || de || fav
 
-  // dès qu'on cherche ou filtre, remonter la barre en haut pour voir les résultats
+  // dès qu'on cherche ou filtre, amener la barre en haut pour voir les résultats
+  // (aussi depuis le bas de page, quand on touche un nom dans la marge)
   const isFiltered = !!filtered
   useEffect(() => {
     if (!isFiltered) return
     const mast = document.querySelector('.mast')
-    if (mast && window.scrollY < mast.offsetHeight - 2) window.scrollTo({ top: mast.offsetHeight, behavior: 'smooth' })
+    if (mast && Math.abs(window.scrollY - mast.offsetHeight) > 2) window.scrollTo({ top: mast.offsetHeight, behavior: 'smooth' })
   }, [isFiltered])
 
   const random = () => {
@@ -42,41 +43,9 @@ export default function Home({ params, onGlossary }) {
   return (
     <>
       <Masthead />
-      <Toolbar q={q} cat={cat} fav={fav} favCount={favs.size} onChange={change} onRandom={random} onGlossary={onGlossary} />
+      <Toolbar q={q} cat={cat} de={de} fav={fav} favCount={favs.size} onChange={change} onRandom={random} onGlossary={onGlossary} />
 
       <main className="home" ref={ref} id="contenu" tabIndex={-1}>
-        {!filtered && PEOPLE.length > 0 && (
-          <section className={`people reveal ${noms ? 'ouvert' : ''}`} aria-labelledby="people-h">
-            <h2 id="people-h" className="people-h">
-              Les noms dans la marge
-              <span className="hand-note">celles et ceux qui lui ont donné une recette</span>
-            </h2>
-            <button type="button" className="people-toggle" aria-expanded={noms} aria-controls="people-liste" onClick={() => setNoms((o) => !o)}>
-              {noms ? 'Replier' : `Voir les ${PEOPLE.length} noms`} <span aria-hidden="true">{noms ? '▴' : '▾'}</span>
-            </button>
-            <ul id="people-liste">
-              {PEOPLE.map(([name, n]) => (
-                <li key={name}>
-                  <button type="button" className="tag-nom" onClick={() => change({ de: name })}>
-                    {name} <span>{n}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-            {SOURCES.length > 0 && (
-              <p className="people-sources">
-                Et quelques recettes découpées dans{' '}
-                {SOURCES.map((s, i) => (
-                  <span key={s}>
-                    {i > 0 && (i === SOURCES.length - 1 ? ' et ' : ', ')}
-                    <button type="button" className="btn-texte" onClick={() => change({ de: s })}><cite>{s}</cite></button>
-                  </span>
-                ))}.
-              </p>
-            )}
-          </section>
-        )}
-
         <div className="affichage">
           <div className="bascule" role="group" aria-label="Affichage des recettes">
             <button type="button" aria-pressed={vue === 'fiches'} onClick={() => setVue('fiches')}>Fiches</button>
@@ -137,22 +106,48 @@ export default function Home({ params, onGlossary }) {
                 {vue === 'liste' ? (
                   <ul className="liste">{items.map((r) => <RecipeRow key={r.id} r={r} />)}</ul>
                 ) : (
-                  <>
-                    {/* une rangée par catégorie ; le reste sur la page de la catégorie */}
-                    <div className="grille grille-apercu">
-                      {items.map((r, i) => <RecipeCard key={r.id} r={r} index={i} />)}
-                    </div>
-                    {items.length > 2 && (
-                      <button type="button" className={`voir-tout ${items.length <= 4 ? 'voir-tout-mobile' : ''}`} onClick={() => change({ cat: c.id })}>
-                        Voir les {items.length} recettes <span aria-hidden="true">→</span>
-                      </button>
-                    )}
-                  </>
+                  <div className="grille">
+                    {items.map((r, i) => <RecipeCard key={r.id} r={r} index={i} />)}
+                  </div>
                 )}
               </section>
             )
           })
         )}
+
+        {/* en bas de page : celles et ceux qui lui ont donné une recette (chaque nom filtre) */}
+        {!filtered && PEOPLE.length > 0 && (
+          <section className={`people people-bas reveal ${noms ? 'ouvert' : ''}`} aria-labelledby="people-h">
+            <h2 id="people-h" className="people-h">
+              Les noms dans la marge
+              <span className="hand-note">celles et ceux qui lui ont donné une recette</span>
+            </h2>
+            <button type="button" className="people-toggle" aria-expanded={noms} aria-controls="people-liste" onClick={() => setNoms((o) => !o)}>
+              {noms ? 'Replier' : `Voir les ${PEOPLE.length} noms`} <span aria-hidden="true">{noms ? '▴' : '▾'}</span>
+            </button>
+            <ul id="people-liste">
+              {PEOPLE.map(([name, n]) => (
+                <li key={name}>
+                  <button type="button" className="tag-nom" onClick={() => change({ de: name })}>
+                    {name} <span>{n}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+            {SOURCES.length > 0 && (
+              <p className="people-sources">
+                Et quelques recettes découpées dans{' '}
+                {SOURCES.map((s, i) => (
+                  <span key={s}>
+                    {i > 0 && (i === SOURCES.length - 1 ? ' et ' : ', ')}
+                    <button type="button" className="btn-texte" onClick={() => change({ de: s })}><cite>{s}</cite></button>
+                  </span>
+                ))}.
+              </p>
+            )}
+          </section>
+        )}
+
       </main>
     </>
   )

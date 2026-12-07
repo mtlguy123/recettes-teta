@@ -32,7 +32,7 @@ export default function App() {
           fautes et abréviations comprises ; en cas de doute, la page originale fait foi.
         </p>
         <p>Photos d'illustration : Wikimedia Commons, crédit et licence sur chaque recette.</p>
-        <button type="button" className="btn-texte" onClick={() => setGlossary(true)}>Les mesures de Teta</button>
+        <button type="button" className="btn-texte" onClick={() => setGlossary(true)}>Ses mesures : verre, tasse…</button>
       </footer>
       <Glossary open={glossary} onClose={() => setGlossary(false)} />
     </>

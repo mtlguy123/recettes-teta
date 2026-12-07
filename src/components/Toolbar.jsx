@@ -1,9 +1,12 @@
 import { useEffect, useRef } from 'react'
-import { CATEGORIES, RECIPES } from '../lib/data'
+import { CATEGORIES, RECIPES, PEOPLE, SOURCES, cleanCredit, publication } from '../lib/data'
 
 const counts = RECIPES.reduce((a, r) => ((a[r.category] = (a[r.category] || 0) + 1), a), {})
+// dans le menu « De qui ? », les noms par ordre alphabétique : on y cherche quelqu'un
+const NOMS = [...PEOPLE].sort((a, b) => a[0].localeCompare(b[0], 'fr'))
+const PAR_SOURCE = SOURCES.map((s) => [s, RECIPES.filter((r) => publication(cleanCredit(r.credit)) === s).length])
 
-export default function Toolbar({ q, cat, fav, favCount, onChange, onRandom, onGlossary }) {
+export default function Toolbar({ q, cat, de, fav, favCount, onChange, onRandom, onGlossary }) {
   const input = useRef(null)
   // « / » pour aller dans la recherche, comme sur bien des sites
   useEffect(() => {
@@ -33,12 +36,32 @@ export default function Toolbar({ q, cat, fav, favCount, onChange, onRandom, onG
             </button>
           )}
         </label>
+        {/* « De qui ? » est une autre façon de chercher (par personne), pas une catégorie :
+            il se range à côté de la recherche, avec la même allure de champ */}
+        {PEOPLE.length > 0 && (
+          <label className={`de-qui ${de ? 'de-qui-actif' : ''}`}>
+            <span className="sr-only">Recettes données par</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6" /><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6" /></svg>
+            <select value={de} onChange={(e) => onChange({ de: e.target.value })}>
+              <option value="">De qui ?</option>
+              <optgroup label="Les noms dans la marge">
+                {NOMS.map(([n, c]) => <option key={n} value={n}>{n} ({c})</option>)}
+              </optgroup>
+              {PAR_SOURCE.length > 0 && (
+                <optgroup label="Découpées dans">
+                  {PAR_SOURCE.map(([n, c]) => <option key={n} value={n}>{n} ({c})</option>)}
+                </optgroup>
+              )}
+            </select>
+            <span className="de-qui-fleche" aria-hidden="true">▾</span>
+          </label>
+        )}
         <div className="toolbar-actions">
           <button type="button" className="sticker" onClick={onRandom}>
             Une recette au hasard
           </button>
           <button type="button" className="btn-texte" onClick={onGlossary}>
-            Les mesures de Teta
+            Ses mesures : verre, tasse…
           </button>
         </div>
       </div>
@@ -58,14 +81,17 @@ export default function Toolbar({ q, cat, fav, favCount, onChange, onRandom, onG
             {c.label} <span>{counts[c.id]}</span>
           </button>
         ))}
-        <button
-          type="button"
-          className="chip chip-fav"
-          aria-pressed={!!fav}
-          onClick={() => onChange({ fav: fav ? '' : '1', cat: '' })}
-        >
-          ♥ Mes favoris <span>{favCount}</span>
-        </button>
+        {/* les favoris n'apparaissent qu'avec le premier cœur */}
+        {(favCount > 0 || fav) && (
+          <button
+            type="button"
+            className="chip chip-fav"
+            aria-pressed={!!fav}
+            onClick={() => onChange({ fav: fav ? '' : '1', cat: '' })}
+          >
+            ♥ Mes favoris <span>{favCount}</span>
+          </button>
+        )}
       </nav>
     </div>
   )

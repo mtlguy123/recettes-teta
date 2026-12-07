@@ -121,6 +121,19 @@ main:focus { outline: none; }
 .search input::-webkit-search-cancel-button { display: none; }
 .search-x { position: absolute; right: 4px; top: 50%; width: 44px; height: 44px; margin-top: -22px; border: 0; background: none; font-size: 1.6rem; line-height: 1; color: var(--texte-doux); border-radius: var(--r-petit); }
 .toolbar-actions { display: flex; gap: var(--e3); align-items: center; flex-wrap: wrap; }
+/* « De qui ? » : un champ à côté de la recherche, pas une pastille de catégorie */
+.de-qui { position: relative; flex: none; display: flex; align-items: center; }
+.de-qui svg { position: absolute; left: 14px; width: 20px; height: 20px; fill: none; stroke: var(--encre); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+.de-qui select {
+  appearance: none; field-sizing: content; min-width: 9.5em; max-width: 15em; min-height: 52px; padding: 0 38px 0 44px;
+  border: 2px solid var(--texte); border-radius: var(--r-carte); background: var(--papier-clair);
+  color: var(--texte); font: 600 1rem var(--f-texte); cursor: pointer;
+  box-shadow: 3px 3px 0 var(--texte); transition: box-shadow .15s, transform .15s;
+}
+.de-qui select:focus-visible { outline: none; transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--grenade); }
+.de-qui-fleche { position: absolute; right: 14px; pointer-events: none; font-size: .9rem; }
+.de-qui-actif select { border-color: var(--grenade); box-shadow: 3px 3px 0 var(--grenade); color: var(--grenade); }
+.de-qui-actif svg { stroke: var(--grenade); }
 
 .sticker {
   min-height: 44px; padding: 0 var(--e4); border: 0;
@@ -155,7 +168,7 @@ main:focus { outline: none; }
 /* ───────── accueil ───────── */
 .home { max-width: var(--largeur); margin: 0 auto; padding: var(--e7) var(--gouttiere) var(--e9); }
 
-.people { margin-bottom: var(--e8); padding: var(--e5) var(--e5) var(--e4); background: var(--papier-clair); border-left: 3px solid var(--marge-cahier); box-shadow: var(--ombre-carte); }
+.people { margin: var(--e8) 0 var(--e6); padding: var(--e5) var(--e5) var(--e4); background: var(--papier-clair); border-left: 3px solid var(--marge-cahier); box-shadow: var(--ombre-carte); }
 .people-h { font: 400 1.6rem/1.15 var(--f-titre); display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--e1) var(--e4); margin-bottom: var(--e4); }
 .people ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--e2) var(--e3); }
 .tag-nom {
@@ -171,9 +184,9 @@ main:focus { outline: none; }
 .people-sources cite { font-style: italic; }
 .tag-nom:hover { transform: rotate(-3deg) translateY(-2px); color: var(--grenade); border-color: var(--grenade); }
 
-.rayon { margin-bottom: var(--e8); }
-.rayon-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--e2) var(--e4); margin-bottom: var(--e5); padding-bottom: var(--e3); border-bottom: 2px solid var(--texte); }
-.rayon-h h2 { font: 400 clamp(2rem, 4.6vw, 3.2rem)/1 var(--f-titre); letter-spacing: -.01em; }
+.rayon { margin-bottom: var(--e7); }
+.rayon-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--e2) var(--e4); margin-bottom: var(--e5); padding-bottom: var(--e2); border-bottom: 1.5px solid var(--texte); }
+.rayon-h h2 { font: 400 clamp(1.6rem, 2.8vw, 2.1rem)/1 var(--f-titre); letter-spacing: -.01em; }
 .rayon-n { font: 600 .85rem var(--f-texte); color: var(--sur-cedre); background: var(--cedre); padding: 2px 10px; border-radius: var(--r-pilule); align-self: center; }
 .rayon-h .hand-note { margin-left: auto; transform: rotate(-2deg); }
 
@@ -206,6 +219,9 @@ main:focus { outline: none; }
 .carte-hand { width: 100%; max-height: 60px; --wd: calc(var(--i, 0) * 80ms + 200ms); }
 .carte:hover .carte-hand { --hand-color: var(--grenade); }
 .carte-hand-none { font-family: var(--f-main); color: var(--texte-doux); font-size: 1.3rem; }
+/* pas de titre découpé : un bandeau de sa page, là où commence la recette */
+.carte-bandeau { display: block; width: 100%; height: 60px; overflow: hidden; border-radius: 2px; opacity: .9; mix-blend-mode: multiply; }
+.carte-bandeau img { display: block; width: 100%; }
 .carte-titre { font: 400 1.35rem/1.15 var(--f-titre); margin-top: auto; }
 .carte-lien { color: inherit; text-decoration: none; }
 .carte-lien::after { content: ""; position: absolute; inset: 0; z-index: 1; }
@@ -219,16 +235,6 @@ main:focus { outline: none; }
 .carte .write { clip-path: none; transition: none; }
 .ecrire .carte .write { clip-path: inset(-20% 100% -20% 0); transition: clip-path 1.3s cubic-bezier(.45, .05, .35, 1) var(--wd, 0ms); }
 .ecrire .carte.in .write { clip-path: inset(-20% -2% -20% 0); }
-
-/* accueil : une rangée par catégorie */
-.grille-apercu > :nth-child(n+5) { display: none; }
-@media (min-width: 1100px) { .grille-apercu { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (min-width: 901px) and (max-width: 1099px) { .grille-apercu { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grille-apercu > :nth-child(n+4) { display: none; } }
-.voir-tout { display: flex; align-items: center; gap: var(--e2); min-height: 44px; margin: var(--e4) 0 0 auto; padding: 0 var(--e2); border: 0; background: none; font: 400 1.35rem/1 var(--f-main); color: var(--encre); }
-.voir-tout span { transition: transform .25s var(--ease-ressort); }
-.voir-tout:hover { color: var(--grenade); }
-.voir-tout:hover span { transform: translateX(4px); }
-@media (min-width: 901px) { .voir-tout-mobile { display: none; } }
 
 /* accueil : affichage en liste */
 .affichage { display: flex; justify-content: flex-end; margin: calc(-1 * var(--e4)) 0 var(--e4); }
@@ -418,7 +424,6 @@ main:focus { outline: none; }
 
 /* ───────── petits écrans ───────── */
 @media (max-width: 900px) {
-  .grille-apercu > :nth-child(n+3) { display: none; }
   .mast-in { grid-template-columns: 1fr; gap: var(--e5); }
   .mast-fan { height: 300px; max-width: 420px; width: 100%; margin: 0 auto; }
   .recette-corps { grid-template-columns: 1fr; }
@@ -433,11 +438,28 @@ main:focus { outline: none; }
   .mast-photo { width: 46%; }
   .toolbar { padding-top: var(--e3); }
   .toolbar-actions { display: none; }
+  .toolbar > .toolbar-in:first-child { flex-wrap: nowrap; gap: var(--e2); }
+  .search { flex: 1 1 0; min-width: 0; }
+  .de-qui select { min-width: 0; max-width: 40vw; padding: 0 28px 0 38px; font-size: .92rem; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+  .de-qui svg { left: 11px; }
+  .de-qui-fleche { right: 10px; }
   .chip-hasard { display: inline-block; }
   .recette-actions .btn-ligne:last-child { display: none; }
   .search input { min-height: 48px; }
   .fiche { padding: var(--e5) var(--e4) var(--e5) calc(var(--e4) + 22px); }
-  .grille { grid-template-columns: 1fr; gap: var(--e5); }
+  /* deux colonnes sur téléphone : 109 fiches restent parcourables */
+  .grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e4) var(--e3); }
+  .carte { min-height: 0; padding: var(--e3) var(--e3) var(--e2) calc(var(--e3) + 12px); background-position: 0 0, 0 6px, 0 0; }
+  .carte-hand-wrap { min-height: 40px; margin-bottom: var(--e2); padding-right: 0; }
+  .carte-hand { max-height: 38px; }
+  .carte-bandeau { height: 40px; }
+  .carte-titre { font-size: 1.02rem; }
+  .carte-meta { padding-right: 0; }
+  .carte-de { font-size: .92rem; }
+  .carte-flag-ligne { padding-right: 32px; font-size: .74rem; }
+  .carte-flag { display: none; }
+  .carte-photo { width: 42px; height: 42px; top: -8px; right: -6px; }
+  .carte-photo::before { display: none; }
   .people { padding: var(--e4); margin-bottom: var(--e6); }
   .people-h { margin-bottom: var(--e2); }
   .people-toggle { display: inline-flex; align-items: center; gap: var(--e2); min-height: 44px; padding: 0; border: 0; background: none; font-weight: 600; color: var(--encre); text-decoration: underline; text-underline-offset: 4px; }

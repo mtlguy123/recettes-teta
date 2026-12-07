@@ -1,7 +1,7 @@
 import Hand from './Hand'
 import Heart from './Heart'
 import Transcript from './Transcript'
-import { cleanCredit, deNom, tiltOf, pageShort } from '../lib/data'
+import { cleanCredit, deNom, tiltOf, pageShort, pageSrc } from '../lib/data'
 
 // Le lien couvre toute la fiche (::after) ; le cœur est un bouton à côté, pas dedans.
 export default function RecipeCard({ r, index = 0 }) {
@@ -23,7 +23,14 @@ export default function RecipeCard({ r, index = 0 }) {
             style={{ viewTransitionName: `t-${r.id}` }}
           />
         ) : (
-          <span className="carte-hand-none">{r.fragment ? 'page sans titre' : '…'}</span>
+          r.region && r.region.page === r.pages[0] ? (
+            // marge en % = part de la largeur ; les pages font 1400 × 1877
+            <span className="carte-bandeau">
+              <img src={pageSrc(r.pages[0])} alt="" loading="lazy" style={{ marginTop: `${-r.region.top * 134.07}%` }} />
+            </span>
+          ) : (
+            <span className="carte-hand-none">{r.fragment ? 'page sans titre' : '…'}</span>
+          )
         )}
       </span>
       <h3 className="carte-titre">
