@@ -2,3 +2,6 @@ node_modules/
 dist/
 *.pdf
 .DS_Store
+
+# originaux des photos de famille (seule la version retouchée est publiée)
+photos-teta/
