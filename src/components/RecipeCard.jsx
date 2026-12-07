@@ -33,7 +33,7 @@ export default function RecipeCard({ r, index = 0 }) {
       <p className="carte-meta">{credit ? <span className="carte-de">de {credit}</span> : null}</p>
       <p className="carte-flag-ligne">
         <span>{pageShort(r.pages[0])}</span>
-        {r.method.length === 0 && !r.fragment ? <span className="carte-flag">ingrédients seuls</span> : null}
+        {r.method.length === 0 && !r.fragment ? <span className="carte-flag">{r.groups.length ? 'ingrédients seuls' : 'titre seul'}</span> : null}
       </p>
       <Heart id={r.id} className="carte-heart" />
     </article>
@@ -50,7 +50,7 @@ export function RecipeRow({ r }) {
         {credit && <span className="carte-de">de {credit}</span>}
       </a>
       <span className="ligne-meta">
-        {r.method.length === 0 && !r.fragment && <span className="carte-flag">ingrédients seuls</span>}
+        {r.method.length === 0 && !r.fragment && <span className="carte-flag">{r.groups.length ? 'ingrédients seuls' : 'titre seul'}</span>}
         <span>{pageShort(r.pages[0])}</span>
       </span>
       <Heart id={r.id} className="ligne-heart" />

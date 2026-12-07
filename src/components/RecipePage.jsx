@@ -169,11 +169,15 @@ export default function RecipePage({ r }) {
               )}
             </section>
           ) : (
-            !r.fragment && (
+            !r.fragment && (r.groups.length > 0 ? (
               <p className="par-coeur">
                 Teta n'a noté que les ingrédients.<br />Le reste, elle le savait par cœur.
               </p>
-            )
+            ) : (
+              <p className="par-coeur">
+                Teta n'a écrit que le titre :<br />la page est restée blanche en dessous.
+              </p>
+            ))
           )}
 
           {r.notes.length > 0 && (
