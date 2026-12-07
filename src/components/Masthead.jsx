@@ -25,7 +25,18 @@ export default function Masthead() {
         <div className="mast-text">
           <h1 className="mast-h">
             <span className="line"><span>Les recettes</span></span>
-            <span className="line"><span>de Teta</span></span>
+            <span className="line line-teta">
+              <span>
+                de{' '}
+                <em>
+                  Teta
+                  {/* le trait suit la largeur du mot, quelle que soit la taille d'écran */}
+                  <svg className="mast-underline" viewBox="0 0 420 40" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="1" d="M4 24 C 90 13 220 11 320 16 C 365 18 398 22 414 28" />
+                  </svg>
+                </em>
+              </span>
+            </span>
           </h1>
           {/* la couverture de son cahier, de sa main */}
           <div className="mast-sig" role="img" aria-label="Sur la couverture, de sa main : Recettes de gâteaux, Hend Mouracadé">
