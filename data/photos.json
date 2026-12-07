@@ -134,5 +134,181 @@
   "license": "Public domain",
   "license_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Recette_pate_brisee_etape_6.jpg"
+ },
+ "kugelhopf": {
+  "src": "photos/kugelhopf.jpg",
+  "title": "Kouglof.png",
+  "author": "Vargenau",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Kouglof.png"
+ },
+ "mousse-au-chocolat": {
+  "src": "photos/mousse-au-chocolat.jpg",
+  "title": "Chocolate coffee mousse.jpg",
+  "author": "Lu from Seattle, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg"
+ },
+ "gateau-breton": {
+  "src": "photos/gateau-breton.jpg",
+  "title": "Gâteau breton 8Y4A5039.jpg",
+  "author": "XIIIfromTOKYO",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%A2teau_breton_8Y4A5039.jpg"
+ },
+ "spritz": {
+  "src": "photos/spritz.jpg",
+  "title": "Spritzgebäck.jpg",
+  "author": "Lothar Wilhelm",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spritzgeb%C3%A4ck.jpg"
+ },
+ "buche-de-noel": {
+  "src": "photos/buche-de-noel.jpg",
+  "title": "Bûche de Noël chocolat framboise maison.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg"
+ },
+ "buche-de-noel-2": {
+  "src": "photos/buche-de-noel.jpg",
+  "title": "Bûche de Noël chocolat framboise maison.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg"
+ },
+ "buche-de-noel-3": {
+  "src": "photos/buche-de-noel.jpg",
+  "title": "Bûche de Noël chocolat framboise maison.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg"
+ },
+ "pain-d-epices": {
+  "src": "photos/pain-d-epices.jpg",
+  "title": "Pain depices p1050128.jpg",
+  "author": "David Monniaux",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Pain_depices_p1050128.jpg"
+ },
+ "baba-au-rhum": {
+  "src": "photos/baba-au-rhum.jpg",
+  "title": "Baba au rhum at Le comptoir du Relais.jpg",
+  "author": "Zheng Zhou",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baba_au_rhum_at_Le_comptoir_du_Relais.jpg"
+ },
+ "beignets-soufflets": {
+  "src": "photos/beignets-soufflets.jpg",
+  "title": "2021 Buñuelos de viento.jpg",
+  "author": "MiguelAlanCS",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2021_Bu%C3%B1uelos_de_viento.jpg"
+ },
+ "brownies": {
+  "src": "photos/brownies.jpg",
+  "title": "Chocolate brownies without table.jpg",
+  "author": "Lyzzy",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolate_brownies_without_table.jpg"
+ },
+ "foret-noire": {
+  "src": "photos/foret-noire.jpg",
+  "title": "Black Forest gateau.jpg",
+  "author": "Mikelo",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg"
+ },
+ "lasania-verdi": {
+  "src": "photos/lasania-verdi.jpg",
+  "title": "Lasagne verdi romagnole 2.jpg",
+  "author": "GastRomagna",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lasagne_verdi_romagnole_2.jpg"
+ },
+ "brioche": {
+  "src": "photos/brioche.jpg",
+  "title": "Brioche.jpg",
+  "author": "David Monniaux",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Brioche.jpg"
+ },
+ "maamoul": {
+  "src": "photos/maamoul.jpg",
+  "title": "Ma'amoul Filled with Dates and Nuts.jpg",
+  "author": "روتانا",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ma%27amoul_Filled_with_Dates_and_Nuts.jpg"
+ },
+ "filet-stroganof": {
+  "src": "photos/filet-stroganof.jpg",
+  "title": "Beef Stroganoff-02 cropped.jpg",
+  "author": "Pittaya Sroilong (recadrée)",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beef_Stroganoff-02_cropped.jpg"
+ },
+ "souffle-au-fromage": {
+  "src": "photos/souffle-au-fromage.jpg",
+  "title": "Soufflé.JPG",
+  "author": "Pierre-alain dorange",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Souffl%C3%A9.JPG"
+ },
+ "crepe": {
+  "src": "photos/crepe.jpg",
+  "title": "Crepes dsc07085.jpg",
+  "author": "David Monniaux",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
+ },
+ "kaak-aux-dattes": {
+  "src": "photos/kaak-aux-dattes.jpg",
+  "title": "Ka'ak bi ajwa كعك بعجوة.jpg",
+  "author": "وسام زقوت",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ka%27ak_bi_ajwa_%D9%83%D8%B9%D9%83_%D8%A8%D8%B9%D8%AC%D9%88%D8%A9.jpg"
+ },
+ "meringues": {
+  "src": "photos/meringues.jpg",
+  "title": "Homemade meringues (16961016019).jpg",
+  "author": "Ruth Hartnup from Vancouver, Canada",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_meringues_(16961016019).jpg"
+ },
+ "meringues-ainee": {
+  "src": "photos/meringues.jpg",
+  "title": "Homemade meringues (16961016019).jpg",
+  "author": "Ruth Hartnup from Vancouver, Canada",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_meringues_(16961016019).jpg"
+ },
+ "les-petites-pizzas": {
+  "src": "photos/les-petites-pizzas.jpg",
+  "title": "Mini Pizza with a Crispy Crust and Tasty Toppings.jpg",
+  "author": "روتانا",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mini_Pizza_with_a_Crispy_Crust_and_Tasty_Toppings.jpg"
  }
 }

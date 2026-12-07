@@ -1959,7 +1959,14 @@
   "comments": "La recette continue sur une page rangée par erreur à la fin du cahier 1 (cahier 1, page 24) : même papier, même encre, et la phrase s'enchaîne (« …dans le fond du moule / beurré, puis recouvrez [?] la pâte à moitié de la hauteur… »). Le sucre glace de la liste sert à la fin. Lignes « 100 », « 70 » et « 35 » : guillemets de répétition sous « grs » / « gr. ». « recouvrez » lu avec incertitude (on attendrait « remplissez »).",
   "titleImg": "titres/kugelhopf.png",
   "titleRatio": 2.415,
-  "photo": null,
+  "photo": {
+   "src": "photos/kugelhopf.jpg",
+   "title": "Kouglof.png",
+   "author": "Vargenau",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Kouglof.png"
+  },
   "steps": [
    {
     "text": "Mélangez 125 g. de farine avec la levure et le lait tiède.",
@@ -2032,7 +2039,14 @@
   "comments": "« chaque » [?] : seul « cha… » est lisible au bord droit de la page. « choc. » = chocolat (abréviation de sa main, deux fois). « quatres » et « faites réfrigerez » écrits ainsi. Note « pr 4 pers. » en haut à gauche, en biais.",
   "titleImg": "titres/mousse-au-chocolat.png",
   "titleRatio": 8.641,
-  "photo": null,
+  "photo": {
+   "src": "photos/mousse-au-chocolat.jpg",
+   "title": "Chocolate coffee mousse.jpg",
+   "author": "Lu from Seattle, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg"
+  },
   "steps": [
    {
     "text": "Mettez dans une petite casserole le chocolat coupé en morceaux, chauffez-la dans le bain-marie.",
@@ -2117,7 +2131,14 @@
   "comments": "Titre écrit « Gateau » sans accent. « 6 œufs » dans la liste = 1 œuf entier + 5 jaunes dans la méthode (5 blancs non utilisés).« sel » est écrit au bout de la ligne du beurre, sans quantité. « Rayez » [?] : mot peu lisible. « zagzags » écrit ainsi (= zigzags). Aucune indication de cuisson (four, durée) sur la page. « un tourtière » écrit ainsi.",
   "titleImg": "titres/gateau-breton.png",
   "titleRatio": 5.124,
-  "photo": null,
+  "photo": {
+   "src": "photos/gateau-breton.jpg",
+   "title": "Gâteau breton 8Y4A5039.jpg",
+   "author": "XIIIfromTOKYO",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%A2teau_breton_8Y4A5039.jpg"
+  },
   "steps": [
    {
     "text": "Mettez un œuf entier et 5 jaunes dans une terrine.",
@@ -2365,7 +2386,14 @@
   "comments": "Même autre main que « Biscuit au beurre » au-dessus. « dozens » écrit ainsi (= douzaines). Pas de cuisson indiquée pour les Spritz (peut-être la même que la recette au-dessus : four chaud 5 à 7 min, mais ce n'est pas écrit).",
   "titleImg": "titres/spritz.png",
   "titleRatio": 8.857,
-  "photo": null,
+  "photo": {
+   "src": "photos/spritz.jpg",
+   "title": "Spritzgebäck.jpg",
+   "author": "Lothar Wilhelm",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Spritzgeb%C3%A4ck.jpg"
+  },
   "steps": [
    {
     "text": "Bien travailler les ingrédients ci-dessus.",
@@ -2744,7 +2772,14 @@
   "comments": "Nom en marge en haut à droite lu « Marie Claire » (fin du mot peu nette). À VÉRIFIER : la méthode dit « 15 grs sucre » alors que la liste donne 300 grs ; c'est bien « 15 » sur la page (peut-être 150, l'autre moitié servant au décor). « 4 œufs + 3 blancs » : la méthode n'utilise que les 4 blancs ; les 3 blancs et le reste du sucre servent sans doute à la page suivante h2_p13, qui commence par un titre « Décoration de la Bûche » (3 blancs, 150 grs sucre) — hors de ma plage, donc continues_on_next laissé à false. Le beurre (20 grs) sert sans doute à beurrer la plaque. « soufflet » (= soufflé), « Beurré » (= beurrez) et « minute » écrits ainsi.",
   "titleImg": "titres/buche-de-noel.png",
   "titleRatio": 5.296,
-  "photo": null,
+  "photo": {
+   "src": "photos/buche-de-noel.jpg",
+   "title": "Bûche de Noël chocolat framboise maison.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg"
+  },
   "steps": [
    {
     "text": "Dans une terrine, mélangez 4 jaunes d'œufs et 15 grs sucre.",
@@ -2882,7 +2917,14 @@
   "comments": "Lignes 125 : guillemets de répétition sous « gr. ». Dernière ligne : deux guillemets sous « à café ». « à cake » : le mot est écrit avec un « K » ou « Re » parasite devant (« à Kecake »). Aucun temps ni température de cuisson indiqués.",
   "titleImg": "titres/pain-d-epices.png",
   "titleRatio": 4.771,
-  "photo": null,
+  "photo": {
+   "src": "photos/pain-d-epices.jpg",
+   "title": "Pain depices p1050128.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pain_depices_p1050128.jpg"
+  },
   "steps": [
    {
     "text": "Dans une terrine, mélangez l'anis et la farine."
@@ -2947,7 +2989,14 @@
   "comments": "Écriture différente (lettres détachées, d'une autre main). Nom entre parenthèses à côté du titre lu « Roberte » (pourrait être « Robert » ou « Roberti »). À VÉRIFIER : le mot de la 2e ligne est illisible (« oles » / « des » / « olos ») ; il n'y a pas de farine dans la liste, ce mot désigne peut-être la farine, la semoule ou des biscuits écrasés. Recette sans levure de boulanger (levée à la B. Powder), donc ce n'est pas le gâteau à pâte levée de l'énigme (b). Une croix « x » dans la marge devant les raisins secs.",
   "titleImg": "titres/baba-au-rhum.png",
   "titleRatio": 7.101,
-  "photo": null,
+  "photo": {
+   "src": "photos/baba-au-rhum.jpg",
+   "title": "Baba au rhum at Le comptoir du Relais.jpg",
+   "author": "Zheng Zhou",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Baba_au_rhum_at_Le_comptoir_du_Relais.jpg"
+  },
   "steps": [
    {
     "text": "Four modéré de 30 à 45 min."
@@ -3152,7 +3201,14 @@
   "comments": "Titre écrit « Soufflets » (= soufflés). « (Elle) » en haut à droite : probablement le magazine Elle comme source. Tous les ingrédients sont dans le texte (3 œufs, 2 tasses de farine, ⅓ de tasse d'eau tiède, 2 cuil. à soupe de rhum, 1 pincée de sel, 2 tasses d'huile pour la friture).",
   "titleImg": "titres/beignets-soufflets.png",
   "titleRatio": 4.089,
-  "photo": null,
+  "photo": {
+   "src": "photos/beignets-soufflets.jpg",
+   "title": "2021 Buñuelos de viento.jpg",
+   "author": "MiguelAlanCS",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Bu%C3%B1uelos_de_viento.jpg"
+  },
   "steps": [
    {
     "text": "Séparez les blancs et les jaunes de 3 œufs.",
@@ -3386,7 +3442,14 @@
   "comments": "« Marie Claire » écrit en haut à droite (sans doute le magazine comme source). « Pâte » écrit dans la marge gauche, à hauteur du titre, comme sous-titre de la liste. Seule la pâte est notée : pas de garniture ni de méthode, le reste de la page est vide (la page suivante commence une autre recette).",
   "titleImg": "titres/les-petites-pizzas.png",
   "titleRatio": 3.255,
-  "photo": null,
+  "photo": {
+   "src": "photos/les-petites-pizzas.jpg",
+   "title": "Mini Pizza with a Crispy Crust and Tasty Toppings.jpg",
+   "author": "روتانا",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mini_Pizza_with_a_Crispy_Crust_and_Tasty_Toppings.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -3621,7 +3684,14 @@
   "comments": "Même encre noire et même écriture que le Soufflet au-dessus ; le crédit « Souad Bachour » (en haut de la page) est repris ici par prudence, à confirmer. La fin de « d'oranger » est ajoutée à l'encre bleue. Ingrédients seulement.",
   "titleImg": "titres/crepe.png",
   "titleRatio": 5.094,
-  "photo": null,
+  "photo": {
+   "src": "photos/crepe.jpg",
+   "title": "Crepes dsc07085.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -3786,7 +3856,14 @@
   "comments": "« (Elle) » à côté du titre : probablement le magazine Elle comme source, plutôt qu'une personne. À VÉRIFIER : la quantité de beurre de la crème est écrite « 1½ » sans unité claire (un petit trait entre le 1 et le ½ pourrait être un « l » = livre ?). Le sucre de la crème est de 600 grs dans la liste mais la méthode dit « 450 grs » : à vérifier. Fin de la ligne « Terminez la cuisson à four éteint … » : lu « 10 mn. » avec doute (pourrait être « 5 mn. » ou « comme… »). La méthode s'arrête en bas de la page 6 après le cacao : le rhum de la liste n'est jamais utilisé et le roulage/montage de la bûche n'est pas décrit (la page 7 est une autre recette). « genoise », « Demoulez », « a feu » écrits sans accent.",
   "titleImg": "titres/buche-de-noel-2.png",
   "titleRatio": 4.466,
-  "photo": null,
+  "photo": {
+   "src": "photos/buche-de-noel.jpg",
+   "title": "Bûche de Noël chocolat framboise maison.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg"
+  },
   "steps": [
    {
     "text": "Pâte : travaillez avec un grand fouet 8 œufs entiers et 250 gr. de sucre dans un cul de poule en cuivre à feu modéré ou dans un grand saladier au bain-marie.",
@@ -4753,7 +4830,14 @@
   "comments": "« (Le jour) » en marge : probablement le quotidien beyrouthin « Le Jour » (source de la recette) plutôt qu'une personne ; même mention sur la Bûche de Noël (page 24). « grande » est ajouté au-dessus de « cuil. ».",
   "titleImg": "titres/meringues.png",
   "titleRatio": 5.232,
-  "photo": null,
+  "photo": {
+   "src": "photos/meringues.jpg",
+   "title": "Homemade meringues (16961016019).jpg",
+   "author": "Ruth Hartnup from Vancouver, Canada",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Homemade_meringues_(16961016019).jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -4882,7 +4966,14 @@
   "comments": "« gr. » devant gruyère et beurre = grammes ; « 3 gr. cuil. » = 3 grandes cuillères. « préalablement » et « minutes » sont tassés en bout de ligne.",
   "titleImg": "titres/souffle-au-fromage.png",
   "titleRatio": 6.264,
-  "photo": null,
+  "photo": {
+   "src": "photos/souffle-au-fromage.jpg",
+   "title": "Soufflé.JPG",
+   "author": "Pierre-alain dorange",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Souffl%C3%A9.JPG"
+  },
   "steps": [
    {
     "text": "Faire une béchamel épaisse avec le beurre, la farine et le lait.",
@@ -4975,7 +5066,14 @@
   "comments": "Page mixte arabe / français, beaucoup d'annotations en marge (transcrites dans notes). Titre arabe « معمول » ; « ×2 » entouré à côté (recette à doubler ?). Nom entre parenthèses lu « ريس » (Rayess ?) ; à confirmer. SEMOULE : un nombre est raturé à côté de « ٢٥٠ » et « 250 » est réécrit au-dessus en chiffres latins : 250 g. Quantités arabes : ٢٥٠=250, ٧٥٠=750, ٤٥٠=450, ١٧٥=175, ٢٥=25 ; le signe « = » sous « غرام » est un guillemet de répétition. La ligne « يخمر لثاني العجين » est d'une lecture incertaine (le 2e mot pourrait aussi être « لتبييت », « pour faire reposer la nuit ») ; le sens rejoint la note « laisser reposer jusqu'au lendemain ». Le « ¾ » de l'encadré porte sans doute sur le beurre (¾ du beurre fondu, refroidi, puis frotté avec farine et semoule « smid »). Le premier caractère de « ¼ c. de sucre » est surchargé (¼ ou 1 ?). La farce aux noix (en bas à gauche) est rattachée au maamoul par déduction (noix), mais elle se trouve à côté du « كعك بتمر » : à vérifier.",
   "titleImg": "titres/maamoul.png",
   "titleRatio": 3.714,
-  "photo": null,
+  "photo": {
+   "src": "photos/maamoul.jpg",
+   "title": "Ma'amoul Filled with Dates and Nuts.jpg",
+   "author": "روتانا",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ma%27amoul_Filled_with_Dates_and_Nuts.jpg"
+  },
   "steps": [
    {
     "text": "يخمر لثاني العجين [?]."
@@ -5018,7 +5116,14 @@
   "comments": "Titre arabe « كعك بتمر » (pas de titre français écrit ; titre = traduction). « ذات العجينة » = la même pâte que le maamoul au-dessus. QUANTITÉ DE DATTES À VÉRIFIER : écrit « ٢ » suivi de trois points (zéros arabes), lu ٢٠٠٠ = 2000 g ; pourrait être 200 suivi d'un point.",
   "titleImg": "titres/kaak-aux-dattes.png",
   "titleRatio": 3.52,
-  "photo": null,
+  "photo": {
+   "src": "photos/kaak-aux-dattes.jpg",
+   "title": "Ka'ak bi ajwa كعك بعجوة.jpg",
+   "author": "وسام زقوت",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ka%27ak_bi_ajwa_%D9%83%D8%B9%D9%83_%D8%A8%D8%B9%D8%AC%D9%88%D8%A9.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -5068,7 +5173,14 @@
   "comments": "« (le jour » (parenthèse non fermée) : probablement le quotidien « Le Jour », comme pour les Meringues (page 20). Seulement les ingrédients, aucune méthode ; le reste de la page est vide (la recette ne semble pas continuer sur la page 25). Écriture fantôme du verso visible en haut à droite, ignorée.",
   "titleImg": "titres/buche-de-noel-3.png",
   "titleRatio": 5.788,
-  "photo": null,
+  "photo": {
+   "src": "photos/buche-de-noel.jpg",
+   "title": "Bûche de Noël chocolat framboise maison.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -5113,7 +5225,14 @@
   "comments": "Liste d'ingrédients seulement, aucune méthode sur la page (la page suivante commence une autre recette). « 1 cuil. » est suivi d'un mot en arabe, lu « محلب » (mahlab, noyaux de cerise de Sainte-Lucie moulus, épice courante dans les brioches libanaises) ; lecture incertaine, la famille devrait vérifier. « 1 petit paquet Danish. » : probablement du beurre danois (marque/type), mot écrit ainsi. Mot en marge en haut à gauche, lu « Compensant » (peut-être « Comprenant ») ; sens incertain, ce n'est pas un nom connu. Énigme (b) du cahier 1 : c'est une pâte levée de type brioche dont il ne reste que les ingrédients, sans méthode ; elle pourrait correspondre au début de la recette dont la fin se trouve dans le cahier 1, mais rien sur la page ne le confirme (aucun renvoi, aucun moule ni cuisson).",
   "titleImg": "titres/brioche.png",
   "titleRatio": 3.529,
-  "photo": null,
+  "photo": {
+   "src": "photos/brioche.jpg",
+   "title": "Brioche.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Brioche.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -5290,7 +5409,14 @@
   "comments": "« dans » est ajouté au-dessus de la ligne du sirop. Le sirop (½ kilo de sucre dans 1 litre d'eau, rhum ou sirop de fraise) sert probablement à imbiber le gâteau ; la salade de fruits remplace sans doute les cerises. « fraise » un peu tassé en fin de ligne. Pas de méthode.",
   "titleImg": "titres/foret-noire.png",
   "titleRatio": 3.362,
-  "photo": null,
+  "photo": {
+   "src": "photos/foret-noire.jpg",
+   "title": "Black Forest gateau.jpg",
+   "author": "Mikelo",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -5341,7 +5467,14 @@
   "comments": "« pte » écrit en petit au-dessus = petite (boîte). « 7 » verres de farine : le 7 est barré à la française, lecture sûre. Titre écrit « Lasania Verdi » (dernière lettre peu nette). Pas de méthode.",
   "titleImg": "titres/lasania-verdi.png",
   "titleRatio": 4.785,
-  "photo": null,
+  "photo": {
+   "src": "photos/lasania-verdi.jpg",
+   "title": "Lasagne verdi romagnole 2.jpg",
+   "author": "GastRomagna",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lasagne_verdi_romagnole_2.jpg"
+  },
   "steps": null,
   "corrections": []
  },
@@ -5445,7 +5578,14 @@
   "comments": "« au » est écrit pour « ou » (deux fois : « au ¾ tasse cacao », « amandes au noix ») ; laissé tel quel. Le sel et les amandes/noix apparaissent dans la méthode mais pas dans la liste, sans quantité. « 3½ » tasses de sucre : lecture nette malgré la grande quantité. « 2 cm. » pourrait se lire « 2 cms. ».",
   "titleImg": "titres/brownies.png",
   "titleRatio": 3.817,
-  "photo": null,
+  "photo": {
+   "src": "photos/brownies.jpg",
+   "title": "Chocolate brownies without table.jpg",
+   "author": "Lyzzy",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_brownies_without_table.jpg"
+  },
   "steps": [
    {
     "text": "Mélanger beurre + sucre."
@@ -5896,7 +6036,14 @@
   "comments": "À vérifier : « 1 grande cuillerée de muscade râpée » est bien écrit ainsi (« 1 grande » coupé en bout de ligne), quantité étonnante. « A1 sauce [?] » : lu comme la sauce A.1. (sauce à steak) ; l'écriture ressemble à « Al sauce ». « un peu d'huile » : écrit attaché, la fin « -ile » descend dans la marge. « queue de filet » : pourrait être « queues ». « d'1 jus de citron » = d'un jus de citron.",
   "titleImg": "titres/filet-stroganof.png",
   "titleRatio": 4.273,
-  "photo": null,
+  "photo": {
+   "src": "photos/filet-stroganof.jpg",
+   "title": "Beef Stroganoff-02 cropped.jpg",
+   "author": "Pittaya Sroilong (recadrée)",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beef_Stroganoff-02_cropped.jpg"
+  },
   "steps": [
    {
     "text": "Prendre 1 queue de filet.",
@@ -6109,7 +6256,14 @@
   "comments": "Mot entre parenthèses dans le titre lu « Aînée » [?] (accent circonflexe placé au-dessus, un peu décalé) ; pourrait être un prénom (« Aimée »). Ligne 3 : trois guillemets de répétition sous « verre », « de », « sucre ». « Mistikeh » = mastic (mastikeh, résine aromatique), écrit ainsi.",
   "titleImg": "titres/meringues-ainee.png",
   "titleRatio": 4.695,
-  "photo": null,
+  "photo": {
+   "src": "photos/meringues.jpg",
+   "title": "Homemade meringues (16961016019).jpg",
+   "author": "Ruth Hartnup from Vancouver, Canada",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Homemade_meringues_(16961016019).jpg"
+  },
   "steps": null,
   "corrections": []
  }
