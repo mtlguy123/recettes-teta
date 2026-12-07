@@ -3,11 +3,20 @@
  *  {mot}  → mot réécrit à la place d'une marque de répétition (〃)
  *  [?]    → lecture incertaine
  *  [illisible]
+ *  ⟦converti|original⟧ → mesure convertie (lib/mesures.js), sa mesure à elle juste après
  */
 export default function Transcript({ text }) {
   if (!text) return null
-  const parts = text.split(/(\{[^}]+\}|\[\?\]|\[illisible\])/g).filter(Boolean)
+  const parts = text.split(/(⟦[^⟧]+⟧|\{[^}]+\}|\[\?\]|\[illisible\])/g).filter(Boolean)
   return parts.map((p, i) => {
+    if (p.startsWith('⟦')) {
+      const [conv, orig] = p.slice(1, -1).split('|')
+      return (
+        <span key={i} className="conv">
+          {conv}<span className="conv-orig"> ({orig})</span>
+        </span>
+      )
+    }
     if (p.startsWith('{'))
       return (
         <span key={i} className="ditto" title="Sur la page : une marque de répétition (〃)">

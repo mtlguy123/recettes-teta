@@ -318,6 +318,11 @@ main:focus { outline: none; }
 .ingredients label.fait span { text-decoration: line-through; text-decoration-color: var(--grenade); text-decoration-thickness: 2px; color: var(--texte-doux); }
 .methode p { margin: 0 0 32px; font-size: 1.12rem; line-height: 32px; max-width: 62ch; }
 .methode-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--e2); }
+/* bascule métrique / impérial : la mesure convertie d'abord, la sienne à côté, plus discrète */
+.mesures-h { display: flex; align-items: center; gap: var(--e2); margin-bottom: var(--e3); }
+.mesures-label { font-size: .8rem; font-weight: 600; color: var(--texte-doux); }
+.conv { font-weight: 600; }
+.conv-orig { font-weight: 400; font-size: .85em; color: var(--texte-doux); }
 .bascule { display: inline-flex; padding: 2px; border: 1.5px solid var(--papier-fonce); border-radius: var(--r-pilule); background: var(--papier); }
 .bascule button { min-height: 28px; padding: 0 var(--e3); border: 0; border-radius: var(--r-pilule); background: none; font-size: .8rem; font-weight: 600; color: var(--texte-doux); }
 .bascule button[aria-pressed="true"] { background: var(--encre); color: var(--papier-clair); }

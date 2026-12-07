@@ -6,6 +6,7 @@ import Lightbox from './Lightbox'
 import { RECIPES, catLabel, cleanCredit, deNom, pageLabel, pageSrc } from '../lib/data'
 import { useReveal, useWakeLock } from '../lib/hooks'
 import { splitSteps, ROMAN } from '../lib/steps'
+import { convertir } from '../lib/mesures'
 
 export default function RecipePage({ r }) {
   const [cuisine, setCuisine] = useState(false)
@@ -13,11 +14,19 @@ export default function RecipePage({ r }) {
   const [coches, setCoches] = useState(() => new Set())
   const [vue, setVue] = useState(() => localStorage.getItem('teta:vue') || 'etapes')
   useEffect(() => { localStorage.setItem('teta:vue', vue) }, [vue])
+  const [mesures, setMesures] = useState(() => localStorage.getItem('teta:mesures') || 'metrique')
+  useEffect(() => { localStorage.setItem('teta:mesures', mesures) }, [mesures])
   // version relue (data/steps.json) ; sinon découpage automatique aux fins de phrases
   const steps = useMemo(() => r.steps || splitSteps(r.method).map((s) => {
     const roman = ROMAN.exec(s)
     return roman ? { n: roman[1], text: s.slice(roman[0].length) } : { text: s }
   }), [r])
+  // la bascule n'apparaît que si la recette a quelque chose à convertir
+  const convertible = useMemo(() => {
+    const t = [...r.groups.flatMap((g) => g.items), ...steps.flatMap((s) => [s.text, ...(s.sub || [])])]
+    return t.some((x) => convertir(x, 'imperial', r.id) !== x || convertir(x, 'metrique', r.id) !== x)
+  }, [r, steps])
+  const cv = (t) => (convertible ? convertir(t, mesures, r.id) : t)
   const ref = useReveal()
   useWakeLock(cuisine)
 
@@ -87,6 +96,16 @@ export default function RecipePage({ r }) {
             </p>
           )}
 
+          {convertible && (
+            <div className="mesures-h">
+              <span className="mesures-label" id="mesures-label">Mesures</span>
+              <div className="bascule" role="group" aria-labelledby="mesures-label">
+                <button type="button" aria-pressed={mesures === 'metrique'} onClick={() => setMesures('metrique')}>Métrique</button>
+                <button type="button" aria-pressed={mesures === 'imperial'} onClick={() => setMesures('imperial')}>Impérial</button>
+              </div>
+            </div>
+          )}
+
           {r.groups.map((g, gi) => (
             <section key={gi} className="ingredients">
               <h2>{g.name || 'Ingrédients'}</h2>
@@ -97,7 +116,7 @@ export default function RecipePage({ r }) {
                     <li key={k}>
                       <label className={coches.has(k) ? 'fait' : ''}>
                         <input type="checkbox" checked={coches.has(k)} onChange={() => coche(k)} />
-                        <span><Transcript text={it} /></span>
+                        <span><Transcript text={cv(it)} /></span>
                       </label>
                     </li>
                   )
@@ -125,7 +144,7 @@ export default function RecipePage({ r }) {
                           <label className={coches.has(k) ? 'fait' : ''}>
                             <input type="checkbox" checked={coches.has(k)} onChange={() => coche(k)} />
                             <span className="etape-n" aria-hidden="true">{s.n || i + 1}</span>
-                            <span><Transcript text={s.text} /></span>
+                            <span><Transcript text={cv(s.text)} /></span>
                           </label>
                           {s.sub?.length > 0 && (
                             <ul className="sous-etapes">
@@ -136,7 +155,7 @@ export default function RecipePage({ r }) {
                                     <label className={coches.has(kk) ? 'fait' : ''}>
                                       <input type="checkbox" checked={coches.has(kk)} onChange={() => coche(kk)} />
                                       <span className="puce" aria-hidden="true" />
-                                      <span><Transcript text={t} /></span>
+                                      <span><Transcript text={cv(t)} /></span>
                                     </label>
                                   </li>
                                 )
