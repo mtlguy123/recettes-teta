@@ -66,8 +66,10 @@ main:focus { outline: none; }
 .mast-sig .sig-2 { width: 62%; margin-left: 16%; --wd: 900ms; }
 .mast-h { font-family: var(--f-titre); font-size: clamp(3.2rem, 8.2vw, 7rem); line-height: .92; letter-spacing: -.015em; }
 .mast-h em { font-style: normal; color: var(--abricot); }
-.mast-underline { display: block; width: min(330px, 55%); height: 30px; margin: var(--e2) 0 0 clamp(5.5rem, 13vw, 11rem); overflow: visible; }
-.mast-underline path { fill: none; stroke: var(--abricot); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1s cubic-bezier(.55, .05, .35, 1) 1.1s; }
+.mast-h em { position: relative; display: inline-block; }
+.line-teta { padding-bottom: .32em; margin-bottom: -.32em; } /* place pour le trait sous « Teta » */
+.mast-underline { position: absolute; left: -2%; width: 104%; bottom: -.24em; height: .26em; overflow: visible; }
+.mast-underline path { fill: none; stroke: var(--abricot); stroke-width: 6; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1s cubic-bezier(.55, .05, .35, 1) 1.1s; }
 .on .mast-underline path { stroke-dashoffset: 0; }
 .mast-ar {
   position: absolute; right: 0; bottom: 26%; z-index: -1;
@@ -182,6 +184,7 @@ main:focus { outline: none; }
 
 .results-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--e3); margin-bottom: var(--e5); padding-bottom: var(--e3); border-bottom: 2px solid var(--texte); }
 .results-h h2 { font: 400 clamp(1.6rem, 3.6vw, 2.4rem)/1.1 var(--f-titre); }
+.note-favoris { margin: calc(-1 * var(--e3)) 0 var(--e5); max-width: 70ch; font-size: .92rem; color: var(--texte-doux); }
 .vide { padding: var(--e8) var(--e5); text-align: center; color: var(--texte-doux); }
 .vide-main { font: 400 1.6rem/1.2 var(--f-titre); color: var(--texte); margin: 0 0 var(--e3); }
 
@@ -269,6 +272,25 @@ main:focus { outline: none; }
 .ingredients input:checked::after { content: ""; width: 6px; height: 10px; border: solid var(--papier-clair); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-1px, -1px); }
 .ingredients label.fait span { text-decoration: line-through; text-decoration-color: var(--grenade); text-decoration-thickness: 2px; color: var(--texte-doux); }
 .methode p { margin: 0 0 32px; font-size: 1.12rem; line-height: 32px; max-width: 62ch; }
+.methode-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--e2); }
+.bascule { display: inline-flex; padding: 2px; border: 1.5px solid var(--papier-fonce); border-radius: var(--r-pilule); background: var(--papier); }
+.bascule button { min-height: 28px; padding: 0 var(--e3); border: 0; border-radius: var(--r-pilule); background: none; font-size: .8rem; font-weight: 600; color: var(--texte-doux); }
+.bascule button[aria-pressed="true"] { background: var(--encre); color: var(--papier-clair); }
+.etapes { list-style: none; margin: 0; padding: 0; }
+.etapes li label { position: relative; display: flex; gap: var(--e3); align-items: flex-start; padding: 0; cursor: pointer; font-size: 1.12rem; line-height: 32px; max-width: 62ch; }
+.etapes li + li { margin-top: 0; }
+.etapes input { position: absolute; left: 0; top: 4px; width: 26px; height: 26px; margin: 0; opacity: 0; cursor: pointer; }
+.etape-n {
+  flex: none; display: grid; place-items: center; min-width: 26px; height: 26px; margin-top: 3px; padding: 0 4px;
+  border: 1.5px solid var(--encre); border-radius: var(--r-pilule);
+  font: 400 1rem/1 var(--f-main); color: var(--encre); background: var(--papier-clair);
+  transition: background .2s, color .2s, transform .3s var(--ease-ressort);
+}
+.etapes input:focus-visible + .etape-n { outline: 2.5px solid var(--grenade); outline-offset: 2px; }
+.etapes label.fait .etape-n { background: var(--encre); color: var(--papier-clair); transform: scale(.92); }
+.etapes label.fait > span:last-child { text-decoration: line-through; text-decoration-color: var(--grenade); text-decoration-thickness: 2px; color: var(--texte-doux); }
+.mode-cuisine .etapes li label { font-size: 1.45rem; line-height: 1.6; }
+.mode-cuisine .etapes li + li { margin-top: var(--e3); }
 .notes li { font-family: var(--f-main); font-size: 1.3rem; color: var(--encre); }
 .par-coeur { margin: var(--e6) 0 0; font: 400 1.5rem/1.25 var(--f-main); color: var(--encre); transform: rotate(-1deg); }
 .traduction p { margin: 0; }

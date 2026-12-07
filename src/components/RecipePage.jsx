@@ -5,11 +5,15 @@ import Transcript from './Transcript'
 import Lightbox from './Lightbox'
 import { RECIPES, catLabel, cleanCredit, pageLabel, pageSrc } from '../lib/data'
 import { useReveal, useWakeLock } from '../lib/hooks'
+import { splitSteps, ROMAN } from '../lib/steps'
 
 export default function RecipePage({ r }) {
   const [cuisine, setCuisine] = useState(false)
   const [zoom, setZoom] = useState(null) // index de page ouverte en grand
   const [coches, setCoches] = useState(() => new Set())
+  const [vue, setVue] = useState(() => localStorage.getItem('teta:vue') || 'etapes')
+  useEffect(() => { localStorage.setItem('teta:vue', vue) }, [vue])
+  const steps = useMemo(() => splitSteps(r.method), [r])
   const ref = useReveal()
   useWakeLock(cuisine)
 
@@ -97,8 +101,32 @@ export default function RecipePage({ r }) {
 
           {r.method.length > 0 ? (
             <section className="methode">
-              <h2>Ce qu'elle a écrit</h2>
-              {r.method.map((p, i) => <p key={i}><Transcript text={p} /></p>)}
+              <div className="methode-h">
+                <h2>Ce qu'elle a écrit</h2>
+                <div className="bascule" role="group" aria-label="Affichage de la méthode">
+                  <button type="button" aria-pressed={vue === 'etapes'} onClick={() => setVue('etapes')}>En étapes</button>
+                  <button type="button" aria-pressed={vue === 'texte'} onClick={() => setVue('texte')}>Son texte</button>
+                </div>
+              </div>
+              {vue === 'etapes' ? (
+                <ol className="etapes">
+                  {steps.map((s, i) => {
+                    const k = `m-${i}`
+                    const roman = ROMAN.exec(s)
+                    return (
+                      <li key={k}>
+                        <label className={coches.has(k) ? 'fait' : ''}>
+                          <input type="checkbox" checked={coches.has(k)} onChange={() => coche(k)} />
+                          <span className="etape-n" aria-hidden="true">{roman ? roman[1] : i + 1}</span>
+                          <span><Transcript text={roman ? s.slice(roman[0].length) : s} /></span>
+                        </label>
+                      </li>
+                    )
+                  })}
+                </ol>
+              ) : (
+                r.method.map((p, i) => <p key={i}><Transcript text={p} /></p>)
+              )}
             </section>
           ) : (
             !r.fragment && (

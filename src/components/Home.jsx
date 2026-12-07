@@ -73,6 +73,12 @@ export default function Home({ params, onGlossary }) {
                 Tout effacer
               </button>
             </div>
+            {fav && (
+              <p className="note-favoris">
+                Vos favoris sont gardés dans ce navigateur, sur cet appareil : pas besoin de compte.
+                Ils ne suivent pas d'un téléphone à un ordinateur, et partent si on efface les données du navigateur.
+              </p>
+            )}
             {list.length ? (
               <div className="grille">
                 {list.map((r, i) => <RecipeCard key={r.id} r={r} index={i} />)}

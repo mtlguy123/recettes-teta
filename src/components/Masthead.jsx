@@ -35,11 +35,19 @@ export default function Masthead() {
 
           <h1 className="mast-h">
             <span className="line"><span>Les recettes</span></span>
-            <span className="line"><span>de <em>Teta</em></span></span>
+            <span className="line line-teta">
+              <span>
+                de{' '}
+                <em>
+                  Teta
+                  {/* le trait suit la largeur du mot, quelle que soit la taille d'écran */}
+                  <svg className="mast-underline" viewBox="0 0 420 40" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="1" d="M4 24 C 90 13 220 11 320 16 C 365 18 398 22 414 28" />
+                  </svg>
+                </em>
+              </span>
+            </span>
           </h1>
-          <svg className="mast-underline" viewBox="0 0 420 40" aria-hidden="true">
-            <path pathLength="1" d="M6 26 C 90 14 220 12 330 18 C 370 20 400 24 412 30" />
-          </svg>
           <span className="mast-ar" lang="ar" aria-hidden="true">تيتا</span>
 
           <p className="mast-note seq" style={{ '--d': '1500ms' }}>

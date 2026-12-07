@@ -9,6 +9,7 @@ export default function Heart({ id, className = '', withLabel = false }) {
       className={`heart ${on ? 'on' : ''} ${className}`}
       aria-pressed={on}
       aria-label={on ? 'Retirer des favoris' : 'Ajouter aux favoris'}
+      title="Gardé dans ce navigateur, sur cet appareil"
       onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggle(id) }}
     >
       <svg viewBox="0 0 24 24" aria-hidden="true">
