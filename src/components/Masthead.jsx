@@ -93,7 +93,7 @@ export default function Masthead() {
           <span className="fan-tag">{CAHIERS > 1 ? `${CAHIERS} cahiers` : 'Cahier 1'}</span>
           <figure className="mast-photo">
             <div className="tirage">
-              <img src="teta/soiree.jpg" alt="Teta Hend, souriante, un verre à la main" />
+              <img src="teta/fourchette.jpg" alt="Teta Hend, hilare, goûte une bouchée qu’on lui tend à la fourchette" />
               <figcaption>Teta Hend</figcaption>
             </div>
           </figure>
